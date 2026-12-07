@@ -1,0 +1,66 @@
+name: Sync PSI-MS column IDs
+
+# Weekly: fill the psi_ms_id column of the column database from the mapping table
+# published by the PSI-MS CV, and open a pull request if anything changed.
+# The CV regenerates that table from this catalog on Mondays (06:00 UTC) and merges
+# it by hand, so a model added here gets its id one or two cycles later.
+
+on:
+  schedule:
+    - cron: '0 6 * * 3'    # Wednesday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-psi-ms-ids
+  cancel-in-progress: false
+
+env:
+  MAPPING_URL: https://raw.githubusercontent.com/HUPO-PSI/psi-ms-CV/master/.github/repo-rt/psi-ms-column-ids.tsv
+  DATABASE: resources/column_database/column_database.tsv
+  BRANCH: sync/psi-ms-column-ids
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v5
+
+    - name: Download PSI-MS mapping table
+      run: curl -fsSL --retry 3 --connect-timeout 30 --max-time 300 -o "$RUNNER_TEMP/psi-ms-column-ids.tsv" "$MAPPING_URL"
+
+    - name: Fill psi_ms_id
+      # Fails, writing nothing, if an id in the catalog contradicts the mapping.
+      run: |
+        python3 scripts/Python/sync_psi_ms_ids.py --self-test
+        python3 scripts/Python/sync_psi_ms_ids.py "$RUNNER_TEMP/psi-ms-column-ids.tsv" "$DATABASE" > "$RUNNER_TEMP/report.md"
+        cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+    - name: Open pull request
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        if git diff --quiet -- "$DATABASE"; then
+          echo "psi_ms_id is up to date"
+          exit 0
+        fi
+        git config --global user.email 'actions@github.com'
+        git config --global user.name 'Github Actions'
+        git switch -C "$BRANCH"
+        git add "$DATABASE"
+        git commit -m "column database: sync psi_ms_id from the PSI-MS CV"
+        git push --force origin "$BRANCH"
+        {
+          echo "Automated fill of the \`psi_ms_id\` column of \`$DATABASE\` from the [PSI-MS CV mapping table]($MAPPING_URL)."
+          echo
+          cat "$RUNNER_TEMP/report.md"
+        } > "$RUNNER_TEMP/pr-body.md"
+        # An open PR from an earlier run was just updated by the push.
+        if [ -z "$(gh pr list --head "$BRANCH" --json number --jq '.[].number')" ]; then
+          gh pr create --head "$BRANCH" --title "Sync PSI-MS column IDs" --body-file "$RUNNER_TEMP/pr-body.md"
+        fi
