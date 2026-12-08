@@ -65,6 +65,17 @@ class Detector():
             return clusters
         return [c for c in clusters if any(ci in dataset_query for ci in c[1])]
 
+    def get_sibling_clusters(self, dataset_query=None):
+        # sibling datasets (same chromatographic setup), see scripts/Python/dataset_siblings.py
+        siblings = pd.read_csv(self.repo_root + '/processed_data/studies.tsv', sep='\t',
+                               dtype={'id': str, 'sibling_datasets': str}, index_col=0)['sibling_datasets'].dropna()
+        groups = {frozenset([ds] + sibs.split(',')) for ds, sibs in siblings.items()}
+        clusters = [([('column.name', self.metadata.at[min(g), 'column.name'])], sorted(g)) for g in groups]
+        clusters.sort(key=lambda c: c[1])
+        if dataset_query is None or len(dataset_query) == 0:
+            return clusters
+        return [c for c in clusters if any(ci in dataset_query for ci in c[1])]
+
     def get_series_clusters(self, criterion, dataset_query=None):
         clusters = self.get_dataset_clusters() # no query to also get previously uploaded clusters
         condition_series = {}
@@ -192,7 +203,7 @@ class Detector():
 
     def get_all_cluster_conflicts(self, dataset_query):
         print('INFO: looking for datasets measured under identical conditions with query', dataset_query)
-        clusters = self.get_dataset_clusters(dataset_query)
+        clusters = self.get_sibling_clusters(dataset_query)
         if len(clusters) == 0:
             print('INFO: no clusters found')
             return
