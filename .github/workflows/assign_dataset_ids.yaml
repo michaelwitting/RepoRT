@@ -31,6 +31,7 @@ jobs:
     - name: Update overview table of all datasets
       run: |
         python3 -m pip install pandas
+        python3 scripts/Python/dataset_siblings.py    # replace draft IDs in sibling lists
         python3 scripts/Python/datasets_overview.py
 
     - name: Commit change

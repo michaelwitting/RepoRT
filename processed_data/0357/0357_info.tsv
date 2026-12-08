@@ -1,2 +1,2 @@
-id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags
-0357	CCS_neg_40_MeOH_HSS C18	RP	Dataset - BGC			E.-M. Harrieder, M. Witting			EXCLUDE_FROM_EVALUATION
+id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags	sibling_datasets
+0357	CCS_neg_40_MeOH_HSS C18	RP	Dataset - BGC			E.-M. Harrieder, M. Witting			EXCLUDE_FROM_EVALUATION	0352,0353,0356

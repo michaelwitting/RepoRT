@@ -1,2 +1,2 @@
-id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags
-0316	CCS_pos_40_ACN_Raptor Biphenyl	RP	Dataset - BGC			E.-M. Harrieder, M. Witting		removed 1 entries with no retention times	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
+id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags	sibling_datasets
+0316	CCS_pos_40_ACN_Raptor Biphenyl	RP	Dataset - BGC			E.-M. Harrieder, M. Witting		removed 1 entries with no retention times	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0312,0313,0317

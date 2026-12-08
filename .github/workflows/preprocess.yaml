@@ -74,6 +74,10 @@ jobs:
     - name: Verify that required files are present
       run: Rscript scripts/R_ci/files_complete.R ${{ steps.filesfolders.outputs.files }}
 
+    - name: Update sibling datasets (same chromatographic setup)
+      run: python3 scripts/Python/dataset_siblings.py
+      continue-on-error: true
+
     - name: Update overview table of all datasets
       run: python3 scripts/Python/datasets_overview.py
       continue-on-error: true
