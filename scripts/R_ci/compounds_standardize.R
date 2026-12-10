@@ -78,7 +78,8 @@ for(data_folder in data_folders) {
                                        id.chebi = col_character(),
                                        id.hmdb = col_character(),
                                        id.lipidmaps = col_character(),
-                                       id.kegg = col_character()))
+                                       id.kegg = col_character(),
+                                       model.flags = col_character()))
   if (!("comment" %in% names(rt_data)))
     rt_data <- rt_data %>% add_column(comment=NA)
 
@@ -184,14 +185,16 @@ for(data_folder in data_folders) {
   rt_data_canonical_success <- right_join(rt_data %>% select(id,
                                               name,
                                               formula,
-                                              rt),
-                                          smiles_canonical_std) %>% relocate(comment, .after = last_col())
+                                              rt,
+                                              any_of("model.flags")),
+                                          smiles_canonical_std) %>% relocate(any_of("model.flags"), comment, .after = last_col())
 
   rt_data_canonical_failed <- right_join(rt_data %>% select(id,
                                                  name,
                                                  formula,
-                                                 rt),
-                                         smiles_canonical_failed)
+                                                 rt,
+                                                 any_of("model.flags")),
+                                         smiles_canonical_failed) %>% relocate(any_of("model.flags"), .after = last_col())
 
   # remove temp files ----------------------------------------------------------
   for (temp_file in c("temp.tsv", "temp.tsv_standardized", "temp.tsv_failed"))
@@ -265,14 +268,16 @@ for(data_folder in data_folders) {
   rt_data_isomeric_success <- right_join(rt_data %>% select(id,
                                                              name,
                                                              formula,
-                                                             rt),
-                                          smiles_isomeric_std) %>% relocate(comment, .after = last_col())
+                                                             rt,
+                                                             any_of("model.flags")),
+                                          smiles_isomeric_std) %>% relocate(any_of("model.flags"), comment, .after = last_col())
 
   rt_data_isomeric_failed <- right_join(rt_data %>% select(id,
                                                             name,
                                                             formula,
-                                                            rt),
-                                         smiles_isomeric_failed)
+                                                            rt,
+                                                            any_of("model.flags")),
+                                         smiles_isomeric_failed) %>% relocate(any_of("model.flags"), .after = last_col())
 
   # remove temp files ----------------------------------------------------------
   for (temp_file in c("tempiso.tsv", "tempiso.tsv_standardized", "tempiso.tsv_failed"))
