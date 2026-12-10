@@ -1,2 +1,2 @@
 id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags
-0186	SMRT_METLIN	RP	Publication - Domingo-Almenara	https://doi.org/10.1038/s41467-019-13680-7	31862874	Xavier Domingo-Almenara, Carlos Guijas, Elizabeth Billings, J. Rafael Montenegro-Burke, Winnie Uritboonthai, Aries E. Aisporna, Emily Chen, H. Paul Benton, Gary Siuzdak	temperature		EXCLUDE_FROM_EVALUATION
+0186	SMRT_METLIN	RP	Publication - Domingo-Almenara	https://doi.org/10.1038/s41467-019-13680-7	31862874	Xavier Domingo-Almenara, Carlos Guijas, Elizabeth Billings, J. Rafael Montenegro-Burke, Winnie Uritboonthai, Aries E. Aisporna, Emily Chen, H. Paul Benton, Gary Siuzdak	temperature	removed duplicate 0209	EXCLUDE_FROM_EVALUATION
