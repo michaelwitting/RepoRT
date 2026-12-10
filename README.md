@@ -5,28 +5,31 @@
 > [!NOTE]
 > A new web app has been launched making submission much easier: <https://rrt.boeckerlab.uni-jena.de/>
 
-*RepoRT* is a repository dedicated to the collection of training data
-for the development of new retention time prediction models for the
-identification of small molecules. It is part of the collaborative
-project between Prof. Dr. Sebastian Böcker
+*RepoRT* is a repository of retention times of small molecules, collected
+as training data for retention time and retention order prediction. It is
+part of a collaborative project between Prof. Dr. Sebastian Böcker
 (Friedrich-Schiller-Universität Jena) and Dr. Michael Witting (Helmholtz
-Zentrum München) fundend by the DFG (Project Number 425789784, [DFG
+Zentrum München), funded by the DFG (Project Number 425789784, [DFG
 GEPRIS](https://gepris.dfg.de/gepris/projekt/425789784?language=en)).
 
-We are collecting information such as retention time (RT) and chemical
-structures of small molecules in standardized format. From the input
-data structures are standardized using the PubChem standardization and
-molecular fingerprints and chemical descriptors are calculated using
-rcdk. Classification of molecules is performed using ClassyFire.
-Additionally, to chemical information on the measured small molecules,
-metadata on the chromatographic separation is collected, e.g. column,
-column dimensions, flow rate, gradient, eluents and their exact
-composition. The exact format is explained [here](DataDescription.md).
+For each dataset, RepoRT contains retention times and structures of the
+measured small molecules, and metadata on the chromatographic separation,
+e.g. column, column dimensions, flow rate, gradient, eluents and their exact
+composition. All separation modes of liquid chromatography (LC) are covered,
+such as reversed-phase (RP), hydrophilic interaction liquid chromatography
+(HILIC) and others.
 
-We are covering all possible separation modes of liquid chromatograpy
-(LC), such as Reversed-phase (RP), Hydrophilic iinteraction Liquid
-Chromatography (HILIC) and others. The plot below show the current
-coverage of different separation modes and columns.
+Submitted data is stored in `raw_data`. Upon submission, structures are
+standardized via PubChem, molecular descriptors and fingerprints are computed
+using rcdk, and compounds are classified using ClassyFire; the results are
+stored in `processed_data`. The exact format is explained
+[here](DataDescription.md).
+
+> [!IMPORTANT]
+> Some datasets and entries are flagged as unsuitable for training or
+> evaluation (column `model.flags` in `*_info.tsv`, `studies.tsv` and the
+> rtdata files). Please check these flags before training or evaluating
+> models, see [Flags](DataDescription.md#flags).
 
 ## Citation
 
@@ -36,7 +39,8 @@ F. Kretschmer, E.-M. Harrieder, M.  A. Hoffmann, S. Böcker, and M. Witting.
 
 # Contributing data
 
-We are welcoming data submissions. Please submit using the web app at <https://rrt.boeckerlab.uni-jena.de/>
+We welcome data submissions. Please submit using the web app at <https://rrt.boeckerlab.uni-jena.de/>.
+For large datasets, a fork and pull request is possible as well, see [here](DataDescription.md#submitting-data).
 
 # Contributors
 
@@ -61,7 +65,7 @@ repository.
 -   Eva-Maria Harrieder, Helmholtz Munich
 -   Carolin Huber, UFZ
 -   Maria Eugenia Monge, CIBION-CONICET
--   Jörg Büscher, Max Plank Institute of Immunobiology and Epigenetics
+-   Jörg Büscher, Max Planck Institute of Immunobiology and Epigenetics
 -   Aneli Kruve, Stockholm University
 
 # Notes on usage
