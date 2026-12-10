@@ -1,4 +1,4 @@
-id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
-0045_00121	Chlortetracyclin		6.11		missing SMILES		
-0045_00781	Chlortetracyclin		6.11		missing SMILES		
-0045_00872	Chlortetracyclin		6.11		missing SMILES		
+id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
+0045_00121	Chlortetracyclin		6.11		missing SMILES			
+0045_00781	Chlortetracyclin		6.11		missing SMILES			
+0045_00872	Chlortetracyclin		6.11		missing SMILES			

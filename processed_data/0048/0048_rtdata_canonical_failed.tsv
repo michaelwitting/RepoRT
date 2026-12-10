@@ -1,2 +1,2 @@
-id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
-0048_00459	Tigloyl-Lcarnitine		4.7		missing SMILES		
+id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
+0048_00459	Tigloyl-Lcarnitine		4.7		missing SMILES			
