@@ -208,18 +208,9 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0208	IJM_TEST			PredRet	HILIC		column length, ID, particle size, gradient, temperature, flow rate			
 0209	SMRT			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
 0210	ABC			PredRet	RP	column name not specific	temperature, gradient, flow rate			ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
-0211	SNU-Test			PredRet	RP	gradient: missing times	temperature			ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
-0212	SNU_RP_70			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
-0213	SNU_RP_108			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
-0214	SNU_RP_10			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			EXCLUDE_FROM_EVALUATION, FEW_COMPOUNDS
-0215	SNU_RP_20			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			EXCLUDE_FROM_EVALUATION, FEW_COMPOUNDS
-0216	SNU_RP_30			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
-0217	SNU_RP_50			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
+0211	SNU-Test			PredRet	RP	gradient: missing times, removed duplicates 0212-0217, 0220, 0221, 0223	temperature			ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
 0218	#HILIC_tip			PredRet			all			
 0219	SNU_RIKEN_POS	https://doi.org/10.1021/acs.analchem.9b05765		PredRet	RP	merged with 0429		Paolo Bonini, Tobias Kind, Hiroshi Tsugawa, Dinesh Kumar Barupal, Oliver Fiehn		
-0220	cecum_JS			PredRet	RP	gradient: missing times	temperature			ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
-0221	SNU_RP_indole_annotation			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
-0223	SNU_RP_indole_order			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
 0224	JKD_Probiotics			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate			
 0225	AjsTestF			PredRet	HILIC		temperature, flow rate			
 0226	SNU_organoid			PredRet	RP		column length, ID, temperature, gradient, flow rate			
