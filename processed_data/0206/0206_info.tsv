@@ -1,2 +1,2 @@
-id	name	method.type	source	url	pmid	authors	missing information	comment	sibling_datasets
-0206	RP_PSB_HF	RP	PredRet				gradient, temperatur, flow rate		
+id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags	sibling_datasets
+0206	RP_PSB_HF	RP	PredRet				gradient, temperatur, flow rate		EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS	

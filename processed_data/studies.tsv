@@ -203,7 +203,7 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0203	temp42.5_pos	https://doi.org/10.1007/s00216-021-03828-0	34907452	Publication - Stoffel	RP			R. Stoffel, M. Quilliam, N. Hardt, A. Fridstrom, M. Witting			0204
 0204	temp42.5_neg	https://doi.org/10.1007/s00216-021-03828-0	34907452	Publication - Stoffel	RP			R. Stoffel, M. Quilliam, N. Hardt, A. Fridstrom, M. Witting			0203
 0205	Orbitrap1			PredRet	RP		temperature and flow rate			EXCLUDE_FROM_EVALUATION, FEW_COMPOUNDS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
-0206	RP_PSB_HF			PredRet	RP		gradient, temperatur, flow rate				
+0206	RP_PSB_HF			PredRet	RP		gradient, temperatur, flow rate			EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS	
 0207	hypergold_pea			PredRet	RP		gradient, temperatur, flow rate			EXCLUDE_FROM_EVALUATION, FEW_COMPOUNDS	
 0208	IJM_TEST			PredRet	HILIC		column length, ID, particle size, gradient, temperature, flow rate				
 0209	SMRT			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate				
@@ -391,7 +391,7 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0392	UIUC_Carver			Dataset - La Frano	RP			M. R. La Frano		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0393	SQFZ_injection	10.1016/j.jpba.2012.10.024		Publication - Liu	RP	Submitted by Fangyuan Sun		Meng-Hua Liu, Xin Tong, Jin-Xu Wang, Wei Zou, Hui Cao, Wei-Wei Su		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0394	ACQUITY_UPLC_HSSC18_QTOF_20min			PredRet	RP	Submitted by Fangyuan Sun	temperature, column id, column length, column particle size			ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
-0395	ST001610				RP		Submitted from Fangyuan Sun.	Dr. Xiaozhuo Chen		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0395	ST001610				RP		Submitted from Fangyuan Sun.	Dr. Xiaozhuo Chen		EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0396	ROASMI_55	10.1016/j.chroma.2013.03.006		Publication - Musenga	RP	Submitted by Fangyuan Sun		Alessandro Musenga, David A. Cowan		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0397	ROASMI_68	10.1016/j.phytochem.2014.10.005		Publication - Eugster	RP	Submitted by Fangyuan Sun		Philippe J. Eugster, Julien Boccard, Benjamin Debrus, Lise Bréant, Jean-Luc Wolfender, Sophie Martel, Pierre-Alain Carrupt		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0398	ROASMI_19	10.1016/j.chroma.2011.01.060		Publication - Baker	RP	Submitted by Fangyuan Sun		David R. Baker, Barbara Kasprzyk-Hordern 		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
@@ -415,7 +415,7 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0417	ROASMI_45	10.1038/s41592-019-0358-2		Publication - Tsugawa	RP	Submitted by Fangyuan Sun		Tsugawa, H., Nakabayashi, R., Mori, T. et al		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0416
 0418	ROASMI_41	10.1016/j.aca.2019.02.001		Publication - Huang	RP	Submitted by Fangyuan Sun		Yezhen Huang, Yu Jiao, Yiqiao Gao, et al		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0419	ROASMI_59	10.1038/s41597-019-0305-1		Publication - Olivier-Jimenez	RP	Submitted by Fangyuan Sun	column temperature	Olivier-Jimenez, D., Chollet-Krugler, M., Rondeau, D. et al.		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
-0420	ROASMI_60	10.1038/s41597-019-0028-3		Publication - Fox Ramos	RP	Submitted by Fangyuan Sun		Fox Ramos, A.E., Le Pogam, P., Fox Alcover, C. et al		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0420	ROASMI_60	10.1038/s41597-019-0028-3		Publication - Fox Ramos	RP	Submitted by Fangyuan Sun		Fox Ramos, A.E., Le Pogam, P., Fox Alcover, C. et al		EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0421	ROASMI_54	10.1016/j.aca.2011.01.006		Publication - Moulard	RP	Submitted by Fangyuan Sun		Yves Moulard, Ludovic Bailly-Chouriberry, Sophie Boyer, Patrice Garcia, Marie-Agnès Popot, Yves Bonnaire		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0422	ROASMI_2	10.1016/j.foodchem.2018.09.045		Publication - Vasić	RP	Submitted by Fangyuan Sun	column temperature	Vesna Vasić, Uroš Gašić, Dalibor Stanković, Dražen Lušić, Darija Vukić-Lušić, Dušanka Milojković-Opsenica, Živoslav Tešić, Jelena Trifković		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0423	ROASMI_11	10.1016/j.jhazmat.2020.123706		Publication - Choi	RP	Submitted by Fangyuan Sun	column id, temperature, length, particle size	Younghun Choi, Ji-Ho Lee, Kyunghyun Kim, Hyunsaing Mun, Naree Park, Junho Jeon 		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
@@ -425,11 +425,11 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0427	ROASMI_50	10.1007/s11356-017-9929-x		Publication - Chau	RP	Submitted by Fangyuan Sun		Chau, H.T.C., Kadokami, K., Ifuku, T. et al.		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0428	ROASMI_62	10.3390/metabo9050085		Publication - Codesido	RP	Submitted by Fangyuan Sun	flowrate	Codesido, S., Randazzo, G.M., Lehmann, F., González-Ruiz, V., García, A., Xenarios, I., Liechti, R., Bridge, A., Boccard, J., Rudaz, S		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0430	ROASMI_5	10.1016/j.foodchem.2012.08.062		Publication - De Paepe	RP	Submitted by Fangyuan Sun		D. De Paepe, K. Servaes, B. Noten, L. Diels, M. De Loose, B. Van Droogenbroeck, S. Voorspoels 		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
-0431	ROASMI_08	10.1021/acs.analchem.9b05135		Publication - Guo	RP			Jian Guo, Tao Huan		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
-0432	ROASMI_65	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP			Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0431	ROASMI_08	10.1021/acs.analchem.9b05135		Publication - Guo	RP			Jian Guo, Tao Huan		EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0432	ROASMI_65	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP			Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		EXCLUDE_FROM_EVALUATION, RT_ORDER_SCRAMBLED, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0433	ROASMI_66	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP	 mobile phase A was 5 mM ammonium formate in water with an adjusted pH of 3.0 by the addition of formic acid., Submitted by Fangyuan Sun		Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0434	ROASMI_71	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP	 mobile phase A was 5 mM ammonium formate in water with an adjusted pH of 3.0 by the addition of formic acid, Submitted by Fangyuan Sun		Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0435
-0435	ROASMI_77	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP	Mobile A was 5 mM ammonium acetate in water with an adjusted pH of 8.0 by the addition of ammonium hydroxide, Submitted by Fangyuan Sun		Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0434
+0435	ROASMI_77	10.1016/j.jchromb.2017.07.016		Publication - Bruderer	RP	Mobile A was 5 mM ammonium acetate in water with an adjusted pH of 8.0 by the addition of ammonium hydroxide, Submitted by Fangyuan Sun		Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner		EXCLUDE_FROM_EVALUATION, RT_ORDER_SCRAMBLED, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0434
 0436	ROASMI_85	10.1016/j.jhazmat.2019.121712		Publication - Gago-Ferrero	RP	flow rate:0.2-0.48, Submitted by Fangyuan Sun		Pablo Gago-Ferrero, Anna A. Bletsou, Dimitrios E. Damalas, Reza Aalizadeh, Nikiforos A.Alygizakis, Heinz P.Singer, Juliane Hollender, Nikolaos S. Thomaidis 		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0437	ROASMI_86	10.1021/acs.jcim.7b00496		Publication - Hall	RP			L. Mark Hall, Dennis W. Hill, Kelly Bugden, Shannon Cawley, Lowell H. Hall, Ming-Hui Chen, David F. Grant		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
 0438	Ion Pairing C18 HSS T3				RP			S. De Craemer, A. Schurmans, B. Ghesquière		ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
