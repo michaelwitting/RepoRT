@@ -1,2 +1,2 @@
-id	url	source	comment	authors	name	missing information	mail	method.type	sibling_datasets
-0396	10.1016/j.chroma.2013.03.006	Publication - Musenga	Submitted by Fangyuan Sun	Alessandro Musenga, David A. Cowan	ROASMI_55			RP	
+id	url	source	comment	authors	name	missing information	mail	method.type	model.flags	sibling_datasets
+0396	10.1016/j.chroma.2013.03.006	Publication - Musenga	Submitted by Fangyuan Sun	Alessandro Musenga, David A. Cowan	ROASMI_55			RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	

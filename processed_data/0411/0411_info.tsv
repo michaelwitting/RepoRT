@@ -1,2 +1,2 @@
-id	url	source	comment	authors	name	missing information	mail	method.type	sibling_datasets
-0411	10.1016/j.foodchem.2018.11.056	Publication - Jia	Submitted by Fangyuan Sun	Wei Jia, Lin Shi, Feng Zhang, Cheng Fan, James Chang, Xiaogang Chu 	ROASMI_18			RP	
+id	url	source	comment	authors	name	missing information	mail	method.type	model.flags	sibling_datasets
+0411	10.1016/j.foodchem.2018.11.056	Publication - Jia	Submitted by Fangyuan Sun	Wei Jia, Lin Shi, Feng Zhang, Cheng Fan, James Chang, Xiaogang Chu 	ROASMI_18			RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	

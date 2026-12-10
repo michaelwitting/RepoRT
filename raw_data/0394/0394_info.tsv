@@ -1,2 +1,2 @@
-id	url	source	comment	authors	name	missing information	mail	method.type
-0394		PredRet	Submitted by Fangyuan Sun		ACQUITY_UPLC_HSSC18_QTOF_20min	temperature, column id, column length, column particle size		RP
+id	url	source	comment	authors	name	missing information	mail	method.type	model.flags
+0394		PredRet	Submitted by Fangyuan Sun		ACQUITY_UPLC_HSSC18_QTOF_20min	temperature, column id, column length, column particle size		RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE

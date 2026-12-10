@@ -1,2 +1,2 @@
-id	authors	name	url	source	method.type	sibling_datasets
-0432	Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner	ROASMI_65	10.1016/j.jchromb.2017.07.016	Publication - Bruderer	RP	
+id	authors	name	url	source	method.type	model.flags	sibling_datasets
+0432	Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner	ROASMI_65	10.1016/j.jchromb.2017.07.016	Publication - Bruderer	RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	

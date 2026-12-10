@@ -1,2 +1,2 @@
-id	authors	name	url	source	method.type
-0431	Jian Guo, Tao Huan	ROASMI_08	10.1021/acs.analchem.9b05135	Publication - Guo	RP
+id	authors	name	url	source	method.type	model.flags
+0431	Jian Guo, Tao Huan	ROASMI_08	10.1021/acs.analchem.9b05135	Publication - Guo	RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE

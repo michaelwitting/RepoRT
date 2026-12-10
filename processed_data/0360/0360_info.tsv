@@ -1,2 +1,2 @@
 id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags	sibling_datasets
-0360	EM_3	RP	Dataset - Monge			E. Monge			EXCLUDE_FROM_EVALUATION	
+0360	EM_3	RP	Dataset - Monge			E. Monge			EXCLUDE_FROM_EVALUATION, FEW_COMPOUNDS	

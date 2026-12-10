@@ -1,2 +1,2 @@
-id	url	source	comment	authors	name	missing information	mail	method.type	sibling_datasets
-0416	10.1038/s41592-019-0358-2	Publication - Tsugawa	Submitted by Fangyuan Sun	Tsugawa, H., Nakabayashi, R., Mori, T. et al	ROASMI_37			RP	0417
+id	url	source	comment	authors	name	missing information	mail	method.type	model.flags	sibling_datasets
+0416	10.1038/s41592-019-0358-2	Publication - Tsugawa	Submitted by Fangyuan Sun	Tsugawa, H., Nakabayashi, R., Mori, T. et al	ROASMI_37			RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	0417
