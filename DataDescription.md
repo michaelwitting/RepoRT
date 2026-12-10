@@ -286,9 +286,10 @@ are described in [Kretschmer et al., Nat Methods 2026](https://doi.org/10.1038/s
 |STEP_GRADIENT                          |Step-wise instead of ramp gradient (0024)                   |
 |RT_ORDER_SCRAMBLED                     |Retention order neither matches predictions nor another dataset of the same study on the same column (0432, 0435) |
 |RT_PATTERN_SUSPICIOUS                  |Retention times barely correlate with predictions and other datasets, e.g. few distinct values or no early eluting compounds (0206, 0395, 0420, 0431) |
+|DUPLICATE_DATASET                      |Near-copy of another dataset, given in the column comment (0416, 0425, 0436); exact copies are removed |
 |ESSENTIAL_METADATA_FEATURES_UNAVAILABLE|pH, HSM or Tanaka parameters missing; only usable for models that do not need them |
 
-RT_ORDER_SCRAMBLED and RT_PATTERN_SUSPICIOUS were added after the paper.
+RT_ORDER_SCRAMBLED, RT_PATTERN_SUSPICIOUS and DUPLICATE_DATASET were added after the paper.
 
 ## Entry flags
 
@@ -303,7 +304,8 @@ e.g. by comparing with other datasets.
 |SUSPECT|Deviation 20-25 PP, or > 25 PP where the deviation might be a model error (e.g. other datasets support the measured value). Do not use for evaluation; for training, use with caution |
 
 Only RP datasets with HSM or Tanaka parameters were checked (not HILIC, 0186,
-0425). Entries in datasets flagged EXCLUDE_FROM_EVALUATION have no entry flags.
+0425). Entries in datasets flagged RT_ORDER_SCRAMBLED or RT_PATTERN_SUSPICIOUS
+have no entry flags.
 
 ## Comment flags
 

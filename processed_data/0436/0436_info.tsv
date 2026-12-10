@@ -1,2 +1,2 @@
 id	authors	name	comment	url	source	method.type	model.flags	sibling_datasets
-0436	Pablo Gago-Ferrero, Anna A. Bletsou, Dimitrios E. Damalas, Reza Aalizadeh, Nikiforos A.Alygizakis, Heinz P.Singer, Juliane Hollender, Nikolaos S. Thomaidis 	ROASMI_85	flow rate:0.2-0.48, Submitted by Fangyuan Sun	10.1016/j.jhazmat.2019.121712	Publication - Gago-Ferrero	RP	ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0436	Pablo Gago-Ferrero, Anna A. Bletsou, Dimitrios E. Damalas, Reza Aalizadeh, Nikiforos A.Alygizakis, Heinz P.Singer, Juliane Hollender, Nikolaos S. Thomaidis 	ROASMI_85	flow rate:0.2-0.48, Submitted by Fangyuan Sun, near-copy of 0382	10.1016/j.jhazmat.2019.121712	Publication - Gago-Ferrero	RP	EXCLUDE_FROM_EVALUATION, DUPLICATE_DATASET, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
