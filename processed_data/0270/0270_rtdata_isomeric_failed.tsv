@@ -1,7 +1,7 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0270_00002	1H-Benzotriazole	C6H5N3	5.15		missing SMILES			
 0270_00003	2-(Methylthio)benzothiazole	C8H7NS2	12.22		missing SMILES			
-0270_00004	4-Chloroaniline	C6H6ClN	7.45		missing SMILES			
+0270_00004	4-Chloroaniline	C6H6ClN	7.45		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0270_00005	5-Methyl-1H-benzotriazole	C7H7N3	6.4875		missing SMILES			
 0270_00007	Alachlor	C14H20ClNO2	13.6275		missing SMILES			
 0270_00008	Atraton	C9H19N5O	7.015		missing SMILES			
@@ -22,7 +22,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0270_00027	Haloperidol	C21H23ClFNO2	5.895		missing SMILES			
 0270_00029	Imazalil	C14H14Cl2N2O	6.644		missing SMILES			
 0270_00030	Iminostilbene	C14H11N	13.585		missing SMILES			
-0270_00031	Irbesartan	C25H28N6O	11.7		missing SMILES			
+0270_00031	Irbesartan	C25H28N6O	11.7		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0270_00033	Metazachlor	C14H16ClN3O	11.18		missing SMILES			
 0270_00034	Metolachlor	C15H22ClNO2	13.56		missing SMILES			
 0270_00035	Metsulfuron-methyl	C14H25N5O6S	9.62		missing SMILES			

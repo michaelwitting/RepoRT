@@ -4203,7 +4203,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0391_010239	Daphnoretin	C19H12O7	3.0685		missing SMILES			
 0391_010241	CH6953755	C26H22F2N6O4S	4.3161		missing SMILES			
 0391_010245	amodiaquine	C20H22ClN3O	1.3035		missing SMILES			
-0391_010249	3-(4-Hydroxyphenyl)propionic acid	C9H10O3	4.2788		missing SMILES			
+0391_010249	3-(4-Hydroxyphenyl)propionic acid	C9H10O3	4.2788		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0391_010250	Vemurafenib	C23H18ClF2N3O3S	4.6477		missing SMILES			
 0391_010253	IMAZETHAPYR	C15H19N3O3	2.4013		missing SMILES			
 0391_010255	FB23	C18H14Cl2N2O3	4.5698		missing SMILES			

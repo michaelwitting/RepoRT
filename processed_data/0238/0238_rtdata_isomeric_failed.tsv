@@ -1,6 +1,6 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0238_00064	Decanoyl-L-carnitine	C17H33NO4	4.48		missing SMILES			
-0238_00078	Propionyl-L-carnitine	C10H19NO4	1.25		missing SMILES			
+0238_00078	Propionyl-L-carnitine	C10H19NO4	1.25		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0238_00095	Stearoyl-L-carnitine	C25H49NO4	6.142		missing SMILES			
 0238_00101	Isopalmitic acid	C16H32O2	4.656		missing SMILES			
 0238_00113	Phytanic acid	C20H40O2	5.616		missing SMILES			

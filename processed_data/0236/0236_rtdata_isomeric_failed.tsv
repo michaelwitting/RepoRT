@@ -1,6 +1,6 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0236_00064	Decanoyl-L-carnitine	C17H33NO4	4.505		missing SMILES			
-0236_00078	Propionyl-L-carnitine	C10H19NO4	1.274		missing SMILES			
+0236_00078	Propionyl-L-carnitine	C10H19NO4	1.274		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0236_00095	Stearoyl-L-carnitine	C25H49NO4	6.215		missing SMILES			
 0236_00101	Isopalmitic acid	C16H32O2	4.719		missing SMILES			
 0236_00140	3,3-Dimethylglutaric acid	C7H12O4	3.077		missing SMILES			
@@ -199,7 +199,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0236_00859	3-Hydroxysuberic Acid	C8H14O5	2.675		missing SMILES			
 0236_00860	DL-4-Hydroxy-3-methoxymandelic acid	C9H10O5	1.923		missing SMILES			
 0236_00861	3-Hydroxy Sebacic Acid	C10H18O5	3.301		missing SMILES			
-0236_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.371		missing SMILES			
+0236_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.371		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0236_00868	5-Aminolevulinic Acid Hydrochloride Salt	C5H9NO3	0.61		missing SMILES			
 0236_00871	Allantoin	C4H6N4O3	0.678		missing SMILES			
 0236_00872	4-Pyridoxolactone	C8H7NO3	1.086		missing SMILES			
@@ -285,7 +285,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0236_00988	Malathion	C10H19O6PS2	4.832		missing SMILES			
 0236_00989	Mecarbam	C10H20NO5PS2	5.908		missing SMILES			
 0236_00990	Mepanipyrim	C14H13N3	5.642		missing SMILES			
-0236_00991	Metalaxyl	C15H21NO4	4.357		missing SMILES			
+0236_00991	Metalaxyl	C15H21NO4	4.357		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0236_00993	Methidathion	C6H11N2O4PS3	5.383		missing SMILES			
 0236_00994	Molinate	C9H17NOS	5.623		missing SMILES			
 0236_00995	Oxadiazon	C15H18Cl2N2O3	6.688		missing SMILES			

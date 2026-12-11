@@ -693,7 +693,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0219_00692	Formononetin	C16H12O4	6.69			O=C1C=2C=CC(O)=CC2OC=C1C3=CC=C(OC)C=C3								doublet; added from Retip SI Table S4 (training) (merged with 0429)
 0219_00693	Formononetin-7-O-glucoside	C22H22O9	5.04			O=C1C(=COC2=CC(OC3OC(CO)C(O)C(O)C3O)=CC=C12)C4=CC=C(OC)C=C4								doublet; added from Retip SI Table S4 (training) (merged with 0429)
 0219_00694	Tryptophanol (not validated)	C10H11NO	3.06			OCCC1=CNC2=CC=CC=C21								added from Retip SI Table S4 (training) (merged with 0429)
-0219_00695	Tryptamine (not validated)	C10H12N2	1.79			NCCC1=CNC2=CC=CC=C21								added from Retip SI Table S4 (training) (merged with 0429)
+0219_00695	Tryptamine (not validated)	C10H12N2	1.79			NCCC1=CNC2=CC=CC=C21							EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT	added from Retip SI Table S4 (training) (merged with 0429)
 0219_00696	Cosmosiin	C21H20O10	4.2			O=C1C=C(OC2=CC(OC3OC(CO)C(O)C(O)C3O)=CC(O)=C12)C4=CC=C(O)C=C4								doublet; added from Retip SI Table S4 (training) (merged with 0429)
 0219_00697	PyroglutamylIsoleucine (isomer of 1005)	C11H18N2O4	2.55			O=C(O)C(NC(=O)C1NC(=O)CC1)C(C)CC								doublet; added from Retip SI Table S4 (training) (merged with 0429)
 0219_00698	Rosmarinic acid (not validated)	C18H16O8	4.6			O=C(OC(C(=O)O)CC=1C=CC(O)=C(O)C1)C=CC=2C=CC(O)=C(O)C2								added from Retip SI Table S4 (training) (merged with 0429)

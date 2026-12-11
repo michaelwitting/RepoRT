@@ -217,7 +217,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0356_00979	Bitertanol	C20H23N3O2	6.379		missing SMILES			
 0356_00981	Difenoconazole	C19H17Cl2N3O3	6.396		missing SMILES			
 0356_00983	Fenhexamid	C14H17Cl2NO2	5.985		missing SMILES			
-0356_00984	Foramsulfron	C17H20N6O7S	6.379		missing SMILES			
+0356_00984	Foramsulfron	C17H20N6O7S	6.379		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0356_00987	Malaoxon	C10H19O7PS	5.018		missing SMILES			
 0356_00988	Malathion	C10H19O6PS2	5.871		missing SMILES			
 0356_00990	Mepanipyrim	C14H13N3	6.051		missing SMILES			

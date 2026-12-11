@@ -637,7 +637,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00692	Formononetin	C16H12O4	6.69		missing SMILES			
 0219_00693	Formononetin-7-O-glucoside	C22H22O9	5.04		missing SMILES			
 0219_00694	Tryptophanol (not validated)	C10H11NO	3.06		missing SMILES			
-0219_00695	Tryptamine (not validated)	C10H12N2	1.79		missing SMILES			
+0219_00695	Tryptamine (not validated)	C10H12N2	1.79		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0219_00696	Cosmosiin	C21H20O10	4.2		missing SMILES			
 0219_00697	PyroglutamylIsoleucine (isomer of 1005)	C11H18N2O4	2.55		missing SMILES			
 0219_00698	Rosmarinic acid (not validated)	C18H16O8	4.6		missing SMILES			

@@ -198,7 +198,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0347_00906	Phenylpyruvic acid	C9H8O3	2.432		missing SMILES			
 0347_00912	Succinic acid	C4H6O4	0.86		missing SMILES			
 0347_00920	2,3-Pyridinedicarboxylic acid	C7H5NO4	0.746		missing SMILES			
-0347_00921	4-Hydroxyphenylpyruvic acid	C9H8O4	1.704		missing SMILES			
+0347_00921	4-Hydroxyphenylpyruvic acid	C9H8O4	1.704		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0347_00922	DL-p-Hydroxyphenyllactic Acid	C9H10O4	2.356		missing SMILES			
 0347_00923	Acephate	C4H10NO3PS	1.66		missing SMILES			
 0347_00929	Diflufenican	C19H11F5N2O2	5.915		missing SMILES			

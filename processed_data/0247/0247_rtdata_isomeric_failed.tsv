@@ -4,7 +4,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0247_00103	2-Hydroxyhexadecanoic acid	C16H32O3	6.647		missing SMILES			
 0247_00104	Isostearic acid	C18H36O2	7.33		missing SMILES			
 0247_00125	Myristic acid	C14H28O2	6.518		missing SMILES			
-0247_00130	Arachidic acid	C20H40O2	7.968		missing SMILES			
+0247_00130	Arachidic acid	C20H40O2	7.968		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0247_00135	2-Methyl-4-pentenoic acid	C6H10O2	2.62		missing SMILES			
 0247_00140	3,3-Dimethylglutaric acid	C7H12O4	2.62		missing SMILES			
 0247_00142	17-Octadecynoic acid	C18H32O2	6.557		missing SMILES			

@@ -176,7 +176,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0354_00916	2-Furanacetic acid	C6H8O4	1.228		missing SMILES			
 0354_00918	4,6-Dioxoheptanoic acid	C7H10O4	4.05		missing SMILES			
 0354_00920	2,3-Pyridinedicarboxylic acid	C7H5NO4	0.828		missing SMILES			
-0354_00921	4-Hydroxyphenylpyruvic acid	C9H8O4	4.05		missing SMILES			
+0354_00921	4-Hydroxyphenylpyruvic acid	C9H8O4	4.05		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0354_00923	Acephate	C4H10NO3PS	2.371		missing SMILES			
 0354_00924	Azaconazole	C12H11Cl2N3O2	5.439		missing SMILES			
 0354_00925	Azinphos-Ethyl	C12H16N3O3PS2	5.922		missing SMILES			

@@ -257,7 +257,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0244_00943	Proquinazid	C14H17IN2O2	6.531		missing SMILES			
 0244_00944	Cycloate (RO-NEET)	C11H21NOS	5.901		missing SMILES			
 0244_00945	Spirodiclofen	C21H24Cl2O4	6.654		missing SMILES			
-0244_00946	Spiroxamine	C18H35NO2	5.557		missing SMILES			
+0244_00946	Spiroxamine	C18H35NO2	5.557		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0244_00948	Myclobutanil	C15H17ClN4	5.008		missing SMILES			
 0244_00949	Azamethiphos	C9H10ClN2O5PS	4.001		missing SMILES			
 0244_00950	Benalaxyl	C20H23NO3	5.562		missing SMILES			
@@ -326,7 +326,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0244_01027	Carfentrazone-ethyl	C15H14Cl2F3N3O3	5.486		missing SMILES			
 0244_01028	Chloridazon	C10H8ClN3O	3.272		missing SMILES			
 0244_01029	Chlorsulfurson	C12H12ClN5O4S	4.247		missing SMILES			
-0244_01030	Clofentezine	C14H8Cl2N4	5.2		missing SMILES			
+0244_01030	Clofentezine	C14H8Cl2N4	5.2		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0244_01031	Cyazofamid	C13H13ClN4O2S	5.496		missing SMILES			
 0244_01032	Cymoxanil	C7H10N4O3	3.212		missing SMILES			
 0244_01033	Deet	C12H17NO	4.402		missing SMILES			

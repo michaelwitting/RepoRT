@@ -207,7 +207,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0348_00973	Tebuconazole	C16H22ClN3O	5.322		missing SMILES			
 0348_00974	Propioconazole	C15H17Cl2N3O2	5.584		missing SMILES			
 0348_00975	Tricyclazol	C9H7N3S	3.6		missing SMILES			
-0348_00976	Triticonazole	C17H20ClN3O	4.42		missing SMILES			
+0348_00976	Triticonazole	C17H20ClN3O	4.42		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0348_00978	Vamidothion	C8H18NO4PS2	3.223		missing SMILES			
 0348_00979	Bitertanol	C20H23N3O2	5.415		missing SMILES			
 0348_00981	Difenoconazole	C19H17Cl2N3O3	5.71		missing SMILES			

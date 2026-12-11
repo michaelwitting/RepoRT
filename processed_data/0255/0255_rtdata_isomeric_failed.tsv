@@ -37,7 +37,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0255_01052	Metsulfuron-methyl	C14H15N5O6S	4.169		missing SMILES			
 0255_01055	Novaluron	C17H9ClF8N2O4	5.883		missing SMILES			
 0255_01058	Triflumuron	C15H10ClF3N2O3	5.597		missing SMILES			
-0255_01059	Phoxim	C12H15N2O3PS	4.547		missing SMILES			
+0255_01059	Phoxim	C12H15N2O3PS	4.547		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0255_01063	Oxasulfuron	C17H18N4O6S	4.053		missing SMILES			
 0255_01066	Rimsulfuron	C14H17N5O7S2	4.311		missing SMILES			
 0255_01067	Triasulfuron	C14H16ClN5O5S	4.284		missing SMILES			

@@ -1,7 +1,7 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0237_00100	2-Hydroxytetradecanoic acid	C14H28O3	6.465		missing SMILES			
 0237_00103	2-Hydroxyhexadecanoic acid	C16H32O3	7.049		missing SMILES			
-0237_00113	Phytanic acid	C20H40O2	8.688		missing SMILES			
+0237_00113	Phytanic acid	C20H40O2	8.688		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0237_00124	Tridecanoic acid	C13H26O2	6.846		missing SMILES			
 0237_00126	15-Methylpalmitic acid	C17H34O2	7.898		missing SMILES			
 0237_00130	Arachidic acid	C20H40O2	9.588		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
