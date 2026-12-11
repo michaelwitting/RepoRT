@@ -3,7 +3,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0042_00002	Hydroxybenzoic acid-4-glucuronide	C13C14O9	1.06		missing SMILES			
 0042_00003	protocatechuic acid-3-O-sulfate	C7H6O7S	2.38		missing SMILES			
 0042_00004	Protocatechuic acid-3-O-glucuronide	C13H14O10	1.44		missing SMILES			
-0042_00005	Vanillic acid-4-glucuronide	C15H18O9	1.45		missing SMILES			SUSPECT
+0042_00005	Vanillic acid-4-glucuronide	C15H18O9	1.45		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0042_00006	Vanillic acid-4-O-sulfate	C8H8O7S	3.13		missing SMILES			
 0042_00011	Caffeic acid-4-glucuronide	C15H16O10	2.45		missing SMILES			
 0042_00012	Hippuric acid	C9H9NO3	3.8		missing SMILES			

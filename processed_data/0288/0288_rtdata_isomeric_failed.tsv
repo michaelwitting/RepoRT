@@ -15,7 +15,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0288_00016	Cotinine	C10H12N2O	3.685		missing SMILES			
 0288_00017	Cyanazine	C9H17ClN6	8.925		missing SMILES			
 0288_00018	Diuron	C9H10Cl2N2O	10.62		missing SMILES			
-0288_00021	Fipronil	C12H4Cl2F6N4OS	19.67		missing SMILES			SUSPECT
+0288_00021	Fipronil	C12H4Cl2F6N4OS	19.67		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0288_00022	Flecainide	C17H20F6N2O3	11.3025		missing SMILES			
 0288_00023	fluconazole	C13H12F2N6O	5.95		missing SMILES			
 0288_00024	Gabapentin	C9H17NO2	2.7875		missing SMILES			

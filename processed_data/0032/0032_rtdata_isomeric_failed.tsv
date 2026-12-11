@@ -37,6 +37,6 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0032_00042	Hesperetin	C16H14O6	42.48		missing SMILES			
 0032_00043	Isorhamnetin	C16H12O7	42.51		missing SMILES			
 0032_00044	Urolithin B	C13H8O3	44.36		missing SMILES			
-0032_00045	Quercetin 3-O-sulfate	C15H10O10S	46.24		missing SMILES			OUTLIER
-0032_00046	Quercetin 4-O-sulfate	C15H10O10S	47.65		missing SMILES			OUTLIER
+0032_00045	Quercetin 3-O-sulfate	C15H10O10S	46.24		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
+0032_00046	Quercetin 4-O-sulfate	C15H10O10S	47.65		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0032_00048	Tangeretin	C20H20O7	49.02		missing SMILES			

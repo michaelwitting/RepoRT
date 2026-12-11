@@ -118,7 +118,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00117	betaine	C4H6O4	1.375		missing SMILES			
 0002_00118	beta-resorcylic acid	C7H6O4	19.6		missing SMILES			
 0002_00119	betulinic acid	C30H48O3	53.2		missing SMILES			
-0002_00120	bilirubin	C33H36N4O6	56.41		missing SMILES			OUTLIER
+0002_00120	bilirubin	C33H36N4O6	56.41		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0002_00121	b-ionol	C13H22O	46.3		missing SMILES			
 0002_00122	biotin	C10H16N2O3S	21.6		missing SMILES			
 0002_00123	Butyl stearate	C22H44O2	59.54		missing SMILES			
@@ -207,7 +207,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00217	Hyocholic acid	C24H40O5	45.58		missing SMILES			
 0002_00218	hyodeoxycholic acid	C24H40O4	46.35		missing SMILES			
 0002_00219	indole	C88H7N	28.1		missing SMILES			
-0002_00220	indole-2-carboxylic acid	C9H7NO2	38.5		missing SMILES			OUTLIER
+0002_00220	indole-2-carboxylic acid	C9H7NO2	38.5		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0002_00221	Indole-3-aldehyde	C9H7NO	25.12		missing SMILES			
 0002_00222	indole-3-carboxylic acid	C9H7NO2	25.59		missing SMILES			
 0002_00223	indole-3-propionic acid	C11H11NO2	30.275		missing SMILES			
@@ -273,7 +273,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00291	methyl palmitoleate	C17H32O2	54.9		missing SMILES			
 0002_00292	methyl sanguisorboate		30.1		missing SMILES			
 0002_00293	methyl stearate	C19H38O2	57.8		missing SMILES			
-0002_00294	methyl-3-mercaptoproprionate	C4H8O2S	33.795		missing SMILES			OUTLIER
+0002_00294	methyl-3-mercaptoproprionate	C4H8O2S	33.795		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0002_00295	methylsalicylate ester	C8H8O3	34.5		missing SMILES			
 0002_00296	morin	C15H10O7	31.915		missing SMILES			
 0002_00297	morpholine	C4H9NO	1.4		missing SMILES			
@@ -340,7 +340,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00364	sinapic acid	C11H12O5	25.9		missing SMILES			
 0002_00365	sinapyl alcohol	C11H14O4	23.6		missing SMILES			
 0002_00366	sinensetin	C20H20O7	39.3		missing SMILES			
-0002_00367	sophorose	C20H38O11	1.64		missing SMILES			OUTLIER
+0002_00367	sophorose	C20H38O11	1.64		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0002_00368	sorbic acid	C6H8O2	25.0607		missing SMILES			
 0002_00369	spermidine	C7H19N3	1.04		missing SMILES			
 0002_00370	spermine	C10H26N4	0.98		missing SMILES			

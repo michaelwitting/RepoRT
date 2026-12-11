@@ -21,7 +21,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0041_00026	Paraxanthine	C7H8N4O2	2.5597		missing SMILES			
 0041_00027	Xanthurenic acid	C10H7NO4	2.571216667		missing SMILES			
 0041_00028	Pyridoxal	C8H9NO3	2.610083333		missing SMILES			
-0041_00029	Pyrrole-2-carboxylic acid	C5H5NO2	2.6126		missing SMILES			SUSPECT
+0041_00029	Pyrrole-2-carboxylic acid	C5H5NO2	2.6126		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0041_00030	Catechol-O-1-glucuronide	C12H14O8	2.650622222		missing SMILES			
 0041_00031	p-Hydroxyphenyllactic acid	C9H10O4	2.6612		missing SMILES			
 0041_00032	3-Indoxyl sulfate	C8H7NO4S	2.669283333		missing SMILES			

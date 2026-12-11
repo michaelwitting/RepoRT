@@ -44,7 +44,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0001_00044	trilobatin	C17H14O7	20.59		missing SMILES			
 0001_00045	rhamnazin	C27H32O14	21.96		missing SMILES			
 0001_00046	phenacetin	C10H13NO2	19.35		missing SMILES			
-0001_00047	naringin	C7H12O7	19.86		missing SMILES			OUTLIER
+0001_00047	naringin	C7H12O7	19.86		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0001_00048	methyl-glucuronide	C11H14O5	2.43		missing SMILES			
 0001_00049	genipin	C11H14O5	16.06		missing SMILES			
 0001_00052	methylpyrano malvidin 3-glucoside	C26H26O12	19.74327586		missing SMILES			
@@ -52,7 +52,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0001_00054	3,4-dihydroxybenzoic acid	C7H6O4	7.77		missing SMILES			
 0001_00055	caffeic acid+catechin condensation product	C24H20O9	17.82		missing SMILES			
 0001_00056	ethyl gallate	C9H10O5	15.16		missing SMILES			
-0001_00057	isohopeaphenol	C56H42O12	10.7		missing SMILES			OUTLIER
+0001_00057	isohopeaphenol	C56H42O12	10.7		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0001_00058	L-Arginine	C6H14N4O2	1.2425		missing SMILES			
 0001_00059	L-tartaric acid	C4H6O6	1.46		missing SMILES			
 0001_00060	quinic acid	C7H12O6	1.58		missing SMILES			

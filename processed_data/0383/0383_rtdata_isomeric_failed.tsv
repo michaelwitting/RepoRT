@@ -84,7 +84,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_00114	Bufexamac	C12H17NO3	9.24		missing SMILES			
 0383_00115	Bumetanide	C17H20N2O5S	6.73		missing SMILES			
 0383_00116	Bupirimate	C13H24N4O3S	10.5		missing SMILES			
-0383_00117	Bupivacaine	C18H28N2O	10.66		missing SMILES			SUSPECT
+0383_00117	Bupivacaine	C18H28N2O	10.66		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_00118	Butamifos	C13H21N2O4PS	11.18		missing SMILES			
 0383_00119	Butizide	C11H16ClN3O4S2	6.29		missing SMILES			
 0383_00122	Buturon	C12H13ClN2O	8.3		missing SMILES			
@@ -728,7 +728,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_00926	Flufenzine (Diflovidazin)	C14H7ClF2N4	10.78		missing SMILES			
 0383_00927	Flumazenil	C15H14FN3O3	6.04		missing SMILES			
 0383_00928	Flumequine	C14H12FNO3	7.46		missing SMILES			
-0383_00929	Flumethrin	C6H7ClN4O2	13.86		missing SMILES			OUTLIER
+0383_00929	Flumethrin	C6H7ClN4O2	13.86		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_00930	Flumetsulam	C12H9F2N5O2S	4.83		missing SMILES			
 0383_00931	Flumioxazin	C19H15FN2O4	8.73		missing SMILES			
 0383_00932	Flunitrazepam	C16H12FN3O3	7.83		missing SMILES			
@@ -825,7 +825,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01047	Imazosulfuron	C14H13ClN6O5S	8.78		missing SMILES			
 0383_01048	Imibenconazole	C17H13Cl3N4S	12.36		missing SMILES			
 0383_01049	Imidacloprid	C9H10ClN5O2	4.76		missing SMILES			
-0383_01050	Imidacloprid-guanidine	C9H11ClN4	11.03		missing SMILES			OUTLIER
+0383_01050	Imidacloprid-guanidine	C9H11ClN4	11.03		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01051	Imidacloprid-urea	C9H10ClN3O	4.71		missing SMILES			
 0383_01052	Imidazolidinon- 1-3-Dimethyl-2-	C5H10N2O	3.53		missing SMILES			
 0383_01053	Imidocarb	C19H20N6O	3.78		missing SMILES			
@@ -921,7 +921,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01151	JWH-412-5F. F2201	C24H21F2NO	11.64		missing SMILES			
 0383_01152	Kavain	C14H14O3	8.32		missing SMILES			
 0383_01153	Ketamine	C13H16ClNO	4.61		missing SMILES			
-0383_01154	Ketamine-Nor	C26H35FO6	4.69		missing SMILES			OUTLIER
+0383_01154	Ketamine-Nor	C26H35FO6	4.69		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01155	Ketazolam	C20H17ClN2O3	9.79		missing SMILES			
 0383_01156	Ketobemidone	C15H21NO2	4.26		missing SMILES			
 0383_01157	Ketoprofen	C16H14O3	8.53		missing SMILES			
@@ -937,7 +937,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01170	Lercanidipine	C36H41N3O6	11.05		missing SMILES			
 0383_01171	Lethane 384	C9H17NO2S	8.12		missing SMILES			
 0383_01172	Letrozole	C17H17N3	6.33		missing SMILES			
-0383_01173	Leuco malachite green (LMG)	C23H26N2	13.69		missing SMILES			SUSPECT
+0383_01173	Leuco malachite green (LMG)	C23H26N2	13.69		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01181	Levomepromazine-sulfoxide	C15H14N2O3	5.98		missing SMILES			
 0383_01183	Lidocaine	C14H22N2O	4.54		missing SMILES			
 0383_01184	Lidocaine-Nor	C12H18N2O	4.33		missing SMILES			
@@ -949,7 +949,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01197	Lormetazepam	C16H12Cl2N2O2	8.61		missing SMILES			
 0383_01198	Losartan	C22H23ClN6O	8.19		missing SMILES			
 0383_01203	Lufenuron	C17H8Cl2F8N2O3	12.48		missing SMILES			
-0383_01207	M-144	C9H11NO2	12.9		missing SMILES			OUTLIER
+0383_01207	M-144	C9H11NO2	12.9		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01208	MAB-CHMINACA	C21H30N4O2	11.82		missing SMILES			
 0383_01209	Mabuterol	C13H18ClF3N2O	5.28		missing SMILES			
 0383_01211	Malachite green (MG)	C23H25N2	8.34		missing SMILES			
@@ -1203,7 +1203,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01524	Oxypertine	C23H29N3O2	5.76		missing SMILES			
 0383_01525	Oxyphencyclimine	C20H28N2O3	7.98		missing SMILES			
 0383_01527	Pantoprazole	C16H15F2N3O4S	7.46		missing SMILES			
-0383_01528	Papaverine	C12H20N4OS	6.27		missing SMILES			SUSPECT
+0383_01528	Papaverine	C12H20N4OS	6.27		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01529	Paracetamol	C8H9NO2	3.48		missing SMILES			
 0383_01530	Paraoxon	C10H14NO6P	8.01		missing SMILES			
 0383_01531	Paraoxon-methyl	C8H10NO6P	6.36		missing SMILES			
@@ -1369,7 +1369,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_01713	Proxyphylline	C10H14N4O3	4.34		missing SMILES			
 0383_01714	Psilocin	C12H16N2O	3.29		missing SMILES			
 0383_01715	PVP- Alpha	C15H21NO	5.08		missing SMILES			
-0383_01716	PX-1	C8H4O3	9.58		missing SMILES			SUSPECT
+0383_01716	PX-1	C8H4O3	9.58		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_01719	Pyraclostrobin	C19H18ClN3O4	11.16		missing SMILES			
 0383_01720	Pyraflufen-ethyl	C13H9Cl2F3N2O4	10.9		missing SMILES			
 0383_01721	Pyranocoumarin	C20H18O4	11.07		missing SMILES			
@@ -1578,7 +1578,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_02011	Thioridazine-5-sulfoxide	C21H26N2OS2	6.64		missing SMILES			
 0383_02012	Thiothixene	C23H29N3O2S2	8.38		missing SMILES			
 0383_02013	Thiram (Tetramethylthiuramdisulfide.TMTD)	C6H12N2S4	6.8		missing SMILES			
-0383_02014	THJ	H2O3S2	13.65		missing SMILES			OUTLIER
+0383_02014	THJ	H2O3S2	13.65		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_02015	THJ-018	C23H22N2O	13.05		missing SMILES			
 0383_02016	THJ-2201	C23H21FN2O	11.89		missing SMILES			
 0383_02017	THJ-5F	C22H21FN4O	12.52		missing SMILES			
@@ -1716,7 +1716,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_02189	Warfarin	C19H16O4	9.351		missing SMILES			
 0383_02190	Genistein	C15H10O5	7.696		missing SMILES			
 0383_02191	Propoxycarbazone	C15H18N4O7S	5.728		missing SMILES			
-0383_02193	Dimethachlor CGA369873	C10H13NO4S	9.341		missing SMILES			SUSPECT
+0383_02193	Dimethachlor CGA369873	C10H13NO4S	9.341		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_02194	Metazachlor BH479-12	C14H13N3O5	4.424		missing SMILES			
 0383_02197	Daminozide	C6H12N2O3	2.179		missing SMILES			
 0383_02199	Metazachlor OA	C14H15N3O3	5.086		missing SMILES			
@@ -1776,7 +1776,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0383_02282	3-Iodopropynyl butylcarbamate	C8H12INO2	8.047		missing SMILES			
 0383_02283	2-Benzothiazolesulfonic acid	C7H5NO3S2	4.484		missing SMILES			
 0383_02284	Daidzein	C15H10O4	6.893		missing SMILES			
-0383_02285	Denatonium	C21H28N2O	12.312		missing SMILES			OUTLIER
+0383_02285	Denatonium	C21H28N2O	12.312		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0383_02286	2-(4-Morpholinyl)benzothiazole	C11H12N2OS	8.498		missing SMILES			
 0383_02287	2-Morpholinothiobenzothiazole	C11H12N2OS2	9.853		missing SMILES			
 0383_02288	N-Cyclohexyl-2-benzothiazol-amine	C13H16N2S	10.857		missing SMILES			

@@ -7,7 +7,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0030_00007	Theobromine	C7H8N4O2	1.45		missing SMILES			
 0030_00008	Pyrogallol 2-O-sulfate	C6H6O6S	1.49		missing SMILES			
 0030_00009	Protocatechuic acid	C7H6O4	1.54		missing SMILES			
-0030_00011	Ursolic acid	C30H48O3	1.8		missing SMILES			OUTLIER
+0030_00011	Ursolic acid	C30H48O3	1.8		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0030_00012	Chlorogenic acid	C16H18O9	1.81		missing SMILES			
 0030_00013	(-)-Epicatechin	C15H14O6	1.99		missing SMILES			
 0030_00015	Hippuric acid	C9H9NO3	2.01		missing SMILES			

@@ -40,7 +40,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0261_00039	4-Hydroxybenzotriazole	C6H5N3O	7		missing SMILES			
 0261_00040	Tetrabromobisphenol A	C15H12Br4O2	11.67		missing SMILES			
 0261_00041	Butylparaben	C11H14O3	10.55		missing SMILES			
-0261_00042	Perfluorobutanoic acid	C4HF7O2	2.91		missing SMILES			SUSPECT
+0261_00042	Perfluorobutanoic acid	C4HF7O2	2.91		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0261_00044	Perfluorotetradecanoic acid	C14HF27O2	9.93		missing SMILES			
 0261_00045	Tetrachlorosalicylanilide	C13H7Cl4NO2	10.21		missing SMILES			
 0261_00046	5-Fluorouracil	C4H3FN2O2	2.09		missing SMILES			
@@ -76,7 +76,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0261_00078	Bicalutamide	C18H14F4N2O4S	10.73		missing SMILES			
 0261_00079	4-Bromophenol	C6H5BrO	9.85		missing SMILES			
 0261_00080	Propanil	C9H9Cl2NO	10.57		missing SMILES			
-0261_00081	Raloxifene	C28H27NO4S	16.21		missing SMILES			SUSPECT
+0261_00081	Raloxifene	C28H27NO4S	16.21		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0261_00082	Bifenox free acid	C13H7Cl2NO5	9.15		missing SMILES			
 0261_00083	Oryzalin	C12H18N4O6S	11.25		missing SMILES			
 0261_00084	Flufenoxuron	C21H11ClF6N2O3	11.89		missing SMILES			

@@ -17,7 +17,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0397_00016			3.87	10742		COC1=CC(=CC(=C1O)OC)C(=O)O								
 0397_00017			3.95	12122		C1=CC(=CC(=C1)O)CC(=O)O								
 0397_00018			3.96	72276	C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O									
-0397_00019			3.97	57376202	CC(C)(C)OC(=O)N1CCC([C@H]1N)C(=O)OCC2=CC=CC=C2								SUSPECT	
+0397_00019			3.97	57376202	CC(C)(C)OC(=O)N1CCC([C@H]1N)C(=O)OCC2=CC=CC=C2								EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	
 0397_00020			3.98	1738		COC1=C(C=CC(=C1)CC(=O)O)O								
 0397_00021			4.07	5944	C[C@@]12[C@H]3CC[C@@H]([C@@]1(C(=O)OC2=O)C)O3									
 0397_00022			4.08	88708	C=C[C@H]1[C@@H](OC=C2C1=CCOC2=O)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O									

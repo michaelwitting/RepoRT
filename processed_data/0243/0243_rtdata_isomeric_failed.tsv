@@ -222,7 +222,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0243_01038	Fipronil	C12H4Cl2F6N4OS	5.867		missing SMILES			
 0243_01039	Flazasulfuron	C13H12F3N5O5S	5.03		missing SMILES			
 0243_01041	Fuberidazole	C11H8N2O	2.98		missing SMILES			
-0243_01043	Isocarbophos	C11H16NO4PS	2.8		missing SMILES			SUSPECT
+0243_01043	Isocarbophos	C11H16NO4PS	2.8		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0243_01044	Isoxaben	C18H24N2O4	5.572		missing SMILES			
 0243_01048	Mandipropamid	C23H22ClNO4	5.424		missing SMILES			
 0243_01049	Metamitron	C10H10N4O	3.538		missing SMILES			

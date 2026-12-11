@@ -12,7 +12,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0025_00012	xanthine	C5H4N4O2	1.56		missing SMILES			
 0025_00013	pyridoxine	C8H11NO3	0.73		missing SMILES			
 0025_00018	kynurenine	C10H12N2O3	3.76		missing SMILES			
-0025_00032	citric acid monohydrate	C6H8O7	8.41		missing SMILES			OUTLIER
+0025_00032	citric acid monohydrate	C6H8O7	8.41		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0025_00035	1-4, diaminobutane	C4H12N2	0.6		missing SMILES			
 0025_00036	betaine	C5H11NO2	0.69		missing SMILES			
 0025_00037	uracil	C4H4N2O2	0.87		missing SMILES			

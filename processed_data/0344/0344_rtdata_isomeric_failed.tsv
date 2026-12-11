@@ -265,7 +265,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0344_01078	Diuron	C9H10Cl2N2O	4.592		missing SMILES			
 0344_01079	Fenamidone	C17H17N3OS	5.203		missing SMILES			
 0344_01080	Fenazaquin	C20H22N2O	6.524		missing SMILES			
-0344_01081	Fenobucarb	C12H17NO2	2.909		missing SMILES			SUSPECT
+0344_01081	Fenobucarb	C12H17NO2	2.909		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0344_01082	Fenpropidine	C19H31N	4.445		missing SMILES			
 0344_01083	Fenpyroximate	C24H27N3O4	6.488		missing SMILES			
 0344_01084	Imidacloprid	C9H10ClN5O2	3.422		missing SMILES			
@@ -319,7 +319,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0344_01141	Methoprotryne	C11H21N5OS	4.055		missing SMILES			
 0344_01142	Moxidectin	C37H53NO8	7.032		missing SMILES			
 0344_01143	Nitenpyram	C11H15ClN4O2	2.812		missing SMILES			
-0344_01145	Pymetrozin	C10H11N5O	1.224		missing SMILES			SUSPECT
+0344_01145	Pymetrozin	C10H11N5O	1.224		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0344_01146	Pyracarbolid	C13H15NO2	4.434		missing SMILES			
 0344_01147	Quinmerac	C11H8ClNO2	3.433		missing SMILES			
 0344_01148	Rotenone	C23H22O6	5.476		missing SMILES			

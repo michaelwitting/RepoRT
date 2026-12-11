@@ -28,7 +28,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0255_01039	Flazasulfuron	C13H12F3N5O5S	4.71		missing SMILES			
 0255_01040	Flufenoxuron	C21H11ClF6N2O3	6.255		missing SMILES			
 0255_01041	Fuberidazole	C11H8N2O	2.717		missing SMILES			
-0255_01043	Isocarbophos	C11H16NO4PS	2.505		missing SMILES			SUSPECT
+0255_01043	Isocarbophos	C11H16NO4PS	2.505		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0255_01044	Isoxaben	C18H24N2O4	5.27		missing SMILES			
 0255_01047	Lufenuron	C17H8Cl2F8N2O3	6.069		missing SMILES			
 0255_01048	Mandipropamid	C23H22ClNO4	5.132		missing SMILES			

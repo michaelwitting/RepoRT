@@ -16,7 +16,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0270_00018	Climbazole	C15H17ClN2O2	9.6675		missing SMILES			
 0270_00020	Cyanazine	C9H17ClN6	8.99		missing SMILES			
 0270_00021	Diuron	C9H10Cl2N2O	10.54		missing SMILES			
-0270_00024	Flecainide	C17H20F6N2O3	5.87		missing SMILES			SUSPECT
+0270_00024	Flecainide	C17H20F6N2O3	5.87		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0270_00025	fluconazole	C13H12F2N6O	5.948		missing SMILES			
 0270_00026	Glimepiride	C24H34N4O5S	13.456		missing SMILES			
 0270_00027	Haloperidol	C21H23ClFNO2	5.895		missing SMILES			

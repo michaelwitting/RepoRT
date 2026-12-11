@@ -1,7 +1,7 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0021_00002	Laudanosine	C21H27NO4	8.390866667		missing SMILES			
 0021_00003	Genistein	C15H10O5	13.08253333		missing SMILES			
-0021_00004	Tyramine	C8H11NO	8.44655		missing SMILES			SUSPECT
+0021_00004	Tyramine	C8H11NO	8.44655		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0021_00010	Amentoflavone	C30H18O10	14.17426667		missing SMILES			
 0021_00011	Biochanin_A	C16H12O5	16.05868333		missing SMILES			
 0021_00015	Salsolinol	C10H13NO2	1.080765		missing SMILES			

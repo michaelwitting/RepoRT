@@ -3,7 +3,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00064	Decanoyl-L-carnitine	C17H33NO4	3.836		missing SMILES			
 0248_00078	Propionyl-L-carnitine	C10H19NO4	0.701		missing SMILES			
 0248_00095	Stearoyl-L-carnitine	C25H49NO4	5.456		missing SMILES			
-0248_00101	Isopalmitic acid	C16H32O2	4.035		missing SMILES			SUSPECT
+0248_00101	Isopalmitic acid	C16H32O2	4.035		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00113	Phytanic acid	C20H40O2	4.836		missing SMILES			
 0248_00115	Behenic acid	C22H44O2	5.23		missing SMILES			
 0248_00140	3,3-Dimethylglutaric acid	C7H12O4	2.555		missing SMILES			
@@ -48,7 +48,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00278	P-HYDROXYPHENYLACETATE	C8H8O3	0.541		missing SMILES			
 0248_00279	PHENYLALANINE	C9H11NO2	1.035		missing SMILES			
 0248_00281	L-DOPA	C9H11NO4	0.569		missing SMILES			
-0248_00282	URIDINE	C9H12N2O6	4.678		missing SMILES			OUTLIER
+0248_00282	URIDINE	C9H12N2O6	4.678		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00284	CYTIDINE	C9H13N3O5	0.52		missing SMILES			
 0248_00286	CARNOSINE	C9H14N4O3	0.468		missing SMILES			
 0248_00290	XANTHOSINE	C10H12N4O6	0.752		missing SMILES			
@@ -149,7 +149,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00644	3-HYDROXYANTHRANILATE	C7H7NO3	0.572		missing SMILES			
 0248_00645	3-AMINO-4-HYDROXYBENZOATE	C7H7NO3	0.572		missing SMILES			
 0248_00651	LIPOAMIDE	C8H15NOS2	3.533		missing SMILES			
-0248_00656	3-(2-HYDROXYPHENYL)PROPANOATE	C9H10O3	5.084		missing SMILES			SUSPECT
+0248_00656	3-(2-HYDROXYPHENYL)PROPANOATE	C9H10O3	5.084		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00658	DIHYDROBIOPTERIN	C9H13N5O3	3.378		missing SMILES			
 0248_00660	CAFFEATE	C9H8O4	2.553		missing SMILES			
 0248_00662	3,5-DIIODO-L-TYROSINE	C9H9I2NO3	2.574		missing SMILES			
@@ -211,7 +211,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00858	3-Propylmalic acid	C7H12O5	2.391		missing SMILES			
 0248_00859	3-Hydroxysuberic Acid	C8H14O5	2.122		missing SMILES			
 0248_00861	3-Hydroxy Sebacic Acid	C10H18O5	2.89		missing SMILES			
-0248_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.243		missing SMILES			SUSPECT
+0248_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.243		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00871	Allantoin	C4H6N4O3	0.559		missing SMILES			
 0248_00872	4-Pyridoxolactone	C8H7NO3	0.78		missing SMILES			
 0248_00874	Xanthurenic acid	C10H7NO4	2.44		missing SMILES			
@@ -229,7 +229,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00905	Orotic acid	C5H4N2O4	0.699		missing SMILES			
 0248_00906	Phenylpyruvic acid	C9H8O3	2.255		missing SMILES			
 0248_00918	4,6-Dioxoheptanoic acid	C7H10O4	2.118		missing SMILES			
-0248_00919	3-Hydroxyhexanedioic Acid	C6H10O5	5.089		missing SMILES			OUTLIER
+0248_00919	3-Hydroxyhexanedioic Acid	C6H10O5	5.089		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00924	Azaconazole	C12H11Cl2N3O2	4.304		missing SMILES			
 0248_00926	Buprofezin	C16H23N3OS	5.454		missing SMILES			
 0248_00927	Cymiazol hydrochloride	C12H14N2S	2.872		missing SMILES			
@@ -280,7 +280,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_00978	Vamidothion	C8H18NO4PS2	3.033		missing SMILES			
 0248_00979	Bitertanol	C20H23N3O2	5.166		missing SMILES			
 0248_00981	Difenoconazole	C19H17Cl2N3O3	5.438		missing SMILES			
-0248_00982	Etofenprox	C25H28O3	2.958		missing SMILES			OUTLIER
+0248_00982	Etofenprox	C25H28O3	2.958		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_00983	Fenhexamid	C14H17Cl2NO2	4.992		missing SMILES			
 0248_00985	Indoxacarb	C22H17ClF3N3O7	5.721		missing SMILES			
 0248_00986	Isoxaflutole	C15H12F3NO4S	4.825		missing SMILES			
@@ -331,7 +331,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_01040	Flufenoxuron	C21H11ClF6N2O3	6.027		missing SMILES			
 0248_01041	Fuberidazole	C11H8N2O	2.408		missing SMILES			
 0248_01042	Hexythiazox	C17H21ClN2O2S	6.131		missing SMILES			
-0248_01043	Isocarbophos	C11H16NO4PS	2.355		missing SMILES			SUSPECT
+0248_01043	Isocarbophos	C11H16NO4PS	2.355		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_01044	Isoxaben	C18H24N2O4	5.065		missing SMILES			
 0248_01045	Kresoxim-methyl	C18H19NO4	5.384		missing SMILES			
 0248_01046	Linuron	C9H10Cl2N2O2	4.76		missing SMILES			
@@ -366,7 +366,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0248_01078	Diuron	C9H10Cl2N2O	4.306		missing SMILES			
 0248_01079	Fenamidone	C17H17N3OS	4.933		missing SMILES			
 0248_01080	Fenazaquin	C20H22N2O	6.17		missing SMILES			
-0248_01081	Fenobucarb	C12H17NO2	2.408		missing SMILES			SUSPECT
+0248_01081	Fenobucarb	C12H17NO2	2.408		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0248_01082	Fenpropidine	C19H31N	3.871		missing SMILES			
 0248_01083	Fenpyroximate	C24H27N3O4	6.211		missing SMILES			
 0248_01084	Imidacloprid	C9H10ClN5O2	3.164		missing SMILES			

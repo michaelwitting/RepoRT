@@ -23,7 +23,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00037	Hydroxyindoleacetic acid	C10H9NO3	5.71		missing SMILES			
 0047_00039	Imidacloprid	C9H10ClN5O2	8.57		missing SMILES			
 0047_00040	Ketoprofen	C16H14O3	28.33		missing SMILES			
-0047_00044	Malathion	C10H19O6PS2	40.81		missing SMILES			SUSPECT
+0047_00044	Malathion	C10H19O6PS2	40.81		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00045	Methylparaben	C8H8O3	10.0		missing SMILES			
 0047_00047	Nicotine	C10H14N2	3.37		missing SMILES			
 0047_00049	Oxazepam	C15H11ClN2O2	20.56		missing SMILES			
@@ -42,13 +42,13 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00075	Atrazine-desisopropyl	C5H8ClN5	6.98		missing SMILES			
 0047_00076	Flonicamid	C9H6F3N3O	7.52		missing SMILES			
 0047_00078	Metamitron	C10H10N4O	8.55		missing SMILES			
-0047_00079	Quinmerac	C11H8ClNO2	8.87		missing SMILES			OUTLIER
+0047_00079	Quinmerac	C11H8ClNO2	8.87		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00080	Ethidimuron	C7H12N4O3S2	9.06		missing SMILES			
 0047_00082	Imazamox	C15H19N3O4	9.34		missing SMILES			
 0047_00083	Atrazine-2-hydroxy	C8H15N5O	9.5		missing SMILES			
-0047_00084	Dichlorprop	C9H8Cl2O3	10.03		missing SMILES			OUTLIER
+0047_00084	Dichlorprop	C9H8Cl2O3	10.03		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00085	Pirimicarb	C11H18N4O2	11.0		missing SMILES			
-0047_00087	Imazamethabenz-methyl	C16H20N2O3	14.25		missing SMILES			SUSPECT
+0047_00087	Imazamethabenz-methyl	C16H20N2O3	14.25		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00088	Bromacil	C9H13BrN2O2	14.31		missing SMILES			
 0047_00089	Fluroxypyr	C7H5Cl2FN2O3	14.38		missing SMILES			
 0047_00090	Simazine	C7H12ClN5	14.48		missing SMILES			
@@ -110,12 +110,12 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00151	Alachlor	C15H20ClNO2	39.42		missing SMILES			
 0047_00152	Iprodione	C13H13Cl2N3O3	39.89		missing SMILES			
 0047_00153	Flufenacet	C14H13F4N3O2S	41.1		missing SMILES			
-0047_00154	Oryzalin	C12H18N4O6S	41.25		missing SMILES			OUTLIER
+0047_00154	Oryzalin	C12H18N4O6S	41.25		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00155	Bixafen	C18H12Cl2F3N3O	42.19		missing SMILES			
 0047_00156	Beflubutamid	C18H17F4NO2	42.74		missing SMILES			
 0047_00157	Pyraclostrobine	C19H18ClN3O4	43.47		missing SMILES			
 0047_00158	Pencycuron	C19H21ClN2O	43.67		missing SMILES			
-0047_00159	2-chloro-4-methylbenzoic acid	C8H7ClO2	44.27		missing SMILES			OUTLIER
+0047_00159	2-chloro-4-methylbenzoic acid	C8H7ClO2	44.27		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00160	1-(4-Isopropylphenyl)urea	C10H14N2O	5.9		missing SMILES			
 0047_00163	Acetamiprid	C10H11ClN4	10.2		missing SMILES			
 0047_00171	Atrazine	C8H14ClN5	26.69		missing SMILES			
@@ -123,7 +123,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00176	Carbaryl	C12H11NO2	14.51		missing SMILES			
 0047_00179	Chlorpyrifos-methyl	C7H7Cl3NO3PS	43.91		missing SMILES			
 0047_00212	Pirimicarb	C11H18N4O2	5.65		missing SMILES			
-0047_00223	Pymetrozine	C10H11N5O	26.7		missing SMILES			OUTLIER
+0047_00223	Pymetrozine	C10H11N5O	26.7		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0047_00230	Thiamethoxam	C8H10ClN5O3S	6.97		missing SMILES			
 0047_00311	2,4-mcpa	C9H9ClO3	17.2		missing SMILES			
 0047_00324	Carbetamide	C12H16N2O3	13.51		missing SMILES			

@@ -40,20 +40,20 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0009_00074	DL-2,3-Diaminopropionic acid monohydrochloride	C3H8N2O2	0.15		missing SMILES			
 0009_00076	DL-Isocitric acid trisodium salt	C6H8O7	0.24		missing SMILES			
 0009_00077	D-Mannose-6-phosphate barium salt hydrate	C6H13O9P	0.17		missing SMILES			
-0009_00078	D-myo-Inositol-1,4-bis-phosphate potassium salt from bovine brain	C6H14O12P2	2.13		missing SMILES			OUTLIER
+0009_00078	D-myo-Inositol-1,4-bis-phosphate potassium salt from bovine brain	C6H14O12P2	2.13		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0009_00079	Riboflavin-5â€²-monophosphate sodium salt hydrate	C17H21N4O9P	1.19		missing SMILES			
 0009_00080	Fumaric acid	C4H4O4	0.42		missing SMILES			
 0009_00081	Fusaric acid	C10H13NO2	1.37		missing SMILES			
 0009_00083	Gly-Gly	C4H8N2O3	0.16		missing SMILES			
 0009_00084	Guanine	C5H5N5O	0.32		missing SMILES			
-0009_00087	n-heptanoic acid	C7H15O2	0.29		missing SMILES			OUTLIER
+0009_00087	n-heptanoic acid	C7H15O2	0.29		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0009_00088	Hypotaurine	C2H7NO2S	0.16		missing SMILES			
 0009_00090	Isoguvacine hydrochloride	C6H9NO2	0.18		missing SMILES			
 0009_00099	L-Homocarnosine	C10H16N4O3	0.16		missing SMILES			
 0009_00111	Mecamylamine hydrochloride	C11H21N	1.35		missing SMILES			
 0009_00112	Methanesulfonic acid solution	CH4O3S	0.17		missing SMILES			
 0009_00113	Methylguanidine hydrochloride	C2H7N3	0.18		missing SMILES			
-0009_00114	Minoxidil	C9H15N5O	1.32		missing SMILES			SUSPECT
+0009_00114	Minoxidil	C9H15N5O	1.32		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0009_00117	PIPES	C8H18N2O6S2	0.16		missing SMILES			
 0009_00118	3,4-Dihydroxybenzoic acid	C7H6O4	1.14		missing SMILES			
 0009_00119	Pyridine-2-aldoxime methochloride	C7H8N2O	0.25		missing SMILES			
@@ -77,7 +77,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0009_00150	Malvidin Chloride	C17H15O7+	2.15		missing SMILES			
 0009_00164	Dihydrocapsaicin	C18H29NO3	2		missing SMILES			
 0009_00171	3,4-dihydroxyphenylacetic acid	C8H8O4	1.16		missing SMILES			
-0009_00173	3-cyanopyridine	C6H4N2	1.18		missing SMILES			SUSPECT
+0009_00173	3-cyanopyridine	C6H4N2	1.18		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0009_00178	2'-deoxyguanosine 5'-monophosphate sodium salt hydrate	C10H14N5O7P	0.72		missing SMILES			
 0009_00179	4-methylumbelliferyl acetate	C12H10O4	1.69		missing SMILES			
 0009_00180	pyridoxal-5'-phosphate hydrate	C8H10NO6P	0.39		missing SMILES			

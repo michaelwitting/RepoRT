@@ -130,7 +130,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0260_00145	Oxasulfuron	C17H18N4O6S	10.585		missing SMILES			
 0260_00146	Triasulfuron	C14H16ClN5O5S	10.56		missing SMILES			
 0260_00148	Pendimethalin	C13H19N3O4	11.999		missing SMILES			
-0260_00149	Tyrosin	C9H11NO3	10.447		missing SMILES			OUTLIER
+0260_00149	Tyrosin	C9H11NO3	10.447		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0260_00150	Paracetamol	C8H9NO2	4.85		missing SMILES			
 0260_00151	Phenacetin	C10H13NO2	9.281		missing SMILES			
 0260_00152	Atrazin-2-hydroxy	C8H15N5O	8.071		missing SMILES			
@@ -331,7 +331,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0260_00381	Etofibrat	C18H18ClNO5	9.798		missing SMILES			
 0260_00383	Genistein	C15H10O5	10.167		missing SMILES			
 0260_00384	Coumestrol	C15H8O5	10.406		missing SMILES			
-0260_00385	Oxypurinol	C5H4N4O2	10.368		missing SMILES			OUTLIER
+0260_00385	Oxypurinol	C5H4N4O2	10.368		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0260_00386	Benzophenone	C13H10O	10.872		missing SMILES			
 0260_00387	Furosemid	C12H11ClN2O5S	9.912		missing SMILES			
 0260_00388	Primidon	C12H14N2O2	8.581		missing SMILES			

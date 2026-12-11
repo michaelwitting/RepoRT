@@ -71,7 +71,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00073	Gramine	C11H14N2	3.06		missing SMILES			
 0219_00074	Chalcone	C15H12O	9.02		missing SMILES			
 0219_00075	Amino-nitro-toluene	C7H8N2O2	2.34		missing SMILES			
-0219_00076	Methyl cinnamate	C10H10O2	2.87		missing SMILES			OUTLIER
+0219_00076	Methyl cinnamate	C10H10O2	2.87		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0219_00077	Thiobispropanoic acid	C6H10O4S	2.06		missing SMILES			
 0219_00078	Scoparone	C11H10O4	5		missing SMILES			
 0219_00079	cis-Cinnamic acid	C9H8O2	5.42		missing SMILES			
@@ -561,7 +561,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00609	Dihydoroferuloyl Octylamine	C18H31NO3	5.25		missing SMILES			
 0219_00610	Flavonol base + 6O, O-MalonylHex	C24H22O16	3.88		missing SMILES			
 0219_00611	HexCer t18:0	C24H47NO9	4.55		missing SMILES			
-0219_00612	Trisaccharides (Hex-Hex-AcetylHexA)	C20H32O18	5.48		missing SMILES			SUSPECT
+0219_00612	Trisaccharides (Hex-Hex-AcetylHexA)	C20H32O18	5.48		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0219_00614	Furostane base -1H2O -2H + 1O, O-Hex, O-Pen-dHex	C44H70O17	5.59		missing SMILES			
 0219_00615	Solasodine base + 2H, 1Acetyl, O-Hex, O-Hex-Hex-Hex-Pen	C58H95NO29	3.59		missing SMILES			
 0219_00616	Medicagenic acid base + O-Hex-Malonylate	C39H58O14	7.45		missing SMILES			

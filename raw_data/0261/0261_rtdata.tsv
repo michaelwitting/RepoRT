@@ -40,7 +40,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0261_00039	4-Hydroxybenzotriazole	C6H5N3O	7.0			Oc1cccc2[nH]nnc12								
 0261_00040	Tetrabromobisphenol A	C15H12Br4O2	11.67			CC(C)(c1cc(Br)c(O)c(Br)c1)c1cc(Br)c(O)c(Br)c1								
 0261_00041	Butylparaben	C11H14O3	10.55			CCCCOC(=O)c1ccc(O)cc1								
-0261_00042	Perfluorobutanoic acid	C4HF7O2	2.91			OC(=O)C(F)(F)C(F)(F)C(F)(F)F							SUSPECT	removed another duplicate entry
+0261_00042	Perfluorobutanoic acid	C4HF7O2	2.91			OC(=O)C(F)(F)C(F)(F)C(F)(F)F							EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	removed another duplicate entry
 0261_00044	Perfluorotetradecanoic acid	C14HF27O2	9.93			OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F								
 0261_00045	Tetrachlorosalicylanilide	C13H7Cl4NO2	10.21			Oc1c(Cl)cc(Cl)cc1C(=O)Nc1ccc(Cl)c(Cl)c1								
 0261_00046	5-Fluorouracil	C4H3FN2O2	2.09			Fc1c[nH]c(=O)[nH]c1=O								
@@ -78,7 +78,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0261_00078	Bicalutamide	C18H14F4N2O4S	10.73			CC(O)(CS(=O)(=O)C1=CC=C(F)C=C1)C(=O)NC1=CC(=C(C=C1)C#N)C(F)(F)F								
 0261_00079	4-Bromophenol	C6H5BrO	9.85			OC1=CC=C(Br)C=C1								
 0261_00080	Propanil	C9H9Cl2NO	10.57			CCC(=O)NC1=CC(Cl)=C(Cl)C=C1								
-0261_00081	Raloxifene	C28H27NO4S	16.21			OC1=CC=C(C=C1)C1=C(C(=O)C2=CC=C(OCCN3CCCCC3)C=C2)C2=C(S1)C=C(O)C=C2							SUSPECT	
+0261_00081	Raloxifene	C28H27NO4S	16.21			OC1=CC=C(C=C1)C1=C(C(=O)C2=CC=C(OCCN3CCCCC3)C=C2)C2=C(S1)C=C(O)C=C2							EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	
 0261_00082	Bifenox free acid	C13H7Cl2NO5	9.15			OC(=O)C1=C(C=CC(OC2=C(Cl)C=C(Cl)C=C2)=C1)[N+]([O-])=O								
 0261_00083	Oryzalin	C12H18N4O6S	11.25			CCCN(CCC)C1=C(C=C(C=C1[N+]([O-])=O)S(N)(=O)=O)[N+]([O-])=O								
 0261_00084	Flufenoxuron	C21H11ClF6N2O3	11.89			FC1=CC(OC2=CC=C(C=C2Cl)C(F)(F)F)=CC=C1NC(=O)NC(=O)C1=C(F)C=CC=C1F								

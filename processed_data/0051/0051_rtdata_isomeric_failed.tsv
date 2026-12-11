@@ -25,7 +25,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0051_00037	Hydroferulic acid	C7H6O3	28.46		missing SMILES			
 0051_00038	Quercetin-3,4'-diglucoside	C12H16O3	29.15		missing SMILES			
 0051_00039	3-(3-hydroxyphenyl)propanoic acid	C7H6O4	29.53		missing SMILES			
-0051_00041	o-Anisic acid	C7H6O4	31.44		missing SMILES			SUSPECT
+0051_00041	o-Anisic acid	C7H6O4	31.44		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0051_00042	Robinin	C7H6O5	31.83		missing SMILES			
 0051_00043	homoveratric acid	C7H6O5	32.5		missing SMILES			
 0051_00045	Veratric acid	C8H8O3	32.96		missing SMILES			

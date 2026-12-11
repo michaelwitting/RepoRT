@@ -1,7 +1,7 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0010_00002	1,2dioleoyl_GLP_Na	C42H79O10P	15.7		missing SMILES			
 0010_00008	1-palmitoyl-sn-glycero-3PC	C24H50NO7P	5.9		missing SMILES			
-0010_00010	5alfa-colestane	C27H48	9.2		missing SMILES			SUSPECT
+0010_00010	5alfa-colestane	C27H48	9.2		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0010_00011	arachidic acid	C20H40O2	13.9		missing SMILES			
 0010_00012	BehenicAcid	C22H44O2	15.8		missing SMILES			
 0010_00013	betaSitosterolglucoside	C35H60O6	12.6		missing SMILES			
@@ -28,7 +28,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0010_00058	oleic_acid	C18H34O2	10.3		missing SMILES			
 0010_00060	palmitic_acid	C16H32O2	9.9		missing SMILES			
 0010_00061	palmitoleic_acid	C16H30O2	8.4		missing SMILES			
-0010_00063	PS	C3H8NO6P	14.9		missing SMILES			OUTLIER
+0010_00063	PS	C3H8NO6P	14.9		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0010_00064	StearicAcid	C18H36O2	12		missing SMILES			
 0010_00069	T-LCA	C12H16FNO3	2		missing SMILES			
 0010_00070	tripentadecanoate TG15:0	C54H104O6	23.8		missing SMILES			

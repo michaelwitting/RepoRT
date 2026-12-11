@@ -7,14 +7,14 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0407_00006			4.05	1153	NC(Cc1ccc(O)cc1)C(O)=O	C1=CC(=CC=C1CC(C(=O)O)N)O								
 0407_00007			4.21	857	CC(C)CC(N)C(O)=O	CC(C)CC(C(=O)O)N								
 0407_00008			5.95	994	NC(Cc1ccccc1)C(O)=O	C1=CC=C(C=C1)CC(C(=O)O)N								
-0407_00009			6.46	65084	O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1								OUTLIER	
+0407_00009			6.46	65084	O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1								EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	
 0407_00010			6.83	370	OC(=O)c1cc(O)c(O)c(O)c1	C1=C(C=C(C(=C1O)O)O)C(=O)O								
 0407_00011			7.04	988	CC(C)(CO)C(O)C(=O)NCCC(O)=O	CC(C)(CO)C(C(=O)NCCC(=O)O)O								
 0407_00012			7.71	6440397	C1=CC(=C(C=C1/C=C/C(=O)O[C@H]([C@H](C(=O)O)O)C(=O)O)O)O									
-0407_00013			8.12	146798	O[C@H]1Cc2c(O)cc(O)c([C@H]3[C@H](O)[C@H](Oc4cc(O)cc(O)c34)c3ccc(O)c(O)c3)c2O[C@@H]1c1ccc(O)c(O)c1								SUSPECT	
+0407_00013			8.12	146798	O[C@H]1Cc2c(O)cc(O)c([C@H]3[C@H](O)[C@H](Oc4cc(O)cc(O)c34)c3ccc(O)c(O)c3)c2O[C@@H]1c1ccc(O)c(O)c1								EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	
 0407_00014			8.26	1148	NC(Cc1c[nH]c2ccccc12)C(O)=O	C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)N								
 0407_00015			8.34	124025	O[C@@H]1Cc2c(O)cc3O[C@@]4(Oc5cc(O)cc(O)c5[C@@H]([C@H]4O)c3c2O[C@@H]1c1ccc(O)c(O)c1)c1ccc(O)c(O)c1									
-0407_00016			8.35	11250133	O[C@H]1Cc2c(O)cc(O)c([C@@H]3[C@@H](O)[C@H](Oc4cc(O)cc(O)c34)c3ccc(O)c(O)c3)c2O[C@@H]1c1ccc(O)c(O)c1								SUSPECT	
+0407_00016			8.35	11250133	O[C@H]1Cc2c(O)cc(O)c([C@@H]3[C@@H](O)[C@H](Oc4cc(O)cc(O)c34)c3ccc(O)c(O)c3)c2O[C@@H]1c1ccc(O)c(O)c1								EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION	
 0407_00017			9.29	72551452	O[C@H]([C@H](OC(=O)\C=C/c1ccc(O)cc1)C(O)=O)C(O)=O									
 0407_00018			9.39	147299	O[C@@H]1Cc2c(O)cc(O)c([C@H]3[C@H](O)[C@H](Oc4cc(O)cc(O)c34)c3ccc(O)c(O)c3)c2O[C@@H]1c1ccc(O)c(O)c1									
 0407_00019			9.4	72277	O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1									

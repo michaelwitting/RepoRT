@@ -28,13 +28,13 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0029_00033	Luteolin	C15H10O6	15.33		missing SMILES			
 0029_00034	Hesperetin	C16H14O6	15.53		missing SMILES			
 0029_00035	Phloretin	C15H14O5	15.62		missing SMILES			
-0029_00036	Homovanillic acid	C9H10O4	15.96		missing SMILES			SUSPECT
+0029_00036	Homovanillic acid	C9H10O4	15.96		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0029_00037	Urolithin B	C13H8O3	16.04		missing SMILES			
 0029_00038	Genistein	C15H10O5	16.1		missing SMILES			
 0029_00039	Isorhamnetin	C16H12O7	16.37		missing SMILES			
 0029_00040	Kaempferol	C15H10O6	16.57		missing SMILES			
 0029_00041	Tangeretin	C20H20O7	16.85		missing SMILES			
 0029_00043	alpha-tocopherol	C29H50O2	18.05		missing SMILES			
-0029_00045	Quercetin 3-O-sulfate	C15H10O10S	19.36		missing SMILES			SUSPECT
-0029_00046	Quercetin 4-O-sulfate	C15H10O10S	19.54		missing SMILES			OUTLIER
+0029_00045	Quercetin 3-O-sulfate	C15H10O10S	19.36		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
+0029_00046	Quercetin 4-O-sulfate	C15H10O10S	19.54		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0029_00047	Ursolic acid	C30H48O3	22.73		missing SMILES			

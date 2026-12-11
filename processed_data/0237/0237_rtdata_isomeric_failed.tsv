@@ -4,7 +4,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0237_00113	Phytanic acid	C20H40O2	8.688		missing SMILES			
 0237_00124	Tridecanoic acid	C13H26O2	6.846		missing SMILES			
 0237_00126	15-Methylpalmitic acid	C17H34O2	7.898		missing SMILES			
-0237_00130	Arachidic acid	C20H40O2	9.588		missing SMILES			SUSPECT
+0237_00130	Arachidic acid	C20H40O2	9.588		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0237_00135	2-Methyl-4-pentenoic acid	C6H10O2	3.097		missing SMILES			
 0237_00140	3,3-Dimethylglutaric acid	C7H12O4	3.097		missing SMILES			
 0237_00148	10-Undecenoic acid	C11H20O2	4.52		missing SMILES			
@@ -172,7 +172,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0237_00755	OMEGA-HYDROXYDODECANOATE	C12H24O3	4.753		missing SMILES			
 0237_00759	LIOTHYRONINE	C15H12I3NO4	4.075		missing SMILES			
 0237_00765	ROSMARINATE	C18H16O8	3.673		missing SMILES			
-0237_00774	RETINOATE	C20H28O2	4.634		missing SMILES			SUSPECT
+0237_00774	RETINOATE	C20H28O2	4.634		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0237_00779	CORTEXOLONE	C21H30O4	4.563		missing SMILES			
 0237_00780	CORTICOSTERONE	C21H30O4	4.563		missing SMILES			
 0237_00787	LITHOCHOLATE	C24H40O3	6.649		missing SMILES			
@@ -259,7 +259,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0237_01039	Flazasulfuron	C13H12F3N5O5S	5.063		missing SMILES			
 0237_01040	Flufenoxuron	C21H11ClF6N2O3	6.584		missing SMILES			
 0237_01041	Fuberidazole	C11H8N2O	2.997		missing SMILES			
-0237_01043	Isocarbophos	C11H16NO4PS	2.834		missing SMILES			SUSPECT
+0237_01043	Isocarbophos	C11H16NO4PS	2.834		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0237_01044	Isoxaben	C18H24N2O4	5.624		missing SMILES			
 0237_01046	Linuron	C9H10Cl2N2O2	5.412		missing SMILES			
 0237_01047	Lufenuron	C17H8Cl2F8N2O3	6.468		missing SMILES			

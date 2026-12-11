@@ -74,7 +74,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0055_00119	pipecolinic acid	C6H11NO2	0.6204		missing SMILES			
 0055_00120	Pyrocatechol glucuronide	C12H14O8	2.805766667		missing SMILES			
 0055_00121	pyrraline	C12H18N2O4	2.314133333		missing SMILES			
-0055_00122	pyrrole-2-carboxylic acid	C5H5NO2	2.609316667		missing SMILES			OUTLIER
+0055_00122	pyrrole-2-carboxylic acid	C5H5NO2	2.609316667		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0055_00123	quercetin	C15H10O7	3.739516667		missing SMILES			
 0055_00124	quinaldic acid	C10H7NO2	2.864083333		missing SMILES			
 0055_00125	sarcosine	C3H7NO2	0.4684		missing SMILES			
@@ -95,7 +95,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0055_00158	Glutaric acid	C5H8O4	1.32225		missing SMILES			
 0055_00160	Adipic acid	C6H10O4	2.329066667		missing SMILES			
 0055_00162	Hippuric acid	C9H9NO3	3.097416667		missing SMILES			
-0055_00164	Phenylacetic acid	C8H8O2	0.86075		missing SMILES			OUTLIER
+0055_00164	Phenylacetic acid	C8H8O2	0.86075		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0055_00165	Pimelic acid	C7H12O4	3.16515		missing SMILES			
 0055_00167	Azelaic acid	C9H16O4	3.626366667		missing SMILES			
 0055_00174	lysoPC(16:0/0:0)	C24H50NO7P	4.697783333		missing SMILES			

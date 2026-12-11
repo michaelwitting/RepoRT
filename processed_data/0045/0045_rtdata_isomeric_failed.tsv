@@ -30,7 +30,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00048	Amphetamine	C9H13N	3.59		missing SMILES			
 0045_00050	Ancymidol	C15H16N2O2	7.72		missing SMILES			
 0045_00052	Anilofos	C13H19ClNO3PS2	11.74		missing SMILES			
-0045_00053	Atenolol	C14H22N2O3	8.74		missing SMILES			OUTLIER
+0045_00053	Atenolol	C14H22N2O3	8.74		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00055	Atrazine	C8H14ClN5	9.34		missing SMILES			
 0045_00056	Azaconazole	C12H11Cl2N3O2	9.01		missing SMILES			
 0045_00057	Azamethiphos	C9H10ClN2O5PS	7.22		missing SMILES			
@@ -58,7 +58,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00085	Boscalid	C18H12Cl2N2O	10.69		missing SMILES			
 0045_00086	Bromacil	C9H13BrN2O2	7.96		missing SMILES			
 0045_00087	Brombuterol	C12H18Br2N2O	5.9		missing SMILES			
-0045_00088	Bromhexine	C14H20Br2N2	14.1		missing SMILES			OUTLIER
+0045_00088	Bromhexine	C14H20Br2N2	14.1		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00089	Bromuconazole I	C13H12BrCl2N3O	10.63		missing SMILES			
 0045_00091	Buflomedil HCl	C17H25NO4	5.0		missing SMILES			
 0045_00092	Bupirimate	C13H24N4O3S	11.25		missing SMILES			
@@ -189,7 +189,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00252	Furalaxyl	C17H19NO4	10.03		missing SMILES			
 0045_00254	Furathiocarb	C18H26N2O5S	12.84		missing SMILES			
 0045_00256	Furosemide	C12H11ClN2O5S	6.6		missing SMILES			
-0045_00257	Gabapentina	C16H27NO6	3.56		missing SMILES			OUTLIER
+0045_00257	Gabapentina	C16H27NO6	3.56		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00258	Halofenozide	C18H19ClN2O2	9.91		missing SMILES			
 0045_00259	Halosulfuron methyl	C13H15ClN6O7S	7.16		missing SMILES			
 0045_00260	Haloxyfop	C15H11ClF3NO4	11.79		missing SMILES			
@@ -312,7 +312,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00405	Phosalone	C12H15ClNO4PS2	11.98		missing SMILES			
 0045_00406	Phosmet	C11H12NO4PS2	9.52		missing SMILES			
 0045_00408	Pipemidic acid	C14H17N5O3	3.48		missing SMILES			
-0045_00409	Piperonyl butoxide (butylcarbityl (6-propylpiperonyl) ether)	C12H15O3-	12.99		missing SMILES			OUTLIER
+0045_00409	Piperonyl butoxide (butylcarbityl (6-propylpiperonyl) ether)	C12H15O3-	12.99		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00410	Piperophos	C14H28NO3PS2	12.28		missing SMILES			
 0045_00411	Pirimicarb	C11H18N4O2	5.67		missing SMILES			
 0045_00412	Pirimiphos-ethyl	C13H24N3O3PS	12.99		missing SMILES			
@@ -347,7 +347,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00446	Pyriproxyfen	C20H19NO3	13.96		missing SMILES			
 0045_00447	Pyroquilon	C11H11NO	7.09		missing SMILES			
 0045_00448	Quinalphos	C12H15N2O3PS	11.35		missing SMILES			
-0045_00449	Quinmerac	C11H8ClNO2	3.44		missing SMILES			OUTLIER
+0045_00449	Quinmerac	C11H8ClNO2	3.44		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00450	Quizalofop methyl	C18H15ClN2O4	12.06		missing SMILES			
 0045_00451	Quizalofop-ethyl	C19H17ClN2O4	12.92		missing SMILES			
 0045_00452	Ractopamine	C18H23NO3	4.5		missing SMILES			
@@ -394,7 +394,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00503	Tetraconazole	C13H11Cl2F4N3O	11.63		missing SMILES			
 0045_00504	Tetracycline	C22H24N2O8	4.37		missing SMILES			
 0045_00505	Tetramethrin	C19H25NO4	12.85		missing SMILES			
-0045_00506	Tetramisole	C11H12N2S	12.87		missing SMILES			OUTLIER
+0045_00506	Tetramisole	C11H12N2S	12.87		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00507	THC	C21H30O2	15.22		missing SMILES			
 0045_00508	THC-COOH	C21H28O4	13.91		missing SMILES			
 0045_00509	Thiabendazole	C10H7N3S	4.06		missing SMILES			
@@ -404,7 +404,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00514	Thifensulfuron methyl	C12H13N5O6S2	5.04		missing SMILES			
 0045_00515	Thiobencarb	C12H16ClNOS	12.92		missing SMILES			
 0045_00516	Thiophanate-methyl	C12H14N4O4S2	7.2		missing SMILES			
-0045_00518	Ticlopidine	C14H14ClNS	12.11		missing SMILES			SUSPECT
+0045_00518	Ticlopidine	C14H14ClNS	12.11		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0045_00520	Tolbutamide	C12H18N2O3S	8.33		missing SMILES			
 0045_00521	Tolclofos-methyl	C9H11Cl2O3PS	12.14		missing SMILES			
 0045_00522	Tolfenamic acid	C14H12ClNO2	11.0		missing SMILES			

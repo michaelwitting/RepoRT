@@ -436,7 +436,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0390_001315	1,3,6,8-Tetrahydroxy-2-(1-hydroxyhexyl)anthraquinone	C20H20O7	3.7588		missing SMILES			
 0390_001316	17298-90-7	C20H20O6	4.1461		missing SMILES			
 0390_001319	1,3,6,8-Tetrahydroxy-2-(1-hydroxyhexyl)anthraquinone	C20H20O7	4.1512		missing SMILES			
-0390_001320	Robinetin	C15H10O7	4.3789		missing SMILES			SUSPECT
+0390_001320	Robinetin	C15H10O7	4.3789		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0390_001321	1,3,6,8-Tetrahydroxy-2-(1-hydroxyhexyl)anthraquinone	C20H20O7	4.3789		missing SMILES			
 0390_001322	1,3,6,8-Tetrahydroxy-2-(1-hydroxyhexyl)anthraquinone	C20H20O7	4.3819		missing SMILES			
 0390_001323	17298-90-7	C20H20O6	4.8926		missing SMILES			
@@ -817,7 +817,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0390_002473	NCGC00380788-01!	C21H20O7	3.7878		missing SMILES			
 0390_002477	NCGC00380788-01!	C21H20O7	4.6671		missing SMILES			
 0390_002478	NCGC00380788-01!	C21H20O7	4.6715		missing SMILES			
-0390_002486	2-dec-9-enylpentanedioic acid	C15H26O4	2.4761		missing SMILES			SUSPECT
+0390_002486	2-dec-9-enylpentanedioic acid	C15H26O4	2.4761		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0390_002487	Fallacinol	C16H12O6	2.4856		missing SMILES			
 0390_002488	2,6-Dihydroxyanthraquinone	C14H8O4	2.6496		missing SMILES			
 0390_002489	2,6-Dihydroxyanthraquinone	C14H8O4	2.6919		missing SMILES			
@@ -1590,7 +1590,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0390_004617	DTXSID30904840	C23H32O6	5.6601		missing SMILES			
 0390_004618	DTXSID30904840	C23H32O6	5.711		missing SMILES			
 0390_004619	DTXSID30904840	C23H32O6	5.8462		missing SMILES			
-0390_004620	3-[(1-Carboxyvinyl)oxy]benzoic acid	C10H8O5	5.8514		missing SMILES			OUTLIER
+0390_004620	3-[(1-Carboxyvinyl)oxy]benzoic acid	C10H8O5	5.8514		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0390_004622	DTXSID30904840	C23H32O6	5.8514		missing SMILES			
 0390_004623	DTXSID30904840	C23H32O6	6.0366		missing SMILES			
 0390_004624	CHEMBL491792	C20H26O4	6.1064		missing SMILES			
