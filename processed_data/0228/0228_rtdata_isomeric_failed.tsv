@@ -298,6 +298,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0228_00416	Methyl-3-hydroxybutyric acid	C5H10O3	6.22		missing SMILES		
 0228_00417	Methylgallate	C8H8O5	1.43		missing SMILES		
 0228_00418	Methylglycinate	C3H7NO2	5.29		missing SMILES		
+0228_00420	Methyltyrosinate	C10H13NO3	4.23		missing SMILES		
 0228_00421	Methyprylon	C10H17NO2	1.18		missing SMILES		
 0228_00422	Metronidazole	C6H9N3O3	1.17		missing SMILES		
 0228_00424	Midazolam	C18H13ClFN3	1.29		missing SMILES		

@@ -211,7 +211,6 @@ id	name	url	pmid	source	method.type	comment	missing information	authors	mail	mod
 0218	#HILIC_tip			PredRet			all				
 0219	SNU_RIKEN_POS	https://doi.org/10.1021/acs.analchem.9b05765		PredRet	RP	merged with 0429		Paolo Bonini, Tobias Kind, Hiroshi Tsugawa, Dinesh Kumar Barupal, Oliver Fiehn			
 0224	JKD_Probiotics			PredRet	RP		column length, ID, particle size, gradient, temperature, flow rate				
-0225	AjsTestF			PredRet	HILIC		temperature, flow rate				
 0226	SNU_organoid			PredRet	RP		column length, ID, temperature, gradient, flow rate				
 0227	Meister zic-pHILIC ph9.3			PredRet	HILIC	gradient: missing times	-				
 0228	AnnieTestFiehn			PredRet	HILIC		temperature, flow rate				
