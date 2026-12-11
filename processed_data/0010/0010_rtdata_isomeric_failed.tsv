@@ -16,7 +16,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0010_00041	glyceryltripalmitate	C51H98O6	24.2		missing SMILES			
 0010_00043	glyceryltristearate	C57H110O6	24.9		missing SMILES			
 0010_00045	HDCA	C24H40O4	2.1		missing SMILES			
-0010_00046	lanosterol	C30H50O2	15		missing SMILES			
+0010_00046	lanosterol	C30H50O	15		missing SMILES			
 0010_00048	lignoceric acid	C24H48O2	17.8		missing SMILES			
 0010_00049	linoleic acid	C18H32O2	8.9		missing SMILES			
 0010_00050	linolenic acid	C18H30O2	7.8		missing SMILES			
@@ -32,4 +32,4 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0010_00064	StearicAcid	C18H36O2	12		missing SMILES			
 0010_00069	T-LCA	C12H16FNO3	2		missing SMILES			
 0010_00070	tripentadecanoate TG15:0	C54H104O6	23.8		missing SMILES			
-0010_00073	uvaol	C20H38O11	7.6		missing SMILES			
+0010_00073	uvaol	C30H50O2	7.6		missing SMILES			

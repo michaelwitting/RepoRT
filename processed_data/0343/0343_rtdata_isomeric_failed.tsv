@@ -281,14 +281,14 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0343_01147	Quinmerac	C11H8ClNO2	3.465		missing SMILES			
 0343_01148	Rotenone	C23H22O6	5.526		missing SMILES			
 0343_01152	Thidiazuron	C9H8N4OS	4.027		missing SMILES			
-0343_01154	Beflubutamid	C14H19NO	5.683		missing SMILES			
-0343_01157	Chlorantraniliprole	C5H12NO3PS2	4.911		missing SMILES			
-0343_01164	Fluazinam	C17H20N2O3	6.272		missing SMILES			
-0343_01165	Flumetsulam	C16H13F2N3O	3.741		missing SMILES			
-0343_01166	Fluometuron	C12H9F2N5O2S	4.517		missing SMILES			
-0343_01168	Flutriafol	C18H17F4NO2	4.469		missing SMILES			
-0343_01169	Halofenozide	C13H15ClN6O7S	5.147		missing SMILES			
-0343_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.196		missing SMILES			
+0343_01154	Beflubutamid	C18H17F4NO2	5.683		missing SMILES			
+0343_01157	Chlorantraniliprole	C18H14BrCl2N5O2	4.911		missing SMILES			
+0343_01164	Fluazinam	C13H4Cl2F6N4O4	6.272		missing SMILES			
+0343_01165	Flumetsulam	C12H9F2N5O2S	3.741		missing SMILES			
+0343_01166	Fluometuron	C10H11F3N2O	4.517		missing SMILES			
+0343_01168	Flutriafol	C16H13F2N3O	4.469		missing SMILES			
+0343_01169	Halofenozide	C18H19ClN2O2	5.147		missing SMILES			
+0343_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.196		missing SMILES			
 0343_01209	ω-Tauromuricholic acid	C26H45NO7S	3.651		missing SMILES			
 0343_01218	C1-APS	C6H7NO3S	0.594		missing SMILES			
 0343_01219	C2-APS	C7H9NO3S	0.631		missing SMILES			

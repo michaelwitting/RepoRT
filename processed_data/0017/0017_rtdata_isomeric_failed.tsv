@@ -58,7 +58,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0017_00060	Prosulfocarb	C14H21NOS	27.1	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00061	Flurtamone	C18H14F3NO2	24.9	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00062	Picolinafen	C19H12F4N2O2	27.4	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
-0017_00063	Naproxen	C14H17O3	24.3	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
+0017_00063	Naproxen	C14H14O3	24.3	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00064	Ciprofloxacin	C17H18FN3O3	16.4	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00065	Phenazone	C11H12N2O	17	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00066	Bezafibrate	C19H20ClNO4	24.1	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
@@ -76,12 +76,12 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0017_00079	Diazepam	C16H13ClN2O	24.4	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00081	Ketoprofen	C16H14O3	23.8	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00082	Sulfamethoxazole	C10H11N3O3S	17	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
-0017_00083	Sulfapyridine	C11H11N3O2P	13.1	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
+0017_00083	Sulfapyridine	C11H11N3O2S	13.1	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00084	Caffeine	C8H10N4O2	16.1	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00085	2-(2-(Chlorophenyl)amino)benzaldehyde	C13H10ClNO	26.6	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
-0017_00086	Acetaminophen	C10H9NO3	9	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
+0017_00086	Acetaminophen	C8H9NO2	9	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00087	Carbamazepine	C15H12N2O	21.9	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
-0017_00088	Diclofenac	C15H11Cl2NO2	26	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
+0017_00088	Diclofenac	C14H11Cl2NO2	26	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00089	Mefenamic acid	C15H15NO2	27	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00090	Primidone	C12H14N2O2	18.4	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00091	Enrofloxacin	C19H22FN3O3	16.8	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
@@ -115,7 +115,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0017_00127	N-Isopropyl-N-phenyl-p-phenylenediamine	C15H18N2	12.9	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00128	4-Chloroaniline	C6H6ClN	8.8	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00129	N-Phenyl-1-naphthylamine	C16H13N	26.8	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
-0017_00130	O-Dianisidine	C15H16N2O2	9.3	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
+0017_00130	O-Dianisidine	C14H16N2O2	9.3	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00131	4-Aminoazobenzene	C12H11N3	24.3	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00132	4,4'-Methylen-bis(2-methyl aniline)	C15H18N2	19.6	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		
 0017_00133	4,4'-Thiodianiline	C12H12N2S	16.2	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>		

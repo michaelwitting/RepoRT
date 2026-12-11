@@ -201,7 +201,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0240_00858	3-Propylmalic acid	C7H12O5	2.788		missing SMILES			
 0240_00859	3-Hydroxysuberic Acid	C8H14O5	2.546		missing SMILES			
 0240_00861	3-Hydroxy Sebacic Acid	C10H18O5	3.22		missing SMILES			
-0240_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.743		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION, PARTNER_CONFLICT
+0240_00862	4-Hydroxyhippuric Acid	C9H9NO4	4.743		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION, PARTNER_CONFLICT
 0240_00871	Allantoin	C4H6N4O3	0.66		missing SMILES			
 0240_00872	4-Pyridoxolactone	C8H7NO3	1.13		missing SMILES			
 0240_00874	Xanthurenic acid	C10H7NO4	2.53		missing SMILES			
@@ -216,7 +216,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0240_00904	(RS)-Mevalonic acid lithium salt	C6H12O4	0.991		missing SMILES			
 0240_00905	Orotic acid	C5H4N2O4	0.691		missing SMILES			
 0240_00906	Phenylpyruvic acid	C9H8O3	2.661		missing SMILES			
-0240_00916	2-Furanacetic acid	C6H8O4	0.982		missing SMILES			
+0240_00916	2-Furanacetic acid	C6H6O3	0.982		missing SMILES			
 0240_00918	4,6-Dioxoheptanoic acid	C7H10O4	3.79		missing SMILES			
 0240_00919	3-Hydroxyhexanedioic Acid	C6H10O5	0.969		missing SMILES			
 0240_00920	2,3-Pyridinedicarboxylic acid	C7H5NO4	0.847		missing SMILES			

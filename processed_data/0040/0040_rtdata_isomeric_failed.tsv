@@ -28,7 +28,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0040_00040	Rutin	C27H30O16	12.56		missing SMILES			
 0040_00041	o-Coumaric acid	C9H8O3	12.72		missing SMILES			
 0040_00042	propyl gallate	C10H12O5	12.78		missing SMILES			
-0040_00043	Salicylic acid	C12H16O3	12.83		missing SMILES			
+0040_00043	Salicylic acid	C7H6O3	12.83		missing SMILES			
 0040_00045	Naringin	C27H32O14	13.02		missing SMILES			
 0040_00047	Procyanidin A2	C30H26O12	13.106		missing SMILES			
 0040_00048	Quercetin-3-O-glucuronide	C21H18O13	13.67		missing SMILES			

@@ -13,7 +13,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0224_00019	Guanine	C5H5N5O	1.58		missing SMILES		
 0224_00020	Hexadecanamide	C16H33NO	12.533		missing SMILES		
 0224_00021	Hypoxanthine	C5H4N4O	1.611		missing SMILES		
-0224_00022	Indole	C88H7N	4.523		missing SMILES		
+0224_00022	Indole	C8H7N	4.523		missing SMILES		
 0224_00023	Indole-3-lactic acid	C11H11NO3	6.093		missing SMILES		
 0224_00025	Kaempferol	C15H10O6	7.466		missing SMILES		
 0224_00033	Maltol	C6H6O3	4.324		missing SMILES		

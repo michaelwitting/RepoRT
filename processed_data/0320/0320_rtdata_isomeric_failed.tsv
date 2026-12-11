@@ -190,7 +190,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0320_00900	Pipecolinic acid	C6H11NO2	0.673		missing SMILES		
 0320_00905	Orotic acid	C5H4N2O4	0.643		missing SMILES		
 0320_00906	Phenylpyruvic acid	C9H8O3	2.846		missing SMILES		
-0320_00916	2-Furanacetic acid	C6H8O4	1.082		missing SMILES		
+0320_00916	2-Furanacetic acid	C6H6O3	1.082		missing SMILES		
 0320_00918	4,6-Dioxoheptanoic acid	C7H10O4	3.84		missing SMILES		
 0320_00919	3-Hydroxyhexanedioic Acid	C6H10O5	1.097		missing SMILES		
 0320_00923	Acephate	C4H10NO3PS	2.096		missing SMILES		
@@ -391,22 +391,22 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0320_01151	Tebuthiuron	C9H16N4OS	4.801		missing SMILES		
 0320_01152	Thidiazuron	C9H8N4OS	4.693		missing SMILES		
 0320_01153	Mexacarbate	C12H18N2O2	3.221		missing SMILES		
-0320_01154	Beflubutamid	C14H19NO	5.953		missing SMILES		
-0320_01155	Bifenazate	C12H15NO3	5.704		missing SMILES		
-0320_01156	Carbofuran	C14H15N3	4.721		missing SMILES		
-0320_01157	Chlorantraniliprole	C5H12NO3PS2	5.329		missing SMILES		
-0320_01158	Clomazone	C10H11F3N2O	5.396		missing SMILES		
-0320_01159	Cyprodinil	C12H14ClNO2	5.642		missing SMILES		
-0320_01161	Dimethoate	C9H11BrN2O2	3.795		missing SMILES		
+0320_01154	Beflubutamid	C18H17F4NO2	5.953		missing SMILES		
+0320_01155	Bifenazate	C17H20N2O3	5.704		missing SMILES		
+0320_01156	Carbofuran	C12H15NO3	4.721		missing SMILES		
+0320_01157	Chlorantraniliprole	C18H14BrCl2N5O2	5.329		missing SMILES		
+0320_01158	Clomazone	C12H14ClNO2	5.396		missing SMILES		
+0320_01159	Cyprodinil	C14H15N3	5.642		missing SMILES		
+0320_01161	Dimethoate	C5H12NO3PS2	3.795		missing SMILES		
 0320_01162	Sulfadiazole	C7H12N4O3S2	3.648		missing SMILES		
-0320_01164	Fluazinam	C17H20N2O3	6.447		missing SMILES		
-0320_01165	Flumetsulam	C16H13F2N3O	3.716		missing SMILES		
-0320_01166	Fluometuron	C12H9F2N5O2S	4.973		missing SMILES		
-0320_01167	Fluoxastrobin	C18H19ClN2O2	5.731		missing SMILES		
-0320_01168	Flutriafol	C18H17F4NO2	5.108		missing SMILES		
-0320_01169	Halofenozide	C13H15ClN6O7S	5.511		missing SMILES		
-0320_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.818		missing SMILES		
-0320_01172	Metobromuron	C18H14BrCl2N5O2	5.076		missing SMILES		
+0320_01164	Fluazinam	C13H4Cl2F6N4O4	6.447		missing SMILES		
+0320_01165	Flumetsulam	C12H9F2N5O2S	3.716		missing SMILES		
+0320_01166	Fluometuron	C10H11F3N2O	4.973		missing SMILES		
+0320_01167	Fluoxastrobin	C21H16ClFN4O5	5.731		missing SMILES		
+0320_01168	Flutriafol	C16H13F2N3O	5.108		missing SMILES		
+0320_01169	Halofenozide	C18H19ClN2O2	5.511		missing SMILES		
+0320_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.818		missing SMILES		
+0320_01172	Metobromuron	C9H11BrN2O2	5.076		missing SMILES		
 0320_01218	C1-APS	C6H7NO3S	0.561		missing SMILES		
 0320_01219	C2-APS	C7H9NO3S	0.578		missing SMILES		
 0320_01221	C4-APS	C9H13NO3S	1.268		missing SMILES		

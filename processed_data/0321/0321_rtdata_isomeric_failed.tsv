@@ -241,12 +241,12 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0321_01137	Hexaflumuron	C16H8Cl2F6N2O3	6.217		missing SMILES		
 0321_01143	Nitenpyram	C11H15ClN4O2	2.869		missing SMILES		
 0321_01152	Thidiazuron	C9H8N4OS	4.693		missing SMILES		
-0321_01157	Chlorantraniliprole	C5H12NO3PS2	5.333		missing SMILES		
-0321_01164	Fluazinam	C17H20N2O3	6.43		missing SMILES		
-0321_01165	Flumetsulam	C16H13F2N3O	3.721		missing SMILES		
-0321_01166	Fluometuron	C12H9F2N5O2S	4.982		missing SMILES		
-0321_01169	Halofenozide	C13H15ClN6O7S	5.518		missing SMILES		
-0321_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.824		missing SMILES		
+0321_01157	Chlorantraniliprole	C18H14BrCl2N5O2	5.333		missing SMILES		
+0321_01164	Fluazinam	C13H4Cl2F6N4O4	6.43		missing SMILES		
+0321_01165	Flumetsulam	C12H9F2N5O2S	3.721		missing SMILES		
+0321_01166	Fluometuron	C10H11F3N2O	4.982		missing SMILES		
+0321_01169	Halofenozide	C18H19ClN2O2	5.518		missing SMILES		
+0321_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.824		missing SMILES		
 0321_01209	ω-Tauromuricholic acid	C26H45NO7S	5.613		missing SMILES		
 0321_01219	C2-APS	C7H9NO3S	0.581		missing SMILES		
 0321_01221	C4-APS	C9H13NO3S	1.241		missing SMILES		

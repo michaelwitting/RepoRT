@@ -1329,8 +1329,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0262_01668	Pendimethalin-N-dealkylation	C13H8F3NO3	14.61		missing SMILES			
 0262_01669	Picolinafen-OH-O-dealkylation	C6H6FN	14.02		missing SMILES			
 0262_01670	Picolinafen-Fluoroaniline	C7H12ClN5	2.59		missing SMILES			
-0262_01671	Terbuthylazine-desethyl	C9H17N5O	12.04		missing SMILES			
+0262_01671	Terbuthylazine-desethyl	C7H12ClN5	12.04		missing SMILES			
 0262_01672	Terbuthylazine-deschloro	C10H17N5S	9.75		missing SMILES			
 0262_01673	Terbutryn-desaturated	C8H15N5S	14.28		missing SMILES			
-0262_01674	Terbutryn-desethyl	C9H17N5S	12.09		missing SMILES			
+0262_01674	Terbutryn-desethyl	C8H15N5S	12.09		missing SMILES			
 0262_01675	Terbutryn-desmethyl	C16H15ClN2	11.92		missing SMILES			

@@ -245,13 +245,13 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0323_01135	Forchlorfenuron	C12H10ClN3O	5.055		missing SMILES		
 0323_01143	Nitenpyram	C11H15ClN4O2	2.783		missing SMILES		
 0323_01152	Thidiazuron	C9H8N4OS	4.517		missing SMILES		
-0323_01154	Beflubutamid	C14H19NO	5.874		missing SMILES		
-0323_01157	Chlorantraniliprole	C5H12NO3PS2	5.24		missing SMILES		
-0323_01164	Fluazinam	C17H20N2O3	6.367		missing SMILES		
-0323_01165	Flumetsulam	C16H13F2N3O	3.599		missing SMILES		
-0323_01166	Fluometuron	C12H9F2N5O2S	4.867		missing SMILES		
-0323_01169	Halofenozide	C13H15ClN6O7S	5.427		missing SMILES		
-0323_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.688		missing SMILES		
+0323_01154	Beflubutamid	C18H17F4NO2	5.874		missing SMILES		
+0323_01157	Chlorantraniliprole	C18H14BrCl2N5O2	5.24		missing SMILES		
+0323_01164	Fluazinam	C13H4Cl2F6N4O4	6.367		missing SMILES		
+0323_01165	Flumetsulam	C12H9F2N5O2S	3.599		missing SMILES		
+0323_01166	Fluometuron	C10H11F3N2O	4.867		missing SMILES		
+0323_01169	Halofenozide	C18H19ClN2O2	5.427		missing SMILES		
+0323_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.688		missing SMILES		
 0323_01209	ω-Tauromuricholic acid	C26H45NO7S	5.485		missing SMILES		
 0323_01218	C1-APS	C6H7NO3S	0.558		missing SMILES		
 0323_01219	C2-APS	C7H9NO3S	0.583		missing SMILES		

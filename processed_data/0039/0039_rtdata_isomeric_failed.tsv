@@ -24,7 +24,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0039_00034	Isorhamnetin-3-O-glucoside	C22H22O12	78.45		missing SMILES			
 0039_00035	Rosmarinic acid	C18H16O8	79.85		missing SMILES			
 0039_00036	Phloridzin	C21H24O10	81.07		missing SMILES			
-0039_00037	Salicylic acid	C12H16O3	81.6		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
+0039_00037	Salicylic acid	C7H6O3	81.6		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0039_00038	Myricetin	C15H10O8	81.97		missing SMILES			
 0039_00040	Resveratrol	C14H12O3	85.73		missing SMILES			
 0039_00041	Eriodictyol	C15H12O6	88.71		missing SMILES			

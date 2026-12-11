@@ -157,11 +157,11 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0349_01139	Mixture of Ivermectin B1a and B1b	C48H74O14	7.37		missing SMILES			
 0349_01142	Moxidectin	C37H53NO8	7.042		missing SMILES			
 0349_01148	Rotenone	C23H22O6	5.485		missing SMILES			
-0349_01154	Beflubutamid	C14H19NO	5.63		missing SMILES			
-0349_01157	Chlorantraniliprole	C5H12NO3PS2	4.843		missing SMILES			
-0349_01164	Fluazinam	C17H20N2O3	6.204		missing SMILES			
-0349_01165	Flumetsulam	C16H13F2N3O	3.679		missing SMILES			
-0349_01166	Fluometuron	C12H9F2N5O2S	4.466		missing SMILES			
-0349_01169	Halofenozide	C13H15ClN6O7S	5.105		missing SMILES			
-0349_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.138		missing SMILES			
+0349_01154	Beflubutamid	C18H17F4NO2	5.63		missing SMILES			
+0349_01157	Chlorantraniliprole	C18H14BrCl2N5O2	4.843		missing SMILES			
+0349_01164	Fluazinam	C13H4Cl2F6N4O4	6.204		missing SMILES			
+0349_01165	Flumetsulam	C12H9F2N5O2S	3.679		missing SMILES			
+0349_01166	Fluometuron	C10H11F3N2O	4.466		missing SMILES			
+0349_01169	Halofenozide	C18H19ClN2O2	5.105		missing SMILES			
+0349_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.138		missing SMILES			
 0349_01209	ω-Tauromuricholic acid	C26H45NO7S	3.668		missing SMILES			

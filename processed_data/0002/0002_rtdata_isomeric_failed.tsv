@@ -45,8 +45,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00044	taxifolin	C15H12O7	25.27		missing SMILES			
 0002_00045	trans coutaric acid	C13H12O8	17.99		missing SMILES			
 0002_00046	trilobatin	C17H14O7	31.32		missing SMILES			
-0002_00047	rhamnazin	C27H32O14	42.2		missing SMILES			
-0002_00048	naringin	C7H12O7	28.6		missing SMILES			
+0002_00047	rhamnazin	C17H14O7	42.2		missing SMILES			
+0002_00048	naringin	C27H32O14	28.6		missing SMILES			
 0002_00049	methyl-glucuronide	C11H14O5	2.4		missing SMILES			
 0002_00050	genipin	C11H14O5	24.2		missing SMILES			
 0002_00051	vitisin A	C26H25O14	28.3		missing SMILES			
@@ -81,7 +81,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00080	4-methylumbelliferone	C10H8O3	27.81		missing SMILES			
 0002_00081	4-stilbenol	C14H12O	41.8		missing SMILES			
 0002_00082	5-hydroxymethyl-2-furaldehyde	C6H6O3	11.94		missing SMILES			
-0002_00083	5-keto-D-gluconic acid	C5H10O7	1.42		missing SMILES			
+0002_00083	5-keto-D-gluconic acid	C6H10O7	1.42		missing SMILES			
 0002_00084	5-methyl furfural	C6H6O2	20.29		missing SMILES			
 0002_00085	6-methoxyflavone	C16H12O3	42.9		missing SMILES			
 0002_00086	abscisic acid	C15H20O4	31.3		missing SMILES			
@@ -115,7 +115,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00114	benzoic acid	C7H6O2	26.2		missing SMILES			
 0002_00115	benzophenone	C13H10O	39.1		missing SMILES			
 0002_00116	benzyl benzoate	C14H12O2	43.5		missing SMILES			
-0002_00117	betaine	C4H6O4	1.375		missing SMILES			
+0002_00117	betaine	C5H11NO2	1.375		missing SMILES			
 0002_00118	beta-resorcylic acid	C7H6O4	19.6		missing SMILES			
 0002_00119	betulinic acid	C30H48O3	53.2		missing SMILES			
 0002_00120	bilirubin	C33H36N4O6	56.41		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
@@ -203,10 +203,10 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00213	hexanoic acid	C6H12O2	30.885		missing SMILES			
 0002_00214	hexylamine	C6H15N	15.1		missing SMILES			
 0002_00215	hippuric acid	C9H9NO3	17.28		missing SMILES			
-0002_00216	histamine	CH5H9N3	1.1		missing SMILES			
+0002_00216	histamine	C5H9N3	1.1		missing SMILES			
 0002_00217	Hyocholic acid	C24H40O5	45.58		missing SMILES			
 0002_00218	hyodeoxycholic acid	C24H40O4	46.35		missing SMILES			
-0002_00219	indole	C88H7N	28.1		missing SMILES			
+0002_00219	indole	C8H7N	28.1		missing SMILES			
 0002_00220	indole-2-carboxylic acid	C9H7NO2	38.5		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
 0002_00221	Indole-3-aldehyde	C9H7NO	25.12		missing SMILES			
 0002_00222	indole-3-carboxylic acid	C9H7NO2	25.59		missing SMILES			
@@ -223,7 +223,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00233	L-(+)-Arginine	C6H14N4O2	1.215		missing SMILES			
 0002_00234	L-(+)-tartaric acid	C4H6O6	1.51		missing SMILES			
 0002_00235	lactic acid	C3H6O3	2.51		missing SMILES			
-0002_00236	lanosterol	C30H50O2	58.31		missing SMILES			
+0002_00236	lanosterol	C30H50O	58.31		missing SMILES			
 0002_00237	L-a-Phosphatidylcholine	C42H82NO8P	59.9		missing SMILES			
 0002_00238	laricitrin	C16H12O8	34.685		missing SMILES			
 0002_00239	L-ascorbic acid	C6H8O6	2.385		missing SMILES			
@@ -242,20 +242,20 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00254	L-kynurenine	C10H12N2O3	11.005		missing SMILES			
 0002_00256	L-lysine	C6H14N2O2	1.18		missing SMILES			
 0002_00257	L-malic acid	C4H6O5	2.005		missing SMILES			
-0002_00259	L-norvaline	C5H11NO2S	2.3		missing SMILES			
+0002_00259	L-norvaline	C5H11NO2	2.3		missing SMILES			
 0002_00260	L-ornithine	C5H12N2O2	1.1		missing SMILES			
 0002_00263	L-saccharopine	C11H20N2O6	1.375	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>			
 0002_00264	L-serine	C3H7NO3	1.215	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>			
 0002_00265	L-threonine	C4H9NO3	1.305	-	The standardization request failed. The response contains the following ""PCT-Status"" tag: <PCT-Status value=""data-error""/>			
 0002_00268	lupeol	C30H50O	60		missing SMILES			
 0002_00269	luteolin	C15H10O6	34.69		missing SMILES			
-0002_00270	L-valine	C4H6O4	2.185		missing SMILES			
+0002_00270	L-valine	C5H11NO2	2.185		missing SMILES			
 0002_00271	malonic acid	C3H4O4	2.11		missing SMILES			
 0002_00272	malvidin 3-p-coumarylglucoside		32.5		missing SMILES			
 0002_00273	malvidin-3,5-diglucoside	C29H34O17	20.68		missing SMILES			
 0002_00274	malvidin-3-galactoside	C23H24O12	24.2		missing SMILES			
 0002_00275	malvidin-3-glucoside methyl acetate		28.9		missing SMILES			
-0002_00276	mannitol	C6H11O6	1.375		missing SMILES			
+0002_00276	mannitol	C6H14O6	1.375		missing SMILES			
 0002_00277	m-coumaric acid	C9H8O3	26.175		missing SMILES			
 0002_00278	melibiose	C12H22O11	1.4		missing SMILES			
 0002_00279	methyl arachidate	C21H42O2	59.2		missing SMILES			
@@ -269,7 +269,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00287	methyl myristate	C15H30O2	54.425		missing SMILES			
 0002_00288	methyl nonadecanoate	C20H40O2	58.5		missing SMILES			
 0002_00289	methyl oleate	C19H36O2	56.515		missing SMILES			
-0002_00290	methyl palmitate	C18H34O2	56.4		missing SMILES			
+0002_00290	methyl palmitate	C17H34O2	56.4		missing SMILES			
 0002_00291	methyl palmitoleate	C17H32O2	54.9		missing SMILES			
 0002_00292	methyl sanguisorboate		30.1		missing SMILES			
 0002_00293	methyl stearate	C19H38O2	57.8		missing SMILES			
@@ -298,7 +298,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00317	orientin	C21H20O11	25.485		missing SMILES			
 0002_00318	palmitic acid	C16H32O2	54.42		missing SMILES			
 0002_00319	palmitoleic acid	C16H30O2	52.8		missing SMILES			
-0002_00320	p-coumaric acid	C9H8H3	24.3		missing SMILES			
+0002_00320	p-coumaric acid	C9H8O3	24.3		missing SMILES			
 0002_00321	pelargonidin-3,5-diglucoside	C27H31O15+	19.6		missing SMILES			
 0002_00323	peltatoside	C26H28O16	28.295		missing SMILES			
 0002_00327	peonidin-3-O-(6-acetyl)-glucoside		29.2		missing SMILES			
@@ -332,7 +332,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0002_00356	robinin	C33H40O19	28.6		missing SMILES			
 0002_00357	rosmarinic acid	C18H16O8	29.975		missing SMILES			
 0002_00358	sakuranetin	C16H14O5	38.985		missing SMILES			
-0002_00359	salicylic acid	C12H16O3	26.4		missing SMILES			
+0002_00359	salicylic acid	C7H6O3	26.4		missing SMILES			
 0002_00360	sclareol	C20H36O2	50.1		missing SMILES			
 0002_00361	scopoletin	C10H8O4	24.58		missing SMILES			
 0002_00362	serotonin	C10H12N2O	11.1		missing SMILES			

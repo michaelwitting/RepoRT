@@ -24,7 +24,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00031	Acetochlor	C14H20ClNO2	11.1		missing SMILES			
 0045_00033	Aflatoxin B2	C17H16O6	7.55		missing SMILES			
 0045_00034	Aflatoxin G1	C17H12O7	7.15		missing SMILES			
-0045_00037	Alachlor	C15H20ClNO2	11.67		missing SMILES			
+0045_00037	Alachlor	C14H20ClNO2	11.67		missing SMILES			
 0045_00043	Allethrin	C19H26O3	13.08		missing SMILES			
 0045_00045	Amidosulfuron	C9H15N5O7S2	4.59		missing SMILES			
 0045_00048	Amphetamine	C9H13N	3.59		missing SMILES			
@@ -219,7 +219,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00290	Isoprothiolane	C12H18O4S2	10.37		missing SMILES			
 0045_00291	Isoproturon	C12H18N2O	9.6		missing SMILES			
 0045_00292	Isoxaben	C18H24N2O4	10.44		missing SMILES			
-0045_00295	Ketamine	C16H16ClNO	4.88		missing SMILES			
+0045_00295	Ketamine	C13H16ClNO	4.88		missing SMILES			
 0045_00296	Ketoprofen	C16H14O3	10.31		missing SMILES			
 0045_00298	Lenacil	C13H18N2O2	8.9		missing SMILES			
 0045_00299	Leucomalachite green	C23H26N2	10.44		missing SMILES			
@@ -354,7 +354,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00454	Rimsulfuron	C14H17N5O7S2	5.84		missing SMILES			
 0045_00456	Ronidazole	C6H8N4O4	1.79		missing SMILES			
 0045_00458	Salbutamol	C13H21NO3	2.03		missing SMILES			
-0045_00459	Salicylic acid	C12H16O3	4.4		missing SMILES			
+0045_00459	Salicylic acid	C7H6O3	4.4		missing SMILES			
 0045_00461	Sarafloxacin	C20H17F2N3O3	5.12		missing SMILES			
 0045_00462	Sethoxydim	C17H29NO3S	11.82		missing SMILES			
 0045_00463	Siduron A	C14H20N2O	9.88		missing SMILES			
@@ -372,7 +372,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00479	Sulfamethoxazole	C10H11N3O3S	3.91		missing SMILES			
 0045_00480	Sulfamethoxypyridazine	C11H12N4O3S	3.65		missing SMILES			
 0045_00481	Sulfanitran	C14H13N3O5S	7.27		missing SMILES			
-0045_00482	Sulfapyridine	C11H11N3O2P	2.55		missing SMILES			
+0045_00482	Sulfapyridine	C11H11N3O2S	2.55		missing SMILES			
 0045_00483	Sulfathiazole	C9H9N3O2S2	2.26		missing SMILES			
 0045_00484	Sulfometuron-methyl	C14H15N5O5S	6.79		missing SMILES			
 0045_00485	Sulfosulfuron	C16H18N6O7S2	6.42		missing SMILES			
@@ -423,7 +423,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0045_00537	Triflupromazine	C18H19F3N2S	10.56		missing SMILES			
 0045_00538	Triflusulfuron-methyl	C17H19F3N6O6S	9.27		missing SMILES			
 0045_00539	Trinexapac-ethyl	C13H16O5	7.6		missing SMILES			
-0045_00542	Tulobuterol	C12H18ClNO2S	5.6		missing SMILES			
+0045_00542	Tulobuterol	C12H18ClNO	5.6		missing SMILES			
 0045_00545	Venlafaxine	C17H27NO2	7.23		missing SMILES			
 0045_00546	Vernolat	C10H21NOS	12.15		missing SMILES			
 0045_00548	Xylazine	C12H16N2S	4.92		missing SMILES			

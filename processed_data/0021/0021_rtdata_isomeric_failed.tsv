@@ -12,7 +12,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0021_00027	Kinetin	C10H9N5O	6.573883333		missing SMILES			
 0021_00028	Indole-3-carboxylic_acid	C9H7NO2	10.48513333		missing SMILES			
 0021_00029	Chelidonine	C20H19NO5	9.499433333		missing SMILES			
-0021_00034	Bergapten	C132H8O4	14.45926667		missing SMILES			
+0021_00034	Bergapten	C12H8O4	14.45926667		missing SMILES			
 0021_00036	Quercetin	C15H10O7	12.22205		missing SMILES			
 0021_00037	Kaempferol	C15H10O6	13.33588333		missing SMILES			
 0021_00041	Safranin	C20H19N4+	10.89855		missing SMILES			

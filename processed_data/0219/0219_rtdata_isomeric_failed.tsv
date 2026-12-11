@@ -275,7 +275,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00303	Phenylalanylvaline	C14H20N2O3	2.98		missing SMILES			
 0219_00304	alpha-Chaconine	C45H73NO14	5.01		missing SMILES			
 0219_00305	Isoflavone base + 2O, O-Hex	C21H20O9	3.65		missing SMILES			
-0219_00306	Indole-3-acetyl-L-phenylalanine	C19H18H2O3	6.34		missing SMILES			
+0219_00306	Indole-3-acetyl-L-phenylalanine	C19H18N2O3	6.34		missing SMILES			
 0219_00307	Eriodictyol-7-O-neohesperidoside	C27H32O15	4.04		missing SMILES			
 0219_00308	Threonylleucine (isomer of 925, 926)	C10H20N2O4	1.85		missing SMILES			
 0219_00309	isosakuranetin-7-O-neohesperidoside	C28H34O14	5.42		missing SMILES			
@@ -367,7 +367,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00402	Flavonol base + 3O + O-Hex-dHex	C27H30O15	4		missing SMILES			
 0219_00403	Peonidin-3,5-O-di-beta-glucoside	C28H33O16+	2.79		missing SMILES			
 0219_00404	Flavonol base + 5O, O-Hex	C21H20O13	3.72		missing SMILES			
-0219_00405	Soyasapogenol A	C20H50O4	8.94		missing SMILES			
+0219_00405	Soyasapogenol A	C30H50O4	8.94		missing SMILES			
 0219_00406	Oleanane -4H, + 2O	C30H48O2	10.4		missing SMILES			
 0219_00407	Hederagenin base + O-HexA-Hex	C42H66O15	7.55		missing SMILES			
 0219_00408	Quercetin-4'-O-glucoside	C21H20O12	4.51		missing SMILES			
@@ -447,7 +447,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0219_00486	5(S)-5-carboxystrictosidine	C28H34N2O11	4.13		missing SMILES			
 0219_00487	Feruloyl agmatine (isomer of 1608)	C15H22N4O3	3.22		missing SMILES			
 0219_00488	Cinnamoyl putrescin	C13H18N2O	3.7		missing SMILES			
-0219_00489	Cyanidin 3-(2G-glucosylrutinoside)	C33H51O20+	2.75		missing SMILES			
+0219_00489	Cyanidin 3-(2G-glucosylrutinoside)	C33H40O20	2.75		missing SMILES			
 0219_00490	7-O-Methylquercetin-3-O-galactoside-6''-rhamnoside	C34H42O20	4.79		missing SMILES			
 0219_00491	Kaempferol-3-O-glucoside-6''-p-coumaroyl	C30H26O13	5.21		missing SMILES			
 0219_00492	Glutamyl-S-(C3H5)-Cysteine sulfoxide	C11H18N2O6S	1.79		missing SMILES			

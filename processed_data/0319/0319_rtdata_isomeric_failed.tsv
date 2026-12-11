@@ -277,14 +277,14 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0319_01118	Sulfentrazone	C11H10Cl2F2N4O3S	4.923		missing SMILES		
 0319_01119	Triadimenol	C14H18ClN3O2	5.838		missing SMILES		
 0319_01122	Zoxamide	C14H16Cl3NO2	6.165		missing SMILES		
-0319_01154	Beflubutamid	C14H19NO	6.025		missing SMILES		
-0319_01157	Chlorantraniliprole	C5H12NO3PS2	5.416		missing SMILES		
-0319_01164	Fluazinam	C17H20N2O3	6.491		missing SMILES		
-0319_01165	Flumetsulam	C16H13F2N3O	3.819		missing SMILES		
-0319_01166	Fluometuron	C12H9F2N5O2S	5.087		missing SMILES		
-0319_01168	Flutriafol	C18H17F4NO2	5.181		missing SMILES		
-0319_01169	Halofenozide	C13H15ClN6O7S	5.602		missing SMILES		
-0319_01170	Halosulfuron-methyl	C21H16ClFN4O5	5.954		missing SMILES		
+0319_01154	Beflubutamid	C18H17F4NO2	6.025		missing SMILES		
+0319_01157	Chlorantraniliprole	C18H14BrCl2N5O2	5.416		missing SMILES		
+0319_01164	Fluazinam	C13H4Cl2F6N4O4	6.491		missing SMILES		
+0319_01165	Flumetsulam	C12H9F2N5O2S	3.819		missing SMILES		
+0319_01166	Fluometuron	C10H11F3N2O	5.087		missing SMILES		
+0319_01168	Flutriafol	C16H13F2N3O	5.181		missing SMILES		
+0319_01169	Halofenozide	C18H19ClN2O2	5.602		missing SMILES		
+0319_01170	Halosulfuron-methyl	C13H15ClN6O7S	5.954		missing SMILES		
 0319_01209	ω-Tauromuricholic acid	C26H45NO7S	5.741		missing SMILES		
 0319_01219	C2-APS	C7H9NO3S	0.583		missing SMILES		
 0319_01220	C3-APS	C8H11NO3S	0.713		missing SMILES		

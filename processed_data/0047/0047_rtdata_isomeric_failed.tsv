@@ -16,7 +16,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00024	Cotinine glucuronide	C16H20N2O7	1.4		missing SMILES			
 0047_00025	Cyprodinil	C14H15N3	33.22		missing SMILES			
 0047_00027	Diazinon	C12H21N2O3PS	43.38		missing SMILES			
-0047_00028	Diclofenac	C15H11Cl2NO2	39.59		missing SMILES			
+0047_00028	Diclofenac	C14H11Cl2NO2	39.59		missing SMILES			
 0047_00029	Dimethyldithiophosphate	C2H7O2PS2	2.95		missing SMILES			
 0047_00030	Dopamine	C8H11NO2	3.88		missing SMILES			
 0047_00035	Fluoxetine	C17H18F3NO	23.71		missing SMILES			
@@ -28,13 +28,13 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00047	Nicotine	C10H14N2	3.37		missing SMILES			
 0047_00049	Oxazepam	C15H11ClN2O2	20.56		missing SMILES			
 0047_00050	Oxybenzone	C14H12O3	40.6		missing SMILES			
-0047_00051	Paracetamol	C10H9NO3	4.98		missing SMILES			
+0047_00051	Paracetamol	C8H9NO2	4.98		missing SMILES			
 0047_00052	Paroxetine	C19H20FNO3	18.34		missing SMILES			
 0047_00053	Piperine	C17H19NO3	36.42		missing SMILES			
 0047_00057	Prochloraz	C15H16Cl3N3O2	38.74		missing SMILES			
 0047_00059	Propiconazole	C15H17Cl2N3O2	41.73		missing SMILES			
 0047_00060	Propylparaben	C10H12O3	22.0		missing SMILES			
-0047_00064	Salicylic acid	C12H16O3	8.4		missing SMILES			
+0047_00064	Salicylic acid	C7H6O3	8.4		missing SMILES			
 0047_00067	Tebuconazole	C16H22ClN3O	39.54		missing SMILES			
 0047_00069	Thiacloprid	C10H9ClN4S	12.24		missing SMILES			
 0047_00071	Triclosan	C12H7Cl3O2	43.81		missing SMILES			
@@ -107,7 +107,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0047_00148	Isoxaben	C18H24N2O4	38.96		missing SMILES			
 0047_00149	Tebutame	C15H23NO	39.0		missing SMILES			
 0047_00150	Triflusulfuron-methyl	C17H19F3N6O6S	39.04		missing SMILES			
-0047_00151	Alachlor	C15H20ClNO2	39.42		missing SMILES			
+0047_00151	Alachlor	C14H20ClNO2	39.42		missing SMILES			
 0047_00152	Iprodione	C13H13Cl2N3O3	39.89		missing SMILES			
 0047_00153	Flufenacet	C14H13F4N3O2S	41.1		missing SMILES			
 0047_00154	Oryzalin	C12H18N4O6S	41.25		missing SMILES			EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION

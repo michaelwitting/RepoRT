@@ -315,10 +315,10 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0329_01143	Nitenpyram	C11H15ClN4O2	2.803		missing SMILES		
 0329_01147	Quinmerac	C11H8ClNO2	3.509		missing SMILES		
 0329_01152	Thidiazuron	C9H8N4OS	3.787		missing SMILES		
-0329_01154	Beflubutamid	C14H19NO	5.07		missing SMILES		
-0329_01157	Chlorantraniliprole	C5H12NO3PS2	4.648		missing SMILES		
-0329_01164	Fluazinam	C17H20N2O3	5.56		missing SMILES		
-0329_01165	Flumetsulam	C16H13F2N3O	3.782		missing SMILES		
-0329_01166	Fluometuron	C12H9F2N5O2S	4.086		missing SMILES		
-0329_01169	Halofenozide	C13H15ClN6O7S	4.692		missing SMILES		
-0329_01170	Halosulfuron-methyl	C21H16ClFN4O5	4.884		missing SMILES		
+0329_01154	Beflubutamid	C18H17F4NO2	5.07		missing SMILES		
+0329_01157	Chlorantraniliprole	C18H14BrCl2N5O2	4.648		missing SMILES		
+0329_01164	Fluazinam	C13H4Cl2F6N4O4	5.56		missing SMILES		
+0329_01165	Flumetsulam	C12H9F2N5O2S	3.782		missing SMILES		
+0329_01166	Fluometuron	C10H11F3N2O	4.086		missing SMILES		
+0329_01169	Halofenozide	C18H19ClN2O2	4.692		missing SMILES		
+0329_01170	Halosulfuron-methyl	C13H15ClN6O7S	4.884		missing SMILES		

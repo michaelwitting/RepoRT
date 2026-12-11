@@ -1,7 +1,7 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0005_00001	(-)-epigallocatechin	C15H14O7	8.977786457		missing SMILES		
 0005_00002	1-8-diaminooctane	C8H20N2	1.738150935		missing SMILES		
-0005_00003	1H-indole	C88H7N	10.22933344		missing SMILES		
+0005_00003	1H-indole	C8H7N	10.22933344		missing SMILES		
 0005_00004	1H-indole-1-acetic acid	C10H9NO2	9.71275895		missing SMILES		
 0005_00005	1-methyl-2-hydroadenosine	C11H17N5O4	5.503119585		missing SMILES		
 0005_00006	1-methyltryptophan	C12H14N2O2	9.173093753		missing SMILES		

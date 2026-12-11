@@ -199,7 +199,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0236_00859	3-Hydroxysuberic Acid	C8H14O5	2.675		missing SMILES			
 0236_00860	DL-4-Hydroxy-3-methoxymandelic acid	C9H10O5	1.923		missing SMILES			
 0236_00861	3-Hydroxy Sebacic Acid	C10H18O5	3.301		missing SMILES			
-0236_00862	4-Hydroxyhippuric Acid	C10H11NO5	4.371		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
+0236_00862	4-Hydroxyhippuric Acid	C9H9NO4	4.371		missing SMILES			EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT
 0236_00868	5-Aminolevulinic Acid Hydrochloride Salt	C5H9NO3	0.61		missing SMILES			
 0236_00871	Allantoin	C4H6N4O3	0.678		missing SMILES			
 0236_00872	4-Pyridoxolactone	C8H7NO3	1.086		missing SMILES			

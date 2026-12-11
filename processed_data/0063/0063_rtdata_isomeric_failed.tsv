@@ -187,8 +187,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0063_00330	Diacerein	C19H12O8	6.35		missing SMILES			
 0063_00331	Diazoxide	C8H7ClN2O2S	4.92		missing SMILES			
 0063_00332	Dibucaine	C20H29N3O2	5.98		missing SMILES			
-0063_00333	Diclofenac	C15H11Cl2NO2	7.47		missing SMILES			
-0063_00334	Diclofenac	C15H11Cl2NO2	7.48		missing SMILES			
+0063_00333	Diclofenac	C14H11Cl2NO2	7.47		missing SMILES			
+0063_00334	Diclofenac	C14H11Cl2NO2	7.48		missing SMILES			
 0063_00336	Dicyclomine	C19H35NO2	6.71		missing SMILES			
 0063_00339	Diethylcarbamazine	C10H21N3O	2.96		missing SMILES			
 0063_00341	Difloxacin	C21H19F2N3O3	4.56		missing SMILES			
@@ -604,7 +604,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0063_01618	Sulfamethoxypyridazine	C11H12N4O3S	4.33		missing SMILES			
 0063_01619	Sulfanilamide	C6H8N2O2S	1.51		missing SMILES			
 0063_01620	Sulfaphenazole	C15H14N4O2S	5.52		missing SMILES			
-0063_01621	Sulfapyridine	C11H11N3O2P	3.73		missing SMILES			
+0063_01621	Sulfapyridine	C11H11N3O2S	3.73		missing SMILES			
 0063_01622	Sulfasalazine	C18H14N4O5S	5.83		missing SMILES			
 0063_01623	Sulfathiazole	C9H9N3O2S2	3.64		missing SMILES			
 0063_01624	Sulfisoxazole	C11H13N3O3S	5.08		missing SMILES			

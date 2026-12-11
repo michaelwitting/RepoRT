@@ -51,7 +51,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0049_00058	Benzoic acid	C7H6O2	5.17		missing SMILES		
 0049_00059	Naringin	C27H32O14	5.216		missing SMILES		
 0049_00060	Resveratrol	C14H12O3	5.235		missing SMILES		
-0049_00061	Salicylic acid	C12H16O3	5.254		missing SMILES		
+0049_00061	Salicylic acid	C7H6O3	5.254		missing SMILES		
 0049_00062	Methyl vanillate	C9H10O4	5.372		missing SMILES		
 0049_00063	Rosmarinic acid	C18H16O8	5.406		missing SMILES		
 0049_00064	(+)-Lariciresinol	C20H24O6	5.495		missing SMILES		

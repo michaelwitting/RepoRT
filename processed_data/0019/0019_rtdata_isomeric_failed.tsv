@@ -54,7 +54,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00056	Linuron	C9H10Cl2N2O2	10		missing SMILES			
 0019_00057	Monuron	C9H11ClN2O	6.7		missing SMILES			
 0019_00058	Fludioxonil	C12H6F2N2O2	10.7		missing SMILES			
-0019_00059	Bisphenol A	C15H13O2	14		missing SMILES			
+0019_00059	Bisphenol A	C15H16O2	14		missing SMILES			
 0019_00060	1H-Benzotriazole	C6H5N3	4.4		missing SMILES			
 0019_00061	5-Methyl-1H-benzotriazole	C7H7N3	5.8		missing SMILES			
 0019_00062	Atenolol	C14H22N2O3	2		missing SMILES			
@@ -70,8 +70,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00077	Ranitidine	C13H22N4O3S	1.9		missing SMILES			
 0019_00078	Metronidazole	C6H9N3O3	2.1		missing SMILES			
 0019_00079	Trimethoprim	C14H18N4O3	3.8		missing SMILES			
-0019_00080	Diclofenac	C15H11Cl2NO2	12.8		missing SMILES			
-0019_00081	Naproxen	C14H17O3	10.2		missing SMILES			
+0019_00080	Diclofenac	C14H11Cl2NO2	12.8		missing SMILES			
+0019_00081	Naproxen	C14H14O3	10.2		missing SMILES			
 0019_00083	Clofibric acid	C10H11ClO3	10		missing SMILES			
 0019_00084	Ketoprofen	C16H14O3	9.6		missing SMILES			
 0019_00085	Indomethacin	C19H16ClNO4	12.9		missing SMILES			
@@ -82,13 +82,13 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00090	Benzophenone-3	C14H12O3	12.1		missing SMILES			
 0019_00091	Iohexol	C19H26I3N3O9	1.6		missing SMILES			
 0019_00092	Norfloxacin	C16H18FN3O3	4.4		missing SMILES			
-0019_00093	Sulfapyridine	C11H11N3O2P	2.9		missing SMILES			
+0019_00093	Sulfapyridine	C11H11N3O2S	2.9		missing SMILES			
 0019_00094	4-Acetamidoantipyrine	C13H15N3O2	3.7		missing SMILES			
 0019_00095	Diatrizoate	C11H9I3N2O4	1.6		missing SMILES			
 0019_00096	Iomeprol	C17H22I3N3O8	1.6		missing SMILES			
 0019_00097	Iopamidol	C17H22I3N3O8	1.2		missing SMILES			
 0019_00098	Iopromide	C18H24I3N3O8	2.7		missing SMILES			
-0019_00099	Paracetamol	C10H9NO3	2.2		missing SMILES			
+0019_00099	Paracetamol	C8H9NO2	2.2		missing SMILES			
 0019_00100	N4-Acetylsulfadimethoxine	C14H16N4O5S	6.3		missing SMILES			
 0019_00101	N4-Acetylsulfamethazine	C14H16N4O3S	4.5		missing SMILES			
 0019_00102	N4-Acetylsulfadiazine	C12H12N4O3S	3.6		missing SMILES			
@@ -109,7 +109,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00117	Metazachlor	C14H16ClN3O	8.5		missing SMILES			
 0019_00118	Dichlorprop	C9H8Cl2O3	10.7		missing SMILES			
 0019_00119	Chlortoluron	C10H13ClN2O	8.2		missing SMILES			
-0019_00120	Alachlor	C15H20ClNO2	11.7		missing SMILES			
+0019_00120	Alachlor	C14H20ClNO2	11.7		missing SMILES			
 0019_00121	Dicamba	C8H6Cl2O3	7		missing SMILES			
 0019_00122	Ciprofloxacin	C17H18FN3O3	4.5		missing SMILES			
 0019_00123	Atrazine-desethyl-2-hydroxy	C6H11N5O	1.4		missing SMILES			
@@ -194,7 +194,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00207	N-Desmethylvenlafaxine	C16H25NO2	6.3		missing SMILES			
 0019_00208	4-Formylaminoantipyrine	C12H13N3O2	3.7		missing SMILES			
 0019_00209	O-desmethylvenlafaxine	C16H25NO2	4.8		missing SMILES			
-0019_00210	Dimethachlor ESA	C16H19NO5S	5.9		missing SMILES			
+0019_00210	Dimethachlor ESA	C13H19NO5S	5.9		missing SMILES			
 0019_00211	Dimethachlor OXA	C13H17NO4	6.6		missing SMILES			
 0019_00212	Metformin	C4H11N5	0.8		missing SMILES			
 0019_00214	Gabapentin	C9H17NO2	3.6		missing SMILES			
@@ -244,7 +244,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00275	Cetirizine	C21H25ClN2O3	9.3		missing SMILES			
 0019_00276	Irbesartan	C25H28N6O	9.2		missing SMILES			
 0019_00278	Foramsulfuron	C17H20N6O7S	7.8		missing SMILES			
-0019_00279	Pyraclostrobin	C19H18cLN3O4	13.4		missing SMILES			
+0019_00279	Pyraclostrobin	C19H18ClN3O4	13.4		missing SMILES			
 0019_00281	Metoclopramide	C14H22ClN3O2	4.3		missing SMILES			
 0019_00284	DDAO	C12H27NO	10.4		missing SMILES			
 0019_00285	Spiroxamine	C18H35NO2	10.1		missing SMILES			
@@ -260,7 +260,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0019_00301	Amitriptyline	C20H23N	8.6		missing SMILES			
 0019_00302	Amphetamine	C9H13N	3.5		missing SMILES			
 0019_00303	Benzoylecgonine	C16H19NO4	4.6		missing SMILES			
-0019_00306	Ketamine	C16H16ClNO	4.6		missing SMILES			
+0019_00306	Ketamine	C13H16ClNO	4.6		missing SMILES			
 0019_00307	Mephedrone	C11H15NO	4.3		missing SMILES			
 0019_00308	Methadone	C21H27NO	8.4		missing SMILES			
 0019_00311	Clozapine	C18H19ClN4	6.4		missing SMILES			

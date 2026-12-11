@@ -48,7 +48,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0050_00059	(+)-Lariciresinol	C20H24O6	10.25		missing SMILES		
 0050_00060	Resveratrol	C14H12O3	10.45		missing SMILES		
 0050_00061	Quercetin 3-O-sulfate	C15H10O10S	10.52		missing SMILES		
-0050_00062	Salicylic acid	C12H16O3	10.52		missing SMILES		
+0050_00062	Salicylic acid	C7H6O3	10.52		missing SMILES		
 0050_00063	Urolithin A	C13H8O4	10.58		missing SMILES		
 0050_00065	Quercetin 4-O-sulfate	C15H10O10S	10.64		missing SMILES		
 0050_00066	Daidzein	C15H10O4	10.69		missing SMILES		
@@ -68,7 +68,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0050_00082	Urolithin B	C13H8O3	12.25		missing SMILES		
 0050_00083	Formononetin	C16H12O4	12.39		missing SMILES		
 0050_00084	Rhamnetin	C16H12O7	12.47		missing SMILES		
-0050_00085	Bergapten	C132H8O4	12.61		missing SMILES		
+0050_00085	Bergapten	C12H8O4	12.61		missing SMILES		
 0050_00086	Sinensetin	C20H20O7	12.64		missing SMILES		
 0050_00087	Nobiletin	C21H22O8	13.22		missing SMILES		
 0050_00089	Kaempferide	C16H12O6	13.37		missing SMILES		

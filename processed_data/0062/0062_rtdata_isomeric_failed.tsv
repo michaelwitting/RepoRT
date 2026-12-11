@@ -24,7 +24,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0062_00038	Methylmalonic acid	C4H6O4	0.54		missing SMILES		
 0062_00041	4-Aminobenzoic acid	C7H7NO2	1.13		missing SMILES		
 0062_00042	Adenosine-5'-monophosphate sodium salt	C10H14N5O7P	0.39		missing SMILES		
-0062_00043	Histamine	CH5H9N3	0.14		missing SMILES		
+0062_00043	Histamine	C5H9N3	0.14		missing SMILES		
 0062_00051	2'-Deoxyinosine-5'-monophosphate sodium salt	C10H13N4O7P	0.7		missing SMILES		
 0062_00056	3-Amino-1,2,4-triazole	C2H4N4	0.18		missing SMILES		
 0062_00058	Acetylcholine chloride	C7H16NO2+	0.24		missing SMILES		
@@ -34,7 +34,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0062_00063	Betaine aldehyde chloride	C5H12NO+	0.16		missing SMILES		
 0062_00064	Creatinine,anhydrous	C4H7N3O	0.19		missing SMILES		
 0062_00068	Cytosine	C4H5N3O	0.19		missing SMILES		
-0062_00070	DL-alpha,epsilon-Diaminopimelic acid	C7H14N2O4S	0.15		missing SMILES		
+0062_00070	DL-alpha,epsilon-Diaminopimelic acid	C7H14N2O4	0.15		missing SMILES		
 0062_00071	D-Erythrose-4-phosphate sodium salt	C4H9O7P	0.16		missing SMILES		
 0062_00073	Diethanolamine	C4H11NO2	0.16		missing SMILES		
 0062_00074	DL-2,3-Diaminopropionic acid monohydrochloride	C3H8N2O2	0.15		missing SMILES		

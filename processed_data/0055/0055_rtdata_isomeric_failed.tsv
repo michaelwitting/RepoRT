@@ -26,7 +26,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0055_00036	2-hydroxy-5-methoxylbenzoic acid	C8H8O4	3.694866667		missing SMILES			
 0055_00037	2-methylhippuric acid	C10H11NO3	3.405016667		missing SMILES			
 0055_00039	2,4-dihydroxycinnamic acid	C9H10O4	3.059316667		missing SMILES			
-0055_00040	2,6-diaminopimelic acid	C7H14N2O4S	0.439783333		missing SMILES			
+0055_00040	2,6-diaminopimelic acid	C7H14N2O4	0.439783333		missing SMILES			
 0055_00041	3-hydroxy-dl-kynurenine	C10H12N2O4	0.785883333		missing SMILES			
 0055_00043	3-hydroxyisovaleric acid	C4H8O3	1.719166667		missing SMILES			
 0055_00044	3-indoleacetic acid	C10H9NO2	3.633883333		missing SMILES			
@@ -41,7 +41,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0055_00063	CEL	C9H18N2O4	0.458516667		missing SMILES			
 0055_00065	cml	C8H16N2O4	0.5271		missing SMILES			
 0055_00066	coenzyme q1	C14H18O4	4.474333333		missing SMILES			
-0055_00069	d(-)-mannitol	C6H11O6	0.483116667		missing SMILES			
+0055_00069	d(-)-mannitol	C6H14O6	0.483116667		missing SMILES			
 0055_00071	delta-valerolactam	C5H9NO	1.686283333		missing SMILES			
 0055_00072	dl-2-aminoadipic acid	C6H11NO4	0.509633333		missing SMILES			
 0055_00073	dl-3-indolelactic acid	C11H11NO3	3.521083333		missing SMILES			

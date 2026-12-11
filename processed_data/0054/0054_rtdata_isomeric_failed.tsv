@@ -51,7 +51,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0054_00074	Val-Phe	C14H20N2O3	1.700533333		missing SMILES		
 0054_00077	1-methyluric acid	C6H6N4O3	1.28035		missing SMILES		
 0054_00078	1,7-dimethylxanthine	C7H8N4O2	1.449075		missing SMILES		
-0054_00080	2,6-diaminopimelic acid	C7H14N2O4S	0.542783333		missing SMILES		
+0054_00080	2,6-diaminopimelic acid	C7H14N2O4	0.542783333		missing SMILES		
 0054_00081	3-hydroxy-dl-kynurenine	C10H12N2O4	1.03485		missing SMILES		
 0054_00083	3-methylxanthine	C6H6N4O2	1.2835		missing SMILES		
 0054_00084	4-acetamidobenzoic acid	C9H9NO3	1.707383333		missing SMILES		
