@@ -425,7 +425,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0403_00424			2.333	101624378	[2H]C1=C(C(=C(C(=C1[2H])[2H])C(=O)NCC(=O)O)[2H])[2H]	[2H]C1=C(C(=C(C(=C1[2H])[2H])C(=O)NCC(=O)O)[2H])[2H]								
 0403_00425			2.344	60961	C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N									
 0403_00426			2.406	11970	C1=CC=C(C(=C1)CC(=O)O)O	C1=CC=C(C(=C1)CC(=O)O)O								
-0403_00427			2.406	54301591	[2H]C1=C(C(=C2C(=C1[2H])C(=C(N2)[2H])CC(=O)O)[2H])[2H]									
+0403_00427			2.406	54301591	[2H]C1=C(C(=C2C(=C1[2H])C(=C(N2)[2H])CC(=O)O)[2H])[2H]									doublet
 0403_00428			2.421	126	C1=CC(=CC=C1C=O)O									
 0403_00429			2.444	64950	CNC(=O)C1=CN=CC=C1									
 0403_00430			2.458	679497	C1=CC(=CC=C1C[C@H](C(=O)O)N)[N+](=O)[O-]									
@@ -435,7 +435,7 @@ id	name	formula	rt	pubchem.cid	pubchem.smiles.isomeric	pubchem.smiles.canonical	
 0403_00434			2.517	12209747	[2H]C1=C(C(=C2C(=C1[2H])C(=C(N2)[2H])C[C@@H](C(=O)O)N)[2H])[2H]									
 0403_00435			2.523	10253	C1=CC=C(C(=C1)C(=O)NCC(=O)O)O	C1=CC=C(C(=C1)C(=O)NCC(=O)O)O								
 0403_00436			2.524	70	CC(C)CC(=O)C(=O)O	CC(C)CC(=O)C(=O)O								
-0403_00437			2.542	802	C1=CC=C2C(=C1)C(=CN2)CC(=O)O	C1=CC=C2C(=C1)C(=CN2)CC(=O)O								
+0403_00437			2.542	802	C1=CC=C2C(=C1)C(=CN2)CC(=O)O	C1=CC=C2C(=C1)C(=CN2)CC(=O)O								doublet
 0403_00438			2.551	10258	C1=CC=C2C(=C1)C(=CN2)OS(=O)(=O)O	C1=CC=C2C(=C1)C(=CN2)OS(=O)(=O)O								
 0403_00439			2.557	10394	C1=CC(=CC=C1CCC(=O)O)O	C1=CC(=CC=C1CCC(=O)O)O								
 0403_00440			2.576	6305	C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N									
