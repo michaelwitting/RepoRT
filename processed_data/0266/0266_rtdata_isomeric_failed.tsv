@@ -5,8 +5,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0266_00005	4-Chloroaniline	C6H6ClN	5.1025		missing SMILES		
 0266_00006	5-Methyl-1H-benzotriazole	C7H7N3	6.49		missing SMILES		
 0266_00008	Alachlor	C14H20ClNO2	13.766		missing SMILES		
-0266_00009	Atraton	C9H19N5O	5.6725		missing SMILES		
-0266_00010	Atrazine	C8H16ClN5	10.31		missing SMILES		
+0266_00009	Atraton	C9H17N5O	5.6725		missing SMILES		
+0266_00010	Atrazine	C8H14ClN5	10.31		missing SMILES		
 0266_00011	Benzothiazole	C7H5NS	8.4675		missing SMILES		
 0266_00013	Caffeine	C8H10N4O2	4.376666667		missing SMILES		
 0266_00014	Carbamazepine	C15H12N2O	8.95		missing SMILES		
@@ -16,7 +16,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0266_00018	Chlorthalidone	C14H11ClN2O4S	6.74		missing SMILES		
 0266_00019	Climbazole	C15H17ClN2O2	8.14		missing SMILES		
 0266_00021	Cotinine	C10H12N2O	1.815		missing SMILES		
-0266_00022	Cyanazine	C9H17ClN6	9.04		missing SMILES		
+0266_00022	Cyanazine	C9H13ClN6	9.04		missing SMILES		
 0266_00023	Diuron	C9H10Cl2N2O	10.58		missing SMILES		
 0266_00026	Fipronil	C12H4Cl2F6N4OS	14.59		missing SMILES		
 0266_00027	Flecainide	C17H20F6N2O3	6.8825		missing SMILES		
@@ -30,7 +30,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0266_00037	Melamine	C3H6N6	1.51		missing SMILES		
 0266_00038	Metazachlor	C14H16ClN3O	11.28		missing SMILES		
 0266_00039	Metolachlor	C15H22ClNO2	13.72		missing SMILES		
-0266_00040	Metsulfuron-methyl	C14H25N5O6S	9.49		missing SMILES		
+0266_00040	Metsulfuron-methyl	C14H15N5O6S	9.49		missing SMILES		
 0266_00042	Monuron	C9H11ClN2O	8.7		missing SMILES		
 0266_00043	N-Methyl-N-nitrosotoluene-4-sulphonamide	C8H10N2O3S	6.9075		missing SMILES		
 0266_00044	Nicotinamide	C6H6N2O	1.8175		missing SMILES		
@@ -42,8 +42,8 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0266_00050	Propylthiouracil	C7H10N2OS	4.786		missing SMILES		
 0266_00051	Quinoxaline	C8H6N2	6.133333333		missing SMILES		
 0266_00052	Reserpine	C33H40N2O9	8.1775		missing SMILES		
-0266_00053	Sebuthylazine	C9H18ClN5	11.58		missing SMILES		
-0266_00054	Simazine	C7H14ClN5	8.72		missing SMILES		
+0266_00053	Sebuthylazine	C9H16ClN5	11.58		missing SMILES		
+0266_00054	Simazine	C7H12ClN5	8.72		missing SMILES		
 0266_00055	Sudan I	C16H12N2O	16.7475		missing SMILES		
 0266_00056	Sulfamethazine	C12H14N4O2S	5.59		missing SMILES		
 0266_00057	Sulfapyridine	C11H11N3O2S	4.7		missing SMILES		
@@ -51,5 +51,5 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0266_00059	Tri-isobutyl phosphate	C12H27O4P	14.7775		missing SMILES		
 0266_00060	Triethyl phosphate	C6H15O4P	7.331666667		missing SMILES		
 0266_00061	Trifluralin	C13H16F3N3O4	17.504		missing SMILES		
-0266_00062	Trimethoprim	C14H26N4O3	3.0575		missing SMILES		
+0266_00062	Trimethoprim	C14H18N4O3	3.0575		missing SMILES		
 0266_00063	Triphenylphosphate	C18H15O4P	14.9825		missing SMILES		

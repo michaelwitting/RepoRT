@@ -6,14 +6,14 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0269_00006	4-Chloroaniline	C6H6ClN	5.29		missing SMILES			
 0269_00007	5-Methyl-1H-benzotriazole	C7H7N3	9.524		missing SMILES			
 0269_00009	Alachlor	C14H20ClNO2	15.81		missing SMILES			
-0269_00010	Atrazine	C8H16ClN5	13.14		missing SMILES			
+0269_00010	Atrazine	C8H14ClN5	13.14		missing SMILES			
 0269_00011	Benzothiazole	C7H5NS	10.82666667		missing SMILES			
 0269_00013	Carbazole	C12H9N	15.15142857		missing SMILES			
 0269_00014	Chlorpyrifos	C9H11Cl3NO3PS	18.69		missing SMILES			
 0269_00015	Chlorthalidone	C14H11ClN2O4S	9.028		missing SMILES			
 0269_00017	Cotinine	C10H12N2O	2.04		missing SMILES			
 0269_00018	Creatinine	C4H7N3O	1.81		missing SMILES			
-0269_00019	Cyanazine	C9H17ClN6	11.16		missing SMILES			
+0269_00019	Cyanazine	C9H13ClN6	11.16		missing SMILES			
 0269_00020	Diuron	C9H10Cl2N2O	13.645		missing SMILES			
 0269_00023	Fipronil	C12H4Cl2F6N4OS	16.33428571		missing SMILES			
 0269_00024	fluconazole	C13H12F2N6O	8.383333333		missing SMILES			
@@ -21,7 +21,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0269_00026	Hydrochlorothiazide	C7H8ClN3O4S2	4.62		missing SMILES			
 0269_00028	Iminostilbene	C14H11N	15.38		missing SMILES			
 0269_00029	Metolachlor	C15H22ClNO2	15.985		missing SMILES			
-0269_00030	Metsulfuron-methyl	C14H25N5O6S	12		missing SMILES			
+0269_00030	Metsulfuron-methyl	C14H15N5O6S	12		missing SMILES			
 0269_00031	Monuron	C9H11ClN2O	11.225		missing SMILES			
 0269_00032	N-Methyl-N-nitrosotoluene-4-sulphonamide	C8H10N2O3S	9.666		missing SMILES			
 0269_00033	Nicotinamide	C6H6N2O	1.89		missing SMILES			
@@ -31,7 +31,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0269_00037	Progesterone	C21H30O2	16.695		missing SMILES			
 0269_00038	Propanil	C9H9Cl2NO	14.68571429		missing SMILES			
 0269_00039	Quinoxaline	C8H6N2	8.647142857		missing SMILES			
-0269_00040	Simazine	C7H14ClN5	11.45		missing SMILES			
+0269_00040	Simazine	C7H12ClN5	11.45		missing SMILES			
 0269_00041	Sudan I	C16H12N2O	19.135		missing SMILES			
 0269_00042	Theophylline	C7H8N4O2	5.61		missing SMILES			
 0269_00043	Tri-isobutyl phosphate	C12H27O4P	17.41625		missing SMILES			

@@ -10,7 +10,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0291_00011	Carbazole	C12H9N	14.698		missing SMILES		
 0291_00012	Chlorpyrifos	C9H11Cl3NO3PS	18.39		missing SMILES		
 0291_00014	Cotinine	C10H12N2O	5.94		missing SMILES		
-0291_00015	Cyanazine	C9H17ClN6	10.98		missing SMILES		
+0291_00015	Cyanazine	C9H13ClN6	10.98		missing SMILES		
 0291_00016	Diuron	C9H10Cl2N2O	13.2475		missing SMILES		
 0291_00019	Fipronil	C12H4Cl2F6N4OS	15.85666667		missing SMILES		
 0291_00020	Flecainide	C17H20F6N2O3	12.205		missing SMILES		
@@ -21,7 +21,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0291_00026	Iminostilbene	C14H11N	15.01333333		missing SMILES		
 0291_00028	Metazachlor	C14H16ClN3O	13.10375		missing SMILES		
 0291_00029	Metolachlor	C15H22ClNO2	15.725		missing SMILES		
-0291_00030	Metsulfuron-methyl	C14H25N5O6S	8.368571429		missing SMILES		
+0291_00030	Metsulfuron-methyl	C14H15N5O6S	8.368571429		missing SMILES		
 0291_00032	Nicotinamide	C6H6N2O	2.86		missing SMILES		
 0291_00033	Norethindrone	C20H26O2	14.515		missing SMILES		
 0291_00034	O-Desmethylvenlafaxine	C16H25NO2	8.5025		missing SMILES		
@@ -36,5 +36,5 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0291_00044	Sulfapyridine	C11H11N3O2S	5.56		missing SMILES		
 0291_00045	Theophylline	C7H8N4O2	5.2175		missing SMILES		
 0291_00046	Triethyl phosphate	C6H15O4P	9.938333333		missing SMILES		
-0291_00047	Trimethoprim	C14H26N4O3	7.39		missing SMILES		
+0291_00047	Trimethoprim	C14H18N4O3	7.39		missing SMILES		
 0291_00048	Triphenylphosphate	C18H15O4P	16.74		missing SMILES		

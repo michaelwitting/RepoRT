@@ -4,9 +4,9 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0273_00004	4-Chloroaniline	C6H6ClN	9.8		missing SMILES		
 0273_00005	5-Methyl-1H-benzotriazole	C7H7N3	8.778		missing SMILES		
 0273_00007	Alachlor	C14H20ClNO2	15.655		missing SMILES		
-0273_00008	Ametryn	C9H19N5S	14.37		missing SMILES		
-0273_00009	Atraton	C9H19N5O	12.765		missing SMILES		
-0273_00010	Atrazine	C8H16ClN5	13.044		missing SMILES		
+0273_00008	Ametryn	C9H17N5S	14.37		missing SMILES		
+0273_00009	Atraton	C9H17N5O	12.765		missing SMILES		
+0273_00010	Atrazine	C8H14ClN5	13.044		missing SMILES		
 0273_00011	Benzothiazole	C7H5NS	10.775		missing SMILES		
 0273_00013	Caffeine	C8H10N4O2	6.581666667		missing SMILES		
 0273_00014	Carbazole	C12H9N	14.74166667		missing SMILES		
@@ -14,7 +14,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0273_00016	Chlorpyrifos	C9H11Cl3NO3PS	18.42857143		missing SMILES		
 0273_00017	Chlorthalidone	C14H11ClN2O4S	8.831666667		missing SMILES		
 0273_00019	Cotinine	C10H12N2O	6.085		missing SMILES		
-0273_00020	Cyanazine	C9H17ClN6	11.035		missing SMILES		
+0273_00020	Cyanazine	C9H13ClN6	11.035		missing SMILES		
 0273_00021	Diuron	C9H10Cl2N2O	13.3075		missing SMILES		
 0273_00024	Fipronil	C12H4Cl2F6N4OS	15.855		missing SMILES		
 0273_00025	Flecainide	C17H20F6N2O3	15.59		missing SMILES		
@@ -24,10 +24,10 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0273_00029	Glimepiride	C24H34N4O5S	12.83333333		missing SMILES		
 0273_00030	Haloperidol	C21H23ClFNO2	16.6525		missing SMILES		
 0273_00032	Irbesartan	C25H28N6O	12.0725		missing SMILES		
-0273_00033	Irgarol	C11H23N5S	15.92		missing SMILES		
+0273_00033	Irgarol	C11H19N5S	15.92		missing SMILES		
 0273_00034	Metazachlor	C14H16ClN3O	13.162		missing SMILES		
 0273_00035	Metolachlor	C15H22ClNO2	15.796		missing SMILES		
-0273_00036	Metsulfuron-methyl	C14H25N5O6S	5.51		missing SMILES		
+0273_00036	Metsulfuron-methyl	C14H15N5O6S	5.51		missing SMILES		
 0273_00038	Monuron	C9H11ClN2O	10.95		missing SMILES		
 0273_00039	N-Methyl-N-nitrosotoluene-4-sulphonamide	C8H10N2O3S	13.0575		missing SMILES		
 0273_00040	Nicotinamide	C6H6N2O	2.848333333		missing SMILES		
@@ -36,12 +36,12 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0273_00043	Parathion	C10H14NO5PS	16.16333333		missing SMILES		
 0273_00044	Phenazone (Antipyrine)	C11H12N2O	7.7275		missing SMILES		
 0273_00045	Progesterone	C21H30O2	16.5025		missing SMILES		
-0273_00046	Prometryn	C10H21N5S	15.5075		missing SMILES		
+0273_00046	Prometryn	C10H19N5S	15.5075		missing SMILES		
 0273_00047	Propanil	C9H9Cl2NO	14.315		missing SMILES		
 0273_00048	Propylthiouracil	C7H10N2OS	5.223333333		missing SMILES		
 0273_00049	Quinoxaline	C8H6N2	8.593333333		missing SMILES		
-0273_00050	Sebuthylazine	C9H18ClN5	14.255		missing SMILES		
-0273_00051	Simazine	C7H14ClN5	11.455		missing SMILES		
+0273_00050	Sebuthylazine	C9H16ClN5	14.255		missing SMILES		
+0273_00051	Simazine	C7H12ClN5	11.455		missing SMILES		
 0273_00052	Sudan I	C16H12N2O	18.86		missing SMILES		
 0273_00053	Sulfamethazine	C12H14N4O2S	5.385		missing SMILES		
 0273_00054	Sulfapyridine	C11H11N3O2S	5.24		missing SMILES		
