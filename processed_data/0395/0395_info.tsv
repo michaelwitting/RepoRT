@@ -1,2 +1,2 @@
 id	url	source	comment	authors	name	missing information	mail	method.type	model.flags	sibling_datasets
-0395				Dr. Xiaozhuo Chen	ST001610	Submitted from Fangyuan Sun.		RP	EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	
+0395				Dr. Xiaozhuo Chen	ST001610	Submitted from Fangyuan Sun.		RP	EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, RT_PATTERN_SUSPICIOUS, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE	

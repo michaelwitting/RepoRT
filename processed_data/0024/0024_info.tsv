@@ -1,2 +1,2 @@
 id	name	method.type	source	url	pmid	authors	missing information	comment	model.flags	sibling_datasets
-0024	Waters ACQUITY UPLC with synapt G1	RP	PredRet				column length, ID and particle size; temperature, gradient and flow rate		EXCLUDE_FROM_EVALUATION, STEP_GRADIENT	
+0024	Waters ACQUITY UPLC with synapt G1	RP	PredRet				column length, ID and particle size; temperature, gradient and flow rate		EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, STEP_GRADIENT	

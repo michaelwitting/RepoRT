@@ -1,2 +1,2 @@
 id	authors	name	url	source	method.type	model.flags
-0432	Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner	ROASMI_65	10.1016/j.jchromb.2017.07.016	Publication - Bruderer	RP	EXCLUDE_FROM_EVALUATION, RT_ORDER_SCRAMBLED, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE
+0432	Tobias Bruderer, Emmanuel Varesio, Gérard Hopfgartner	ROASMI_65	10.1016/j.jchromb.2017.07.016	Publication - Bruderer	RP	EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, RT_ORDER_SCRAMBLED, ESSENTIAL_METADATA_FEATURES_UNAVAILABLE

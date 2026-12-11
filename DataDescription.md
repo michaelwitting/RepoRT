@@ -279,7 +279,8 @@ are described in [Kretschmer et al., Nat Methods 2026](https://doi.org/10.1038/s
 
 |flag                                   |meaning                                                     |
 |---------------------------------------|------------------------------------------------------------|
-|EXCLUDE_FROM_EVALUATION                |Do not use for training or evaluation; the reason is given by one of the following flags. 0186 (SMRT) has no reason flag: it differs substantially from all other datasets and dominates statistics due to its size |
+|EXCLUDE_FROM_TRAINING                  |Do not use for training                                     |
+|EXCLUDE_FROM_EVALUATION                |Do not use for evaluation. Excluded datasets carry both EXCLUDE flags; the reason is given by one of the following flags. 0186 (SMRT) has no reason flag: it differs substantially from all other datasets and dominates statistics due to its size |
 |FEW_COMPOUNDS                          |No more than 20 compounds                                   |
 |LOW_GRADIENT_COVERAGE                  |Retention times only recorded for a small section of the gradient |
 |RT_ORDER_CONFLICTS                     |Suspiciously many retention order conflicts with datasets measured under nominally identical setup (0056, 0057) |
@@ -289,19 +290,21 @@ are described in [Kretschmer et al., Nat Methods 2026](https://doi.org/10.1038/s
 |DUPLICATE_DATASET                      |Near-copy of another dataset, given in the column comment (0416, 0425, 0436); exact copies are removed |
 |ESSENTIAL_METADATA_FEATURES_UNAVAILABLE|pH, HSM or Tanaka parameters missing; only usable for models that do not need them |
 
-RT_ORDER_SCRAMBLED, RT_PATTERN_SUSPICIOUS and DUPLICATE_DATASET were added after the paper.
+EXCLUDE_FROM_TRAINING, RT_ORDER_SCRAMBLED, RT_PATTERN_SUSPICIOUS and DUPLICATE_DATASET were added after the paper; there, EXCLUDE_FROM_EVALUATION alone meant excluded from training and evaluation.
 
 ## Entry flags
 
-Column model.flags in the rtdata files. Entries were predicted with TabPFN
-without the respective compound in the context (training data); the deviation is measured relative to
-the gradient length in percentage points (PP). Candidates were triaged manually,
-e.g. by comparing with other datasets.
+Column model.flags in the rtdata files, comma-separated like the dataset flags:
+what to do (EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, as for datasets) and why.
 
-|flag   |meaning                                                                              |
-|-------|-------------------------------------------------------------------------------------|
-|OUTLIER|Deviation > 25 PP, triage gives no indication of a model error. Do not use for training or evaluation |
-|SUSPECT|Deviation 20-25 PP, or > 25 PP where the deviation might be a model error (e.g. other datasets support the measured value). Do not use for evaluation; for training, use with caution |
+|flag           |meaning                                                                      |
+|---------------|-----------------------------------------------------------------------------|
+|MODEL_DEVIATION|The measured retention time deviates from a TabPFN prediction by more than 20 PP of the gradient length; the compound was not in the context (training data). Candidates were triaged manually, e.g. by comparing with other datasets |
+
+|flags                                                     |assigned to                                                  |
+|----------------------------------------------------------|-------------------------------------------------------------|
+|EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION|Deviation > 25 PP, triage gives no indication of a model error |
+|EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION                  |Deviation 20-25 PP, or > 25 PP where the deviation might be a model error (e.g. other datasets support the measured value); for training, use with caution |
 
 Only RP datasets with HSM or Tanaka parameters were checked (not HILIC, 0186,
 0425). Entries in datasets flagged RT_ORDER_SCRAMBLED or RT_PATTERN_SUSPICIOUS
