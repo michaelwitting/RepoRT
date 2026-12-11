@@ -301,12 +301,14 @@ what to do (EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, as for datasets) and
 |---------------|-----------------------------------------------------------------------------|
 |MODEL_DEVIATION|The measured retention time deviates from a TabPFN prediction by more than 20 PP of the gradient length; the compound was not in the context (training data). Candidates were triaged manually, e.g. by comparing with other datasets |
 |PARTNER_CONFLICT|Model-free check: the retention time contradicts the majority of partner datasets (nearly identical column chemistry, same organic modifier and additive class, similar pH), after mapping the partner retention times monotonically onto this dataset (deviation > 5 PP of the gradient length). Partners from another lab series vote once per series. If this happens within a lab series for the same compound in at least three datasets, the series contradicts itself and all entries of the compound in the series are flagged |
+|OUTSIDE_ACQUISITION_WINDOW|Retention time outside the time window in which data were recorded according to the original publication (0009: 0-2.1 min) |
 
 |flags                                                     |assigned to                                                  |
 |----------------------------------------------------------|-------------------------------------------------------------|
 |EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION|Deviation > 25 PP, triage gives no indication of a model error |
 |EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION                  |Deviation 20-25 PP, or > 25 PP where the deviation might be a model error (e.g. other datasets support the measured value); for training, use with caution |
 |EXCLUDE_FROM_EVALUATION, PARTNER_CONFLICT                 |Model-free check; for training, use with caution |
+|EXCLUDE_FROM_TRAINING, EXCLUDE_FROM_EVALUATION, OUTSIDE_ACQUISITION_WINDOW|Always |
 
 Only RP datasets with HSM or Tanaka parameters were checked (not HILIC, 0186,
 0425). Entries in datasets flagged RT_ORDER_SCRAMBLED or RT_PATTERN_SUSPICIOUS
