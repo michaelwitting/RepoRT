@@ -5,16 +5,13 @@ column:
   length: 150
   id: 2.1
   particle.size: 5
+  temperature: 40
+  flowrate: 0.2
 eluent:
   A:
     h2o: 100
-    formic:
-      value: 0.1
-      unit: '%'
-    pH: 3
+    nh4ac:
+      value: 5
+      unit: mM
   B:
     acn: 100
-    formic:
-      value: 0.1
-      unit: '%'
-    pH: 3
