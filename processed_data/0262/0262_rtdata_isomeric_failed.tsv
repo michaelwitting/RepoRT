@@ -1288,7 +1288,6 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0262_01626	Dibutyl_phthalate	C16H22O4	16.5		missing SMILES			
 0262_01627	4-Amino-6-chloro-1,3-benzenedisulfonamide	C6H8ClN3O4S2	3.6		missing SMILES			
 0262_01628	Chlorthiazide	C7H6ClN3O4S2	4.7		missing SMILES			
-0262_01629	5'-S-Methyl-5'-thioadenosine	C17H12F9N5O6S	7.3		missing SMILES			
 0262_01630	5-Pregnen-3.beta.-ol-20-one	C21H32O2	15.2		missing SMILES			
 0262_01631	9-cis-Retinoic acid	C20H28O2	16.0		missing SMILES			
 0262_01632	N2_N2-Dimethylguanosine	C12H17N5O5	6.3		missing SMILES			
@@ -1325,12 +1324,12 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0262_01664	Metazachlor-N-dealkylation	C10H12ClNO	10.19		missing SMILES			
 0262_01665	Metazachlor-OH-deschloro	C14H17N3O2	11.13		missing SMILES			
 0262_01666	Metolachlor-N-dealkylation	C11H14ClNO	13.72		missing SMILES			
-0262_01667	Pendimethalin-desethyl	C8H9N3O4	8.48		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
-0262_01668	Pendimethalin-N-dealkylation	C13H8F3NO3	14.61		missing SMILES			
-0262_01669	Picolinafen-OH-O-dealkylation	C6H6FN	14.02		missing SMILES			
-0262_01670	Picolinafen-Fluoroaniline	C7H12ClN5	2.59		missing SMILES			
+0262_01667	Pendimethalin-desethyl	C11H13N3O4	8.48		missing SMILES			EXCLUDE_FROM_EVALUATION, MODEL_DEVIATION
+0262_01668	Pendimethalin-N-dealkylation	C8H9N3O4	14.61		missing SMILES			
+0262_01669	Picolinafen-OH-O-dealkylation	C13H8F3NO3	14.02		missing SMILES			
+0262_01670	Picolinafen-Fluoroaniline	C6H6FN	2.59		missing SMILES			
 0262_01671	Terbuthylazine-desethyl	C7H12ClN5	12.04		missing SMILES			
-0262_01672	Terbuthylazine-deschloro	C10H17N5S	9.75		missing SMILES			
-0262_01673	Terbutryn-desaturated	C8H15N5S	14.28		missing SMILES			
+0262_01672	Terbuthylazine-deschloro	C9H17N5O	9.75		missing SMILES			
+0262_01673	Terbutryn-desaturated	C10H17N5S	14.28		missing SMILES			
 0262_01674	Terbutryn-desethyl	C8H15N5S	12.09		missing SMILES			
-0262_01675	Terbutryn-desmethyl	C16H15ClN2	11.92		missing SMILES			
+0262_01675	Terbutryn-desmethyl	C9H17N5S	11.92		missing SMILES			
