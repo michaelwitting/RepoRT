@@ -17,7 +17,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0040_00020	Vanillin	C8H8O3	7.827		missing SMILES			
 0040_00021	(-)-Epicatechin	C15H14O6	7.84		missing SMILES			
 0040_00023	Catechol O-sulfate	C6H6O5S	7.99		missing SMILES			
-0040_00024	Procyanidin B2	C30H24O12	8.39		missing SMILES			
+0040_00024	Procyanidin B2	C30H26O12	8.39		missing SMILES			
 0040_00025	Dihydroferulic acid	C10H12O4	8.81		missing SMILES			
 0040_00027	Dihydrolactucin-5-glycoside		9.8		missing SMILES			
 0040_00028	Homovanillic acid	C9H10O4	10.27		missing SMILES			
@@ -30,7 +30,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0040_00042	propyl gallate	C10H12O5	12.78		missing SMILES			
 0040_00043	Salicylic acid	C7H6O3	12.83		missing SMILES			
 0040_00045	Naringin	C27H32O14	13.02		missing SMILES			
-0040_00047	Procyanidin A2	C30H26O12	13.106		missing SMILES			
+0040_00047	Procyanidin A2	C30H24O12	13.106		missing SMILES			
 0040_00048	Quercetin-3-O-glucuronide	C21H18O13	13.67		missing SMILES			
 0040_00049	Phloridzin	C21H24O10	14.17		missing SMILES			
 0040_00050	Apigenin 7-O-glucoside	C21H20O10	14.32		missing SMILES			

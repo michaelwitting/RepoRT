@@ -9,7 +9,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0038_00011	Syringic acid	C9H10O5	5.12		missing SMILES			
 0038_00015	Quercetin-3,4'-diglucoside	C27H30O17	6.4		missing SMILES			
 0038_00017	Rutin	C27H30O16	7.12		missing SMILES			
-0038_00020	Isoferulic acid	C11H12O5	7.32		missing SMILES			
+0038_00021	Sinapic acid	C11H12O5	7.32		missing SMILES			
 0038_00025	m-Coumaric acid	C9H8O3	7.5		missing SMILES			
 0038_00027	Luteolin 7-glucoside	C21H20O11	7.79		missing SMILES			
 0038_00028	Naringin	C27H32O14	7.79		missing SMILES			

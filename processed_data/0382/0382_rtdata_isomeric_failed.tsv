@@ -1192,7 +1192,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0382_01505	Oxcarbazepine	C15H12N2O2	6.46		missing SMILES			
 0382_01506	Oxeladin	C20H33NO3	8.04		missing SMILES			
 0382_01507	Oxetacaine	C28H41N3O3	10.89		missing SMILES			
-0382_01508	Oxfendazole	C12H15N3O3	6.66		missing SMILES			
+0382_01508	Oxfendazole	C15H13N3O3S	6.66		missing SMILES			
 0382_01510	Oxohongdenafil	C25H32N6O4	9.09		missing SMILES			
 0382_01511	Oxolinic acid	C13H11NO5	6.03		missing SMILES			
 0382_01512	Oxomemazine	C18H22N2O2S	5.34		missing SMILES			

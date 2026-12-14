@@ -34,7 +34,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0004_00046	1-methylxanthine	C6H6N4O2	4.2		missing SMILES			
 0004_00047	1-methylxanthine	C6H6N4O2	4.3		missing SMILES			
 0004_00048	pyridoxal  isomer	C8H9NO3	1.1		missing SMILES			
-0004_00049	uric acid	CH4N2O	1.4		missing SMILES			
+0004_00049	uric acid	C5H4N4O3	1.4		missing SMILES			
 0004_00050	hexanoylglycine	C8H15NO3	6.5		missing SMILES			
 0004_00051	xanthurenic acid	C10H7NO4	5.2		missing SMILES			
 0004_00052	histidine	C6H9N3O2	0.8		missing SMILES			
@@ -91,7 +91,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0004_00129	norleucine	C6H13NO2	2.5		missing SMILES			
 0004_00130	monoethyl phthalate	C10H10O4	7.6		missing SMILES			
 0004_00132	lysine	C6H15N2O2	0.8		missing SMILES			
-0004_00133	uric acid	CH4N2O	1.1		missing SMILES			
+0004_00133	uric acid	C5H4N4O3	1.1		missing SMILES			
 0004_00134	uracil	C4H4N2O2	1.2		missing SMILES			
 0004_00135	spermine	C10H26N4	0.8		missing SMILES			
 0004_00137	suberic acid	C8H14O4	6.4		missing SMILES			
