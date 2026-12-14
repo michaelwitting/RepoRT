@@ -1,2 +1,2 @@
 id	name	method.type	source	url	pmid	authors	missing information	comment
-0018	UniToyama_Atlantis	RP	PredRet	www.massbank.eu			eluent A pH	Gradient timing from https://pmc.ncbi.nlm.nih.gov/articles/PMC3618919/. Eluents confirmed in MassBank records MSBNK-Univ_Toyama-TY000008 and MSBNK-Univ_Toyama-TY000138.
+0018	UniToyama_Atlantis	RP	PredRet	https://doi.org/10.1155/2013/701956; www.massbank.eu	23573147		eluent A pH	Gradient timing from https://pmc.ncbi.nlm.nih.gov/articles/PMC3618919/. Eluents confirmed in MassBank records MSBNK-Univ_Toyama-TY000008 and MSBNK-Univ_Toyama-TY000138.
