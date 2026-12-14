@@ -20,7 +20,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0051_00030	3-Hydroxybenzoic acid	C7H6O3	22.74		missing SMILES			
 0051_00031	Syringic acid	C9H10O5	23.15		missing SMILES			
 0051_00033	Phloretic acid	C9H10O3	25.96		missing SMILES			
-0051_00035	salicylglycine	C7H6O2	27.45		missing SMILES			
+0051_00035	salicylglycine	C9H9NO4	27.45		missing SMILES			
 0051_00036	Phloroglucinol aldehyde	C7H6O4	27.63		missing SMILES			
 0051_00037	Hydroferulic acid	C10H12O4	28.46		missing SMILES			
 0051_00038	Quercetin-3,4'-diglucoside	C27H30O17	29.15		missing SMILES			
