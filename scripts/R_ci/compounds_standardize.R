@@ -104,6 +104,16 @@ for(data_folder in data_folders) {
       formula),
     formula=rt_data$formula, smiles=rt_data$pubchem.smiles.canonical, USE.NAMES=F))
 
+  # warn if the formula does not match the structure (charge and +-1 H tolerated)
+  formula_mismatch <- rt_data %>% filter(!is.na(formula), !is.na(pubchem.smiles.canonical)) %>%
+    filter(mapply(function (formula, smiles) {
+      structure_formula <- tryCatch(attr(get.mol2formula(parse.smiles(smiles)[[1]]), "string"),
+                                    error = function(e) NA)
+      !is.na(structure_formula) && !formulas_match(formula, structure_formula)
+    }, formula, pubchem.smiles.canonical, USE.NAMES=F))
+  if (nrow(formula_mismatch) > 0)
+    warning(data_folder, ": formula does not match the structure for ", paste(formula_mismatch$id, collapse=", "))
+
 
   # try to use standardized SMILES from cache
   rt_data <- rt_data %>% add_column(
@@ -114,6 +124,14 @@ for(data_folder in data_folders) {
     ## make sure those columns are of type "character"
     mutate(across(pubchem.smiles.canonical.std, as.character)) %>%
     mutate(across(pubchem.smiles.isomeric.std, as.character))
+
+  # the cache maps raw SMILES (by id) to the processed files, which are outdated for entries whose
+  # structure was changed: only use cached standardized SMILES of the same structure
+  rt_data <- rt_data %>% mutate(
+    pubchem.smiles.canonical.std = ifelse(same_structure(pubchem.smiles.canonical, pubchem.smiles.canonical.std, 14),
+                                          pubchem.smiles.canonical.std, NA),
+    pubchem.smiles.isomeric.std = ifelse(same_structure(pubchem.smiles.isomeric, pubchem.smiles.isomeric.std, 25),
+                                         pubchem.smiles.isomeric.std, NA))
 
   # ============================================================================
   # standardize canonical smiles
@@ -155,6 +173,14 @@ for(data_folder in data_folders) {
       rename(smiles.std = pubchem.smiles.canonical.std)
 
   }
+
+  # flag doublets by standardized structure (process_dups.py only compares raw SMILES)
+  doublet_ids <- smiles_canonical_std %>%
+    filter(duplicated(smiles.std) | duplicated(smiles.std, fromLast = TRUE)) %>% pull(id)
+  rt_data <- rt_data %>% mutate(comment = ifelse(
+    id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
+  smiles_canonical_std <- smiles_canonical_std %>% mutate(comment = ifelse(
+    id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
 
   if(nrow(smiles_canonical_failed) > 0) {
 

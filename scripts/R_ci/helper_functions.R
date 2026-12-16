@@ -1242,3 +1242,37 @@ set_cache <- function(type, key, value) {
   query_cache("smiles", NA) # make sure cache is loaded and all
   computation_cache[[type]][[key]] <<- value
 }
+
+## Element counts of a molecular formula (charge and "." separators ignored)
+formula_counts <- function(formula) {
+  parts <- regmatches(formula, gregexpr("[A-Z][a-z]?[0-9]*", formula))[[1]]
+  n <- as.integer(sub("^[A-Za-z]+", "", parts))
+  n[is.na(n)] <- 1
+  tapply(n, sub("[0-9]+$", "", parts), sum)
+}
+
+## Same elements and counts, except H may differ by one (protonation)
+formulas_match <- function(formula1, formula2) {
+  a <- formula_counts(formula1)
+  b <- formula_counts(formula2)
+  heavy_a <- a[names(a) != "H"]
+  heavy_b <- b[names(b) != "H"]
+  h_a <- if ("H" %in% names(a)) a[["H"]] else 0
+  h_b <- if ("H" %in% names(b)) b[["H"]] else 0
+  setequal(names(heavy_a), names(heavy_b)) &&
+    all(heavy_a[names(heavy_b)] == heavy_b) && abs(h_a - h_b) <= 1
+}
+
+## Add an item to a "; "-separated comment (like process_dups.py)
+add_comment <- function(comment, item) {
+  if (is.na(comment) || comment == "") return(item)
+  if (item %in% strsplit(comment, "; ")[[1]]) return(comment)
+  paste(item, comment, sep = "; ")
+}
+
+## Same structure: InChIKeys of two SMILES agree in the first n characters (14: connectivity, 25: with stereo);
+## TRUE if the second SMILES is NA (nothing to compare)
+same_structure <- function(smiles1, smiles2, n) {
+  key <- function(s) tryCatch(substr(get.inchi.key(s), 1, n), error = function(e) NA)
+  mapply(function(a, b) is.na(b) || isTRUE(key(a) == key(b)), smiles1, smiles2, USE.NAMES = F)
+}
