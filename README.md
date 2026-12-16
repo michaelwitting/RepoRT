@@ -3,7 +3,10 @@
 [![DOI](https://zenodo.org/badge/1023557814.svg)](https://doi.org/10.5281/zenodo.16267767)
 
 > [!NOTE]
-> A new web app has been launched making submission much easier: <https://rrt.boeckerlab.uni-jena.de/>
+> In December 2026, RepoRT was cleaned thoroughly: duplicate datasets were removed,
+> wrong structures and formulas were corrected, and suspicious datasets and
+> entries were flagged. See [CLEANING.md](CLEANING.md) for details.
+
 
 *RepoRT* is a repository of retention times of small molecules, collected
 as training data for retention time and retention order prediction. It is
@@ -30,6 +33,11 @@ stored in `processed_data`. The exact format is explained
 > evaluation (column `model.flags` in `*_info.tsv`, `studies.tsv` and the
 > rtdata files). Please check these flags before training or evaluating
 > models, see [Flags](DataDescription.md#flags).
+
+> [!NOTE]
+> In December 2026, RepoRT was cleaned: duplicate datasets were removed,
+> wrong structures and formulas were corrected, and suspicious datasets and
+> entries were flagged. See [CLEANING.md](CLEANING.md) for details.
 
 ## Citation
 
