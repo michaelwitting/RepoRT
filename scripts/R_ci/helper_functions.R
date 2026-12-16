@@ -261,7 +261,7 @@ check_metadata <- function(x) {
 
   # pH value
   if(!"eluent.A.pH" %in% colnames(x)) {
-    x <- add_column(x, eluent.A.pH = 0)
+    x <- add_column(x, eluent.A.pH = NA_real_)
   }
 
   if(!"eluent.A.heptafluorobutyric" %in% colnames(x)) {
@@ -498,7 +498,7 @@ check_metadata <- function(x) {
 
   # pH value
   if(!"eluent.B.pH" %in% colnames(x)) {
-    x <- add_column(x, eluent.B.pH = 0)
+    x <- add_column(x, eluent.B.pH = NA_real_)
   }
 
   if(!"eluent.B.heptafluorobutyric" %in% colnames(x)) {
@@ -734,7 +734,7 @@ check_metadata <- function(x) {
 
   # pH value
   if(!"eluent.C.pH" %in% colnames(x)) {
-    x <- add_column(x, eluent.C.pH = 0)
+    x <- add_column(x, eluent.C.pH = NA_real_)
   }
 
   if(!"eluent.C.heptafluorobutyric" %in% colnames(x)) {
@@ -970,7 +970,7 @@ check_metadata <- function(x) {
 
   # pH value
   if(!"eluent.D.pH" %in% colnames(x)) {
-    x <- add_column(x, eluent.D.pH = 0)
+    x <- add_column(x, eluent.D.pH = NA_real_)
   }
 
   if(!"eluent.D.heptafluorobutyric" %in% colnames(x)) {
