@@ -124,7 +124,10 @@ eluent.A.formic.unit). The table gives the usual unit.
 
 ### pH
 
-The pH of each eluent is stored in eluent.A.pH to eluent.D.pH.
+The pH of each eluent is stored in eluent.A.pH to eluent.D.pH. Values may be
+measured or estimated. Missing values are empty. Where the pH was added by
+the maintainers (estimated from the eluent composition), the comment in
+<id>_info.tsv says so; see [CLEANING.md](CLEANING.md#eluent-ph).
 
 ### Gradient
 
