@@ -46,7 +46,7 @@ Principles:
 
 Deleted IDs are not reassigned. The kept dataset notes the removed copies in its
 `comment`. In total, 49 datasets are excluded from training and evaluation (41
-before); 108 lack essential metadata (95 before). New column `sibling_datasets`
+before); 88 lack essential metadata (95 before). New column `sibling_datasets`
 in `studies.tsv`: datasets measured on the same system (e.g. ESI+/ESI−).
 
 ## Entries
@@ -86,8 +86,8 @@ Missing pH values (empty or 0) of RP eluents with additives were estimated: 67
 datasets, eluent A in 65, eluent B in 48. Eluents without additives (pure
 organic solvent) were left empty. The comment in `<id>_info.tsv` notes "pH of
 eluent … added during cleaning (estimated)". Where the pH was the only missing
-essential metadata (0392–0438 with HSM and Tanaka parameters),
-`ESSENTIAL_METADATA_FEATURES_UNAVAILABLE` was removed (31 datasets; 0398,
+essential metadata (HSM and Tanaka parameters available),
+`ESSENTIAL_METADATA_FEATURES_UNAVAILABLE` was removed (51 datasets; e.g. 0398,
 0424, 0425, 0426 and 0436 keep it because HSM or Tanaka parameters are missing).
 Remaining missing pH values are stored as empty instead of 0 (also the default
 of the preprocessing for missing pH columns).
