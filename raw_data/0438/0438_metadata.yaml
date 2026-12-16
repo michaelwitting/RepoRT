@@ -20,6 +20,7 @@ eluent:
     tribut:
       value: 10
       unit: mM
+    pH: 5.1
   B:
     h2o:
       value: 0

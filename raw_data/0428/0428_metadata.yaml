@@ -16,6 +16,7 @@ eluent:
     formic:
       value: 0.1
       unit: '%'
+    pH: 3
   B:
     h2o:
       value: 0
@@ -26,4 +27,5 @@ eluent:
     formic:
       value: 0.1
       unit: '%'
+    pH: 3
 id: '0428'

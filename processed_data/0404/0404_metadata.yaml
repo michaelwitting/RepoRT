@@ -15,9 +15,11 @@ eluent:
     nh4ac:
       value: 10
       unit: mM
+    pH: 6
   B:
     h2o: 20
     meoh: 80
     nh4ac:
       value: 10
       unit: mM
+    pH: 6

@@ -19,3 +19,4 @@ eluent:
     formic:
       value: 0.1
       unit: '%'
+    pH: 2.6

@@ -14,8 +14,10 @@ eluent:
     nh4ac:
       value: 5
       unit: mM
+    pH: 7
   B:
     meoh: 100
     nh4ac:
       value: 5
       unit: mM
+    pH: 7

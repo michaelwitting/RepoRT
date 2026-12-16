@@ -17,6 +17,7 @@ eluent:
     acn:
       value: 0
       unit: '%'
+    pH: 2.4
   B:
     h2o:
       value: 0

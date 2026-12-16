@@ -13,10 +13,12 @@ eluent:
     formic:
       value: 0.1
       unit: '%'
+    pH: 3
   B:
     h2o: 0
     acn: 100
     formic:
       value: 0.1
       unit: '%'
+    pH: 3
 id: '0392'

@@ -14,9 +14,11 @@ eluent:
     nh4bicarb:
       value: 10
       unit: mM
+    pH: 7.8
   B:
     h2o: 10
     meoh: 90
     nh4bicarb:
       value: 10
       unit: mM
+    pH: 7.8

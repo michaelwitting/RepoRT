@@ -14,5 +14,6 @@ eluent:
     nh4f:
       value: 1
       unit: mM
+    pH: 6.2
   B:
     acn: 100

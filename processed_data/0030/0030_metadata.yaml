@@ -14,8 +14,10 @@ eluent:
     formic:
       value: 0.5
       unit: '%'
+    pH: 2.3
   B:
     acn: 100
     formic:
       value: 0.5
       unit: '%'
+    pH: 2.3

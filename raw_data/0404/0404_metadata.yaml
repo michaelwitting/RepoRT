@@ -20,6 +20,7 @@ eluent:
     meoh:
       value: 0
       unit: '%'
+    pH: 6
   B:
     h2o:
       value: 20
@@ -33,4 +34,5 @@ eluent:
     meoh:
       value: 80
       unit: '%'
+    pH: 6
 id: '0404'

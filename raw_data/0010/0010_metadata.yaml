@@ -17,6 +17,7 @@ eluent:
     nh4form:
       value: 10
       unit: mM
+    pH: 3
   B:
     acn: 10
     iproh: 90
@@ -26,3 +27,4 @@ eluent:
     nh4form:
       value: 10
       unit: mM
+    pH: 3

@@ -17,6 +17,7 @@ eluent:
     nh4ac:
       value: 10
       unit: mM
+    pH: 4.5
   B:
     acn: 10
     iproh: 90
@@ -26,3 +27,4 @@ eluent:
     nh4ac:
       value: 10
       unit: mM
+    pH: 4.5

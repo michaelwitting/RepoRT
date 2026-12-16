@@ -20,6 +20,7 @@ eluent:
     nh4form:
       value: 0
       unit: mM
+    pH: 3
   B:
     h2o:
       value: 0
@@ -33,4 +34,5 @@ eluent:
     nh4form:
       value: 4
       unit: mM
+    pH: 2.9
 id: '0411'

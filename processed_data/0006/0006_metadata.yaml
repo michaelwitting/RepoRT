@@ -14,5 +14,6 @@ eluent:
     formic:
       value: 5
       unit: '%'
+    pH: 1.8
   B:
     acn: 100

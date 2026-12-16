@@ -10,8 +10,10 @@ eluent:
     formic:
       value: 0.1
       unit: '%'
+    pH: 3
   B:
     meoh: 100
     formic:
       value: 0.1
       unit: '%'
+    pH: 3

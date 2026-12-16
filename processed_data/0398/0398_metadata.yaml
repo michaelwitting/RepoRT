@@ -15,8 +15,10 @@ eluent:
     acetic:
       value: 0.3
       unit: '%'
+    pH: 3
   B:
     meoh: 99.7
     acetic:
       value: 0.3
       unit: '%'
+    pH: 3

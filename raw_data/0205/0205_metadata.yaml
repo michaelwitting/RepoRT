@@ -11,5 +11,6 @@ eluent:
     nh4ac:
       value: 10
       unit: mM
+    pH: 6
   B:
     acn: 100

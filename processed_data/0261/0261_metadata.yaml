@@ -14,11 +14,13 @@ eluent:
     nh4f:
       value: 1
       unit: mM
+    pH: 6.2
   B:
     meoh: 100
     nh4f:
       value: 1
       unit: mM
+    pH: 6.2
   C:
     acn: 100
   D:

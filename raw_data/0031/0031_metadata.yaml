@@ -16,5 +16,6 @@ eluent:
     nh4form:
       value: 10
       unit: mM
+    pH: 3
   B:
     acn: 100

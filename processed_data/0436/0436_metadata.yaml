@@ -17,6 +17,7 @@ eluent:
     nh4form:
       value: 5
       unit: mM
+    pH: 3.61
   B:
     meoh: 100
     formic:
@@ -25,3 +26,4 @@ eluent:
     nh4form:
       value: 5
       unit: mM
+    pH: 3.61

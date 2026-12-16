@@ -15,6 +15,7 @@ eluent:
       value: 100
     acn:
       value: 0
+    pH: 3.1
   B:
     heptafluorobutyric:
       value: 0.01
@@ -23,3 +24,4 @@ eluent:
       value: 0
     acn:
       value: 100
+    pH: 3.1

@@ -17,6 +17,7 @@ eluent:
     nh4form:
       value: 5
       unit: mM
+    pH: 6.5
   B:
     h2o:
       value: 0

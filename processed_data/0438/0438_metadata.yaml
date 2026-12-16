@@ -18,6 +18,7 @@ eluent:
     tribut:
       value: 10
       unit: mM
+    pH: 5.1
   B:
     meoh: 100
     acetic:
