@@ -52,10 +52,14 @@ for(data_folder in data_folders) {
 
     meta_data <- read_tsv(meta_data_file, show_col_types = FALSE)
 
-    # calculate additional parameters
+    # calculate additional parameters (a column.t0 given in the raw metadata is kept)
     t0 <- ((0.5 * meta_data$column.length * meta_data$column.id ^ 2) / 1000) / meta_data$column.flowrate
 
-    if(!is.na(t0)) {
+    if("column.t0" %in% colnames(meta_data) && isTRUE(meta_data$column.t0 > 0)) {
+
+      # keep the given t0
+
+    } else if(!is.na(t0)) {
 
       meta_data$column.t0 <- t0
 
